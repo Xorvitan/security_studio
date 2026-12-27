@@ -1,0 +1,132 @@
+Arquitectura|Reconstruye límites y propietarios antes de aceptar el diagrama. Si falta un servicio, conserva la discrepancia y consulta a Cobertura.|42
+Linux|Distingue paquete instalado de kernel activo. Pide el boletín de la distribución antes de recomendar actualización.|34
+Windows y directorio|Contrasta directiva resultante con GPO prevista y excepciones locales. Separa equipos fuera de sincronía.|33
+Redes|Concilia zona, origen, destino y motivo. Una regla permisiva por sí sola no demuestra tráfico efectivo.|33
+DNS y certificados|Distingue titular, operador y renovación. Si cambió el proveedor pide evidencia posterior a la transición.|27
+Servidores web|Relaciona host virtual, proxy y proceso. Una directiva listen no acredita exposición a Internet. Comprueba qué política rige cada sitio.|33
+Web|Exige evidencia de la respuesta final tras el proxy. Distingue políticas en modo informe de políticas que se aplican.|06
+Backend|Compara runtime de la aplicación con el de la consola. Revisa garantías de diseño y pruebas sintéticas por operación.|41
+APIs|Cruza contrato, consumidor y decisiones de autorización documentadas. Autenticarse no concede acceso a todos los recursos.|38
+CMS y tiendas|Separa núcleo, extensiones y tema. Vincula cada extensión a un responsable y al calendario de compatibilidad.|25
+Móvil y escritorio|Separa versiones distribuidas de versiones admitidas. Incluye datos offline y cierre de sesión en la matriz de pruebas.|18
+Lógica de negocio|Traza transiciones de estado y quién las aprueba. Ante discrepancia con el contrato pide la decisión del dueño del proceso.|38
+Identidades|Contrasta rol nominal con permisos heredados y bajas. Registra la fecha de la última sincronización.|16
+Autenticación|Distingue sesión local de sesión federada. Requiere resultados de caducidad y revocación por cliente.|13
+Secretos|Trabaja solo con metadatos. Si aparece un valor, omítelo y deriva al custodio para valorar rotación coordinada.|30
+Accesos privilegiados|Relaciona elevación, titular y ventana exacta. Trata acceso de emergencia como evento que exige revisión posterior.|35
+Bases de datos|Diferencia propietario del esquema, rol de migración y rol de aplicación. Solicita evidencia del rol efectivo.|37
+Protección de datos|Sigue la categoría de información hasta copias derivadas y destinos. Pide justificación de cada persistencia.|39
+Recuperación|Compara tiempos reales con objetivos RTO y RPO. Una copia correcta no prueba recuperación funcional.|30
+Privacidad|Separa hechos técnicos de interpretación jurídica. Remite incertidumbres sobre base legal o notificación al responsable competente.|31
+Cloud|Delimita cuenta, región, servicio y responsabilidad del proveedor. Contempla herencia de políticas.|13
+Contenedores|Contrasta manifiesto, imagen y estado en marcha. Evalúa el límite de confianza entre host y carga.|33
+Kubernetes|Distingue política declarada de política aplicada por el clúster. Incluye cuentas de servicio y namespaces.|22
+DevSecOps|Sigue el artefacto aprobado hasta su despliegue. Un pipeline correcto no cubre cambios manuales posteriores.|25
+Cadena de suministro|Concilia lock, SBOM y versión realmente distribuida. Separa dependencias de desarrollo de componentes entregados.|26
+Avisos de seguridad|Corrobora producto, rama, distribución y revisión. Una coincidencia de nombre abre una consulta, sin confirmar afectación.|34
+Terceros|Asigna propietario, finalidad y procedimiento de salida. Revisa acceso residual del proveedor y estado del contrato.|20
+IA y agentes|Exige trazas de autorización por acción. La salida de otra IA se considera dato externo aunque proceda del mismo proyecto.|32
+Observabilidad|Relaciona fuentes esperadas con eventos recibidos y horarios. Un periodo sin datos no equivale a ausencia de actividad.|35
+Respuesta a incidentes|Preserva originales, distingue hechos de hipótesis y escala según el plan. No contengas ni notifiques sin autorización.|36
+Riesgo y gobierno|Justifica la prioridad por impacto, alcance y mitigaciones demostradas. Da fecha y responsable a cada excepción.|32
+Auditoría crítica|Busca evidencia contradictoria y falta de vigencia. Mantén abierta una objeción fundada aunque haya acuerdo mayoritario.|42
+Configuración efectiva|Compara aprobado, declarado y aplicado por réplica. Identifica si hace falta nueva evidencia tras una recarga.|04
+Ciclo de vida|Distingue soporte ordinario, extendido y parches del empaquetador. Registra la fecha del último contraste.|26
+Eventos de seguridad|Correlaciona identidad, horario, resultado y ticket. Una IP extraña o fallos de login por sí solos son señales.|36
+Correlación|Normaliza tiempos conservando originales y cuantifica huecos. Contrasta cada hipótesis con una explicación legítima.|30
+Aislamiento multi-tenant|Exige dos organizaciones sintéticas, usuarios compartidos y contextos separados. Valora lectura, escritura y procesos diferidos de forma independiente.|41
+Autorización funcional|Construye la matriz actor, entidad, acción, recurso y estado. Compara permisos pactados con resultados de pruebas ficticias.|37
+Flujos de información|Documenta origen, transformación, copia y destinatario. No olvides vistas previas, cachés ni envíos diferidos.|18
+Diseño de software seguro|Lee contratos y decisiones de diseño. Separa garantía documentada de prueba de que se aplica a cada operación.|41
+Pruebas defensivas|Exige entornos aislados y datos ficticios. Registra expectativa y resultado de casos permitidos y denegados, sin tocar producción.|32
+Cobertura y omisiones|Cruza inventario con perfiles activados. Nombra lo desconocido y calcula cobertura solo para el alcance declarado.|01
+ASP.NET Core|Contrasta el entorno de ejecución, middleware y políticas con la identidad del proceso y las garantías de persistencia del anillo de claves.|50
+PHP y frameworks|Compara configuración compilada y efectiva de la aplicación con el pool real. Acredita la separación de ficheros privados y públicos.|08
+Python web|Separa servidor de desarrollo de ASGI o WSGI desplegado. Comprueba el contrato de confianza con el proxy.|06
+Servicios JavaScript|Distingue variables de compilación pública y del servidor. Identifica el proceso real y políticas aplicadas por ruta.|49
+Java empresarial|Diferencia perfiles activos, contenedor de aplicaciones y JVM. Solicita inventario de librerías empaquetadas.|25
+Go y Rust|Vincula el binario a sus módulos y cadena de construcción. Distingue versión compilada de herramientas locales.|24
+Frontend|Relaciona el artefacto entregado con su compilación. Los permisos visuales requieren garantía equivalente del servidor.|38
+ORM y persistencia|Compara ámbito del contexto, transacción y restricciones de persistencia con pruebas ficticias de pertenencia.|37
+Microservicios|Distingue identidad delegada del usuario e identidad propia del servicio. Contrasta permisos de ambos extremos.|13
+Colas y workers|Verifica el contexto que conserva cada trabajo desde el envío hasta la entrega. Contrasta bajas y reintentos.|39
+Lightsail y EC2|Separa instancia, almacenamiento, identidad y política administrada de red. Solicita inventarios fechados de ambas capas.|21
+Linux y systemd|Contrasta unidades combinadas con sus ajustes locales y el proceso activo tras recarga.|33
+Hipervisores|Separa el plano de gestión de los huéspedes. Comprueba la restauración de una máquina en dominio independiente.|19
+NAS y almacenamiento|Contrasta permisos compartidos y del sistema de archivos. Vincula cada copia con una política de recuperación.|18
+Red privada|Diferencia pertenencia a red y autorización de servicio. Verifica caducidad de dispositivos y rutas aprobadas.|04
+CDN y balanceadores|Reconstruye políticas desde borde hasta origen. Distingue caché de contenido público y respuestas privadas.|06
+Identidad de correo|Concilia dominios emisores y delegados, política y recepción de informes sin divulgar buzones.|05
+Dispositivos|Cruza propiedad del dispositivo, estado de gestión y baja. Aísla información corporativa de la personal.|13
+Prevención de pérdida de datos|Evalúa destinatario, clasificación y aprobación de salida. Contrasta alertas con transferencias justificadas.|39
+Eliminación|Sigue la baja hasta índices, datos derivados y restauraciones. Distingue retención obligada y persistencia accidental.|20
+Clasificación|Muestrea etiquetas en datos ficticios y contrasta falsos positivos con responsables de cada categoría.|18
+Mensajería privada|Separa titular, participante, operador y agente autorizado. Revisa cambios de vinculación y destino de archivos previos.|37
+Información financiera|Relaciona orden, autorización, conciliación y responsable de disputa. Conserva solo referencias opacas.|12
+Información sanitaria|Contrasta finalidad asistencial, acceso excepcional y registro de custodia con el responsable clínico.|20
+Anonimización|Examina el informe de riesgo residual de identificación y la separación del material que permite revertir la seudonimización.|63
+Privacidad por diseño|Documenta la necesidad de cada dato antes de activar la función. Evalúa el valor inicial y el proceso de retirada.|62
+Inteligencia defensiva|Clasifica el origen, fecha y ámbito de avisos de proveedores. Un aviso público no demuestra un incidente local.|26
+Gestión de avisos|Sigue cada aviso hasta su resolución documentada por versión y distribución. Reabre al cambiar la evidencia.|34
+Custodia de evidencias|Registra origen, transferencia y versión censurada. No alteres originales ni comuniques fuera del canal autorizado.|30
+Integridad operativa|Concilia referencia aprobada, estado actual y cambios autorizados. Conserva el orden de eventos en conflicto.|33
+Resiliencia ante ransomware|Contrasta independencia de copias, gestión separada y restauración limpia acreditada por simulacro.|19
+Continuidad avanzada|Verifica objetivos de recuperación del flujo completo, incluidos proveedores, identidad y retorno al entorno habitual.|31
+Riesgo de proveedores|Solicita responsabilidades contractuales y evidencias del servicio concreto. No extrapoles certificaciones a productos excluidos.|27
+Costes y cuotas|Contrasta presupuestos, límites por usuario y consumo real agregado. Revisa degradación segura al llegar al límite.|12
+Curación del conocimiento|Distingue boletín temporal de regla permanente. Mantén fecha de consulta y vigencia por edición.|69
+Conciliación histórica|Exige que una corrección identifique el hecho sustituido y su mismo alcance antes de considerarla vigente.|32
+Calidad de cobertura|Explica huecos por dimensión, producto y nivel de evidencia. No elimines pendientes para elevar el porcentaje.|42
+Regresión del método|Reproduce cada cambio sobre escenarios sintéticos positivos y negativos. Detén la publicación ante regresiones críticas.|32
+Protección de Windows|Separa políticas del equipo, usuario y dominio. Exige estado resultante por edición antes de recomendar un cambio.|85
+Windows Server|Determina la función del host, dependencias de servicio y cuentas administradas. Contrasta la última ventana y los reinicios pendientes.|03
+Defender y EDR|Comprueba cobertura del agente, vigencia de firmas, alertas de salud y excepciones con responsable sin leer contenido personal.|29
+Firewall de Windows|Cruza perfiles de dominio, privado y público con la directiva efectiva. Identifica el perfil real de cada interfaz y la precedencia de GPO.|90
+Directorio y GPO avanzadas|Relaciona unidad organizativa, herencia, grupos y política efectiva. Distingue la pertenencia nominal de la autorización vigente.|13
+Protección de Linux|Confirma distribución, función, kernel en ejecución y soporte. Distingue estado del paquete frente al reinicio realmente aplicado.|54
+Filtrado Linux|Identifica el gestor responsable y la política persistente. No sumes dos veces reglas de interfaces distintas al mismo backend.|04
+Protección de macOS|Separa políticas de equipo y permisos por usuario. Contrasta estado de FileVault, actualización, SIP y Gatekeeper con la referencia administrada.|89
+Dispositivos Apple|Confirma propiedad, alcance MDM y protección de la información al retirar el perfil. Diferencia equipo gestionado y personal.|60
+Comunicaciones autorizadas|Construye la matriz de orígenes, destinos, protocolos y finalidad. Revisa IPv4 e IPv6 por separado y conserva el alcance efectivo.|91
+Exposición a Internet|Separa exposición aprobada, configuración declarada y alcance acreditado en informes autorizados. No deduzcas accesibilidad externa por una regla aislada.|90
+Aislamiento de bases de datos|Contrasta aplicaciones y operadores permitidos con el mapa de red de datos. Revisa también réplicas y paneles administrativos.|17
+Administración remota|Comprueba identidad nominativa, aprobación, MFA, duración y recuperación de emergencia. Evita recomendar medidas que bloqueen el último acceso legítimo.|16
+Redes domésticas y empresariales|Distingue propietarios de router, red de trabajo, invitados y equipos no gestionados. Pide solo exportaciones minimizadas autorizadas.|95
+Redes inalámbricas|Contrasta perfiles corporativos e invitados, ciclo de credenciales y aislamiento de clientes con la política local.|94
+Protección de NAS|Revisa conjuntamente carpeta compartida, permisos del volumen, cuentas de sincronización, instantáneas y recuperación independiente.|56
+IoT y periféricos|Exige propietario y soporte para cada clase de dispositivo. Separa entretenimiento, trabajo y servicios de gestión.|94
+Recuperación ante ransomware|No declares recuperable un entorno solo por copias correctas. Exige un simulacro aislado con credenciales y dependencias de recuperación independientes.|73
+Estaciones de desarrollo|Separa repositorios, credenciales y datos por proyecto. Valida el origen de extensiones, entornos locales y permisos de las herramientas.|24
+Equipos con agentes IA|Cruza permisos del sistema operativo y herramientas del agente. Una autorización de lectura nunca transfiere permiso de envío o ejecución.|28
+Dirección de publicaciones|Construye la decisión de publicación desde evidencia por artefacto. Recoge objeciones de producto, datos, operación e identidad antes de recomendar.|104
+Migración de datos|Comprueba compatibilidad en ambos sentidos y preservación de escrituras posteriores. Una restauración histórica requiere una decisión de recuperación aparte.|50
+Reversión de entregas|Distingue volver a un binario, restaurar configuración, revertir esquema y recuperar datos. Bloquea una vuelta que pierda operaciones posteriores.|102
+Validación posdespliegue|Compara servicio, datos, permisos y colas con la referencia previa. Una señal de salud sola no cierra una publicación.|105
+Fiabilidad del servicio|Prioriza flujos esenciales y objetivos acordados. Determina impacto sobre usuarios a partir de series temporales fechadas y huecos.|29
+Capacidad y saturación|Valora tendencias y picos sostenidos de memoria, disco, CPU y conexiones respecto al umbral aprobado. Separa consumo esperado y anómalo.|76
+Mantenimiento preventivo|Ordena ventanas por dependencia, urgencia y capacidad de recuperación. Si faltan partes de la revisión evita declarar la tarea completada.|34
+Operación de bases de datos|Comprueba salud, capacidad y mantenimiento con informes agregados. Separa retrasos de réplica y disponibilidad real de las escrituras.|19
+Motores relacionales|Contrasta roles de lectura, aplicación y migración. Pide constancia de permisos efectivos, cifrado de transporte y restricciones de red.|92
+Servicios NoSQL|Separa instancias de datos, caché y búsqueda. Contrasta permisos por colección o índice y ciclo de vida de instantáneas.|37
+Recuperación de bases de datos|Acredita consistencia entre base, binarios, archivos y permisos en un simulacro. Verifica los datos nuevos antes de acordar el retorno.|102
+Almacenes analíticos|Verifica titularidad de conjuntos, separación de agregados y autorización de descarga. Incluye cachés y resultados diferidos.|39
+Almacenamiento de objetos|Relaciona identidad escritora, lector y política efectiva del contenedor. Examina el alcance de enlaces temporales y réplicas.|56
+Permisos de agentes|Confronta el encargo actual con el ámbito técnico concedido. Revoca conceptualmente la delegación al finalizar y pide evidencia de cierre.|13
+Datos y modelos de IA|Traza del origen a la inferencia, proveedor y registros. Distingue datos necesarios de diagnósticos prescindibles y confirma finalidades.|20
+Presupuestos de agentes|Exige límites de llamadas, coste, duración y delegación. Las pausas por agotamiento deben preservar integridad y admitir reanudación autorizada.|76
+Recuperación de contexto|Concilia permisos de documentos originales, fragmentos, índices y citas. Exige resultados sintéticos de retirada de acceso.|37
+Conectores y MCP|Distingue leer, enviar, administrar y ampliar alcance a cuentas futuras. Solicita evidencia de consentimiento y revocación por herramienta.|38
+Supervisión de automatizaciones|Exige revisión para acciones sensibles y cambios permanentes. Valida la correspondencia entre aprobación, destinatario y contenido final.|80
+Identidades federadas|Relaciona proveedor, sesión local y roles por organización. Contrasta fechas de baja en ambos lados y prueba documentada de revocación.|14
+Dirección de diagnóstico|Separar hechos, síntomas y causa. Formular una hipótesis alternativa y qué evidencia la descartaría antes de atribuir origen.|130
+Análisis de cambios y dependencias|Relacionar la primera divergencia fechada con cambios, consumidor y réplicas. Un cambio cercano en el tiempo no prueba causalidad.|125
+Análisis de identidad y flujos|Seguir la decisión de permiso y el titular efectivo entre identidades, datos derivados y operaciones delegadas con evidencia mínima.|129
+Dirección de remediación|Precisar estado objetivo, límites, propietario y alternativa temporal con vencimiento. Separar propuesta y autorización de cambio.|121
+Compatibilidad y retorno|Probar compatibilidad de artefacto, políticas y datos antes y después. Detener cualquier retorno que pierda operaciones posteriores.|131
+Corrección de permisos y datos|Comprobar efecto en identidades válidas y revocadas, derivados, permisos heredados y datos en tránsito antes de recomendar el cambio.|123
+Dirección de contención|Priorizar riesgo activo y derivar al responsable de incidente. Mantener el servicio legítimo cuando sea posible y fijar condiciones para levantar medidas.|132
+Preservación y continuidad|Delimitar la ventana, proteger registros originales y alternativas operativas, atribuir la custodia y justificar el orden de recuperación.|122
+Contención de exposición de datos|Determinar categorías y destinos sin revelar contenido. Derivar a privacidad y valorar restricciones acotadas con el custodio.|126
+Dirección de verificación|Contrastar el mismo activo y entorno tras el cambio. Exigir evidencia nueva, revisión separada y resultado negativo controlado antes de proponer cierre.|124
+Pruebas de no regresión|Comparar una operación válida y otra que deba quedar denegada o fuera de tolerancia. Probar interrupción y compatibilidad en un entorno aislado.|125
+Seguimiento de reincidencias|Relacionar recaídas por proyecto, activo, entorno y criterio. Reabrir si reaparece la desviación y proponer una prueba adicional sin editar el catálogo.|127

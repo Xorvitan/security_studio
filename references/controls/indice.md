@@ -1,0 +1,802 @@
+# Catálogo por perfil
+
+- U01 [Alcance](../specialists/01.md) · acta de revisión
+- U02 [Inventario](../specialists/01.md) · inventario conciliado
+- U03 [Arquitectura](../specialists/01.md) · diagrama vigente
+- U04 [Riesgos](../specialists/31.md) · registro de riesgos
+- U05 [Excepciones](../specialists/31.md) · actas de aceptación
+- U06 [Segmentación](../specialists/04.md) · matriz de comunicaciones
+- U07 [Escucha](../specialists/33.md) · mapa de listeners y política
+- U08 [Dominios](../specialists/05.md) · exportación del registrador
+- U09 [DNS](../specialists/05.md) · zona censurada
+- U10 [TLS](../specialists/05.md) · inventario de certificados
+- U11 [Altas y bajas](../specialists/13.md) · directorio anonimizado
+- U12 [Roles](../specialists/13.md) · matriz de permisos
+- U13 [Autenticación](../specialists/14.md) · política del proveedor de identidad
+- U14 [Sesiones](../specialists/14.md) · política y pruebas de sesión
+- U15 [Secretos](../specialists/15.md) · metadatos del gestor
+- U16 [Privilegios](../specialists/16.md) · registro de elevaciones
+- U17 [Cuentas de servicio](../specialists/16.md) · inventario de identidades técnicas
+- U18 [Clasificación](../specialists/18.md) · catálogo de datos
+- U19 [Privacidad](../specialists/20.md) · registro de tratamiento
+- U20 [Retención](../specialists/18.md) · política y actas de borrado
+- U21 [Copias](../specialists/19.md) · informe de trabajos
+- U22 [Restauración](../specialists/19.md) · acta de simulacro
+- U23 [Continuidad](../specialists/19.md) · plan de contingencia
+- U24 [Componentes](../specialists/25.md) · SBOM y artefacto
+- U25 [Avisos](../specialists/26.md) · boletín oficial fechado
+- U26 [Soporte](../specialists/34.md) · calendario oficial y versiones
+- U27 [Parches](../specialists/34.md) · acta de mantenimiento
+- U28 [Proveedores](../specialists/27.md) · expediente del proveedor
+- U29 [Integraciones](../specialists/27.md) · inventario de conectores
+- U30 [Configuración](../specialists/33.md) · estado aprobado y efectivo
+- U31 [Cambios](../specialists/24.md) · expediente de entrega
+- U32 [Observabilidad](../specialists/29.md) · plan de monitorización
+- U33 [Respuesta](../specialists/30.md) · manual de incidentes
+- U34 [Evidencia](../specialists/32.md) · índice de evidencias
+- U35 [Cobertura](../specialists/42.md) · matriz de auditoría
+- U36 [Cierre](../specialists/32.md) · expediente de hallazgo
+- U37 [Responsabilidad cloud](../specialists/21.md) · matriz proveedor cliente
+- U38 [Diseño seguro](../specialists/40.md) · decisión de arquitectura
+- U39 [Pruebas](../specialists/41.md) · resultados de integración ficticia
+- U40 [Retirada](../specialists/31.md) · acta de baja
+- T01 [Linux](../specialists/02.md) · política del host y estado exportado
+- T02 [SSH](../specialists/02.md) · política efectiva del servicio
+- T03 [Windows](../specialists/03.md) · informe de cumplimiento Windows
+- T04 [Active Directory](../specialists/03.md) · informe de directorio y GPO
+- T05 [RDP](../specialists/03.md) · política de escritorio remoto
+- T06 [Nginx](../specialists/06.md) · configuración efectiva censurada y mapa de escucha
+- T07 [Apache](../specialists/06.md) · vhosts y módulos efectivos
+- T08 [Caddy](../specialists/06.md) · exportación de sitios
+- T09 [Traefik](../specialists/06.md) · inventario de routers
+- T10 [PHP](../specialists/44.md) · inventario por aplicación y soporte oficial
+- T11 [PHP-FPM](../specialists/44.md) · configuración de pools
+- T12 [Composer](../specialists/25.md) · lock y manifiesto de entrega
+- T13 [Node.js](../specialists/46.md) · inventario del runtime
+- T14 [npm](../specialists/25.md) · lock y procedencia
+- T15 [Python](../specialists/45.md) · entorno desplegado
+- T16 [WordPress](../specialists/10.md) · inventario del CMS
+- T17 [WooCommerce](../specialists/10.md) · ajustes de tienda
+- T18 [Drupal](../specialists/10.md) · configuración del sitio
+- T19 [PostgreSQL](../specialists/17.md) · informe de roles y políticas
+- T20 [MySQL](../specialists/17.md) · estado administrativo
+- T21 [MongoDB](../specialists/17.md) · configuración de clúster
+- T22 [Redis](../specialists/17.md) · informe de instancia
+- T23 [Elasticsearch](../specialists/17.md) · políticas de índices
+- T24 [pgAdmin](../specialists/27.md) · configuración de consola
+- T25 [Docker](../specialists/22.md) · inventario de contenedores
+- T26 [Docker Compose](../specialists/22.md) · manifiesto resuelto censurado
+- T27 [Portainer](../specialists/22.md) · ajustes de gestión
+- T28 [Kubernetes](../specialists/23.md) · informe de clúster
+- T29 [Helm](../specialists/23.md) · valores efectivos y manifiestos
+- T30 [AWS](../specialists/21.md) · informe de cuenta
+- T31 [Azure](../specialists/21.md) · informe de suscripción
+- T32 [GCP](../specialists/21.md) · informe de proyecto
+- T33 [S3](../specialists/21.md) · política de bucket
+- T34 [MinIO](../specialists/113.md) · configuración de almacenamiento
+- T35 [GitHub](../specialists/24.md) · política de organización
+- T36 [GitLab](../specialists/24.md) · informe de grupo
+- T37 [Jenkins](../specialists/24.md) · configuración de controlador
+- T38 [Terraform](../specialists/24.md) · informe de plan y backend
+- T39 [n8n](../specialists/27.md) · inventario de workflows
+- T40 [Grafana](../specialists/29.md) · exportación de organización
+- T41 [Prometheus](../specialists/29.md) · política de monitorización
+- T42 [Keycloak](../specialists/14.md) · ajustes de realm
+- T43 [WireGuard](../specialists/04.md) · registro de pares
+- T44 [Nextcloud](../specialists/27.md) · informe de compartición
+- T45 [Coolify](../specialists/27.md) · inventario de despliegues
+- T46 [Cloudflare](../specialists/06.md) · política de zona
+- T47 [Correo](../specialists/05.md) · política de transporte
+- T48 [Virtualización](../specialists/55.md) · inventario de hipervisor
+- T49 [SQLite](../specialists/17.md) · política de archivo
+- T50 [Odoo](../specialists/27.md) · ajustes de empresa
+- A01 [Navegador](../specialists/07.md) · política web y pruebas
+- A02 [Cookies](../specialists/07.md) · inventario de cookies
+- A03 [Formularios](../specialists/07.md) · pruebas funcionales
+- A04 [Ficheros](../specialists/08.md) · política de cargas
+- A05 [Backend](../specialists/08.md) · contrato de servicio
+- A06 [REST](../specialists/09.md) · contrato y pruebas de API
+- A07 [GraphQL](../specialists/09.md) · esquema y pruebas de resolvers
+- A08 [WebSockets](../specialists/09.md) · contrato de canal
+- A09 [Webhooks](../specialists/09.md) · registro de entregas
+- A10 [OAuth OIDC](../specialists/14.md) · registro de cliente
+- A11 [JWT](../specialists/14.md) · política del verificador
+- A12 [Móvil](../specialists/11.md) · informe de aplicación
+- A13 [Escritorio](../specialists/11.md) · política de distribución
+- A14 [Pagos](../specialists/12.md) · conciliación ficticia
+- A15 [Suscripciones](../specialists/12.md) · matriz de planes
+- A16 [Permisos funcionales](../specialists/38.md) · matriz rol operación
+- A17 [Invitaciones](../specialists/38.md) · ciclo de invitación
+- A18 [Exportaciones](../specialists/39.md) · acta de generación
+- A19 [Mensajería](../specialists/39.md) · contratos de notificación
+- A20 [Procesos asíncronos](../specialists/40.md) · contrato de cola
+- M01 [Contexto organizativo](../specialists/37.md) · matriz sintética A y B
+- M02 [Datos compartidos](../specialists/37.md) · garantías de persistencia
+- M03 [Servicios por entidad](../specialists/37.md) · pruebas ficticias de contrato
+- M04 [Archivos por entidad](../specialists/39.md) · pruebas sintéticas de almacenamiento
+- M05 [Caché por entidad](../specialists/37.md) · informe de aislamiento de caché
+- M06 [Búsqueda por entidad](../specialists/39.md) · pruebas con índices ficticios
+- M07 [Trabajos por entidad](../specialists/37.md) · pruebas ficticias de workers
+- M08 [Soporte entre entidades](../specialists/38.md) · actas de acceso excepcional
+- M09 [Informes por entidad](../specialists/39.md) · resultados sintéticos de informes
+- M10 [Ciclo de entidad](../specialists/41.md) · simulacro de ciclo con dos entidades
+- L01 [Calidad de eventos](../specialists/29.md) · muestra censurada
+- L02 [Accesos](../specialists/35.md) · registro de autenticación y turnos
+- L03 [Eventos de privilegio](../specialists/35.md) · eventos IAM y solicitudes
+- L04 [Eventos de datos](../specialists/35.md) · registro de operaciones y finalidad
+- L05 [Eventos de sistema](../specialists/35.md) · bitácora y cambios
+- L06 [Cronología](../specialists/36.md) · línea temporal censurada
+- L07 [Clasificación de incidentes](../specialists/36.md) · expediente de alerta
+- L08 [Entrega de alertas](../specialists/29.md) · prueba de notificación simulada
+- L09 [Custodia](../specialists/30.md) · acta de preservación
+- L10 [Recuperación de incidente](../specialists/30.md) · acta posterior
+- I01 [Agentes](../specialists/28.md) · matriz de capacidades
+- I02 [MCP](../specialists/28.md) · manifiesto de conectores
+- I03 [Instrucciones externas](../specialists/28.md) · pruebas sintéticas de contenido
+- I04 [RAG](../specialists/39.md) · inventario de colección
+- I05 [Memoria IA](../specialists/28.md) · política de memoria
+- I06 [Proveedor IA](../specialists/20.md) · ficha contractual del modelo
+- I07 [Modelos locales](../specialists/28.md) · inventario de inferencia
+- I08 [Salida IA](../specialists/41.md) · pruebas de consumo de respuestas
+- I09 [Delegación](../specialists/28.md) · traza de tarea sintética
+- I10 [Automejora](../specialists/32.md) · expediente de propuesta
+- T51 [.NET](../specialists/43.md) · política efectiva de aplicación e informe de integración de .NET
+- T52 [ASP.NET Core](../specialists/43.md) · política efectiva de aplicación e informe de integración de ASP.NET Core
+- T53 [Laravel](../specialists/44.md) · política efectiva de aplicación e informe de integración de Laravel
+- T54 [Symfony](../specialists/44.md) · política efectiva de aplicación e informe de integración de Symfony
+- T55 [Django](../specialists/45.md) · política efectiva de aplicación e informe de integración de Django
+- T56 [Flask](../specialists/45.md) · política efectiva de aplicación e informe de integración de Flask
+- T57 [FastAPI](../specialists/45.md) · política efectiva de aplicación e informe de integración de FastAPI
+- T58 [Express](../specialists/46.md) · política efectiva de aplicación e informe de integración de Express
+- T59 [NestJS](../specialists/46.md) · política efectiva de aplicación e informe de integración de NestJS
+- T60 [Spring Boot](../specialists/47.md) · política efectiva de aplicación e informe de integración de Spring Boot
+- T61 [Java](../specialists/47.md) · manifiesto de entrega y constancia de compilación de Java
+- T62 [Go](../specialists/48.md) · manifiesto de entrega y constancia de compilación de Go
+- T63 [Rust](../specialists/48.md) · manifiesto de entrega y constancia de compilación de Rust
+- T64 [NuGet](../specialists/43.md) · manifiesto de entrega y constancia de compilación de NuGet
+- T65 [pip](../specialists/45.md) · manifiesto de entrega y constancia de compilación de pip
+- T66 [Poetry](../specialists/45.md) · manifiesto de entrega y constancia de compilación de Poetry
+- T67 [Maven](../specialists/47.md) · manifiesto de entrega y constancia de compilación de Maven
+- T68 [Gradle](../specialists/47.md) · manifiesto de entrega y constancia de compilación de Gradle
+- T69 [Yarn](../specialists/46.md) · manifiesto de entrega y constancia de compilación de Yarn
+- T70 [pnpm](../specialists/46.md) · manifiesto de entrega y constancia de compilación de pnpm
+- T71 [React](../specialists/49.md) · manifiesto de publicación y pruebas de sesión de React
+- T72 [Next.js](../specialists/49.md) · manifiesto de publicación y pruebas de sesión de Next.js
+- T73 [Vue](../specialists/49.md) · manifiesto de publicación y pruebas de sesión de Vue
+- T74 [Nuxt](../specialists/49.md) · manifiesto de publicación y pruebas de sesión de Nuxt
+- T75 [Angular](../specialists/49.md) · manifiesto de publicación y pruebas de sesión de Angular
+- T76 [Svelte](../specialists/49.md) · manifiesto de publicación y pruebas de sesión de Svelte
+- T77 [Vite](../specialists/49.md) · manifiesto de publicación y pruebas de sesión de Vite
+- T78 [TypeScript](../specialists/49.md) · manifiesto de publicación y pruebas de sesión de TypeScript
+- T79 [Astro](../specialists/49.md) · manifiesto de publicación y pruebas de sesión de Astro
+- T80 [SvelteKit](../specialists/49.md) · manifiesto de publicación y pruebas de sesión de SvelteKit
+- T81 [SSO propio](../specialists/14.md) · exportación censurada de cliente y prueba de baja de SSO propio
+- T82 [Zitadel](../specialists/14.md) · exportación censurada de cliente y prueba de baja de Zitadel
+- T83 [Authentik](../specialists/14.md) · exportación censurada de cliente y prueba de baja de Authentik
+- T84 [Auth0](../specialists/14.md) · exportación censurada de cliente y prueba de baja de Auth0
+- T85 [Clerk](../specialists/14.md) · exportación censurada de cliente y prueba de baja de Clerk
+- T86 [Firebase Auth](../specialists/14.md) · exportación censurada de cliente y prueba de baja de Firebase Auth
+- T87 [Supabase Auth](../specialists/14.md) · exportación censurada de cliente y prueba de baja de Supabase Auth
+- T88 [Microsoft Entra ID](../specialists/14.md) · exportación censurada de cliente y prueba de baja de Microsoft Entra ID
+- T89 [Okta](../specialists/14.md) · exportación censurada de cliente y prueba de baja de Okta
+- T90 [Google Workspace](../specialists/14.md) · exportación censurada de cliente y prueba de baja de Google Workspace
+- T91 [Entity Framework Core](../specialists/50.md) · política de persistencia e informe de recuperación de Entity Framework Core
+- T92 [Npgsql](../specialists/50.md) · política de persistencia e informe de recuperación de Npgsql
+- T93 [Hibernate](../specialists/50.md) · política de persistencia e informe de recuperación de Hibernate
+- T94 [Prisma](../specialists/50.md) · política de persistencia e informe de recuperación de Prisma
+- T95 [SQLAlchemy](../specialists/50.md) · política de persistencia e informe de recuperación de SQLAlchemy
+- T96 [MariaDB](../specialists/17.md) · política de persistencia e informe de recuperación de MariaDB
+- T97 [Oracle Database](../specialists/17.md) · política de persistencia e informe de recuperación de Oracle Database
+- T98 [SQL Server](../specialists/17.md) · política de persistencia e informe de recuperación de SQL Server
+- T99 [CockroachDB](../specialists/17.md) · política de persistencia e informe de recuperación de CockroachDB
+- T100 [Cassandra](../specialists/17.md) · política de persistencia e informe de recuperación de Cassandra
+- T101 [ClickHouse](../specialists/17.md) · inventario de índices y pruebas sintéticas por titular de ClickHouse
+- T102 [Qdrant](../specialists/17.md) · inventario de índices y pruebas sintéticas por titular de Qdrant
+- T103 [Chroma](../specialists/17.md) · inventario de índices y pruebas sintéticas por titular de Chroma
+- T104 [Pinecone](../specialists/17.md) · inventario de índices y pruebas sintéticas por titular de Pinecone
+- T105 [Weaviate](../specialists/17.md) · inventario de índices y pruebas sintéticas por titular de Weaviate
+- T106 [pgvector](../specialists/17.md) · inventario de índices y pruebas sintéticas por titular de pgvector
+- T107 [Meilisearch](../specialists/17.md) · inventario de índices y pruebas sintéticas por titular de Meilisearch
+- T108 [OpenSearch](../specialists/17.md) · inventario de índices y pruebas sintéticas por titular de OpenSearch
+- T109 [Apache Solr](../specialists/17.md) · inventario de índices y pruebas sintéticas por titular de Apache Solr
+- T110 [Typesense](../specialists/17.md) · inventario de índices y pruebas sintéticas por titular de Typesense
+- T111 [RabbitMQ](../specialists/52.md) · contrato de evento y registro sintético de procesamiento de RabbitMQ
+- T112 [Kafka](../specialists/52.md) · contrato de evento y registro sintético de procesamiento de Kafka
+- T113 [BullMQ](../specialists/52.md) · contrato de evento y registro sintético de procesamiento de BullMQ
+- T114 [Celery](../specialists/52.md) · contrato de evento y registro sintético de procesamiento de Celery
+- T115 [Amazon SQS](../specialists/52.md) · contrato de evento y registro sintético de procesamiento de Amazon SQS
+- T116 [NATS](../specialists/52.md) · contrato de evento y registro sintético de procesamiento de NATS
+- T117 [Azure Service Bus](../specialists/52.md) · contrato de evento y registro sintético de procesamiento de Azure Service Bus
+- T118 [Google PubSub](../specialists/52.md) · contrato de evento y registro sintético de procesamiento de Google PubSub
+- T119 [Sidekiq](../specialists/52.md) · contrato de evento y registro sintético de procesamiento de Sidekiq
+- T120 [Redis Streams](../specialists/52.md) · contrato de evento y registro sintético de procesamiento de Redis Streams
+- T121 [AWS Lightsail](../specialists/53.md) · exportación administrativa del proveedor de AWS Lightsail
+- T122 [EC2](../specialists/53.md) · exportación administrativa del proveedor de EC2
+- T123 [RDS](../specialists/21.md) · exportación administrativa del proveedor de RDS
+- T124 [Lambda](../specialists/21.md) · exportación administrativa del proveedor de Lambda
+- T125 [Cloud Run](../specialists/21.md) · exportación administrativa del proveedor de Cloud Run
+- T126 [DigitalOcean](../specialists/21.md) · exportación administrativa del proveedor de DigitalOcean
+- T127 [Hetzner](../specialists/21.md) · exportación administrativa del proveedor de Hetzner
+- T128 [Railway](../specialists/21.md) · exportación administrativa del proveedor de Railway
+- T129 [Render](../specialists/21.md) · exportación administrativa del proveedor de Render
+- T130 [Vercel](../specialists/21.md) · exportación administrativa del proveedor de Vercel
+- T131 [Debian](../specialists/54.md) · inventario de host y política efectiva de Debian
+- T132 [Ubuntu](../specialists/54.md) · inventario de host y política efectiva de Ubuntu
+- T133 [Rocky Linux](../specialists/54.md) · inventario de host y política efectiva de Rocky Linux
+- T134 [Alpine](../specialists/54.md) · inventario de host y política efectiva de Alpine
+- T135 [macOS](../specialists/88.md) · inventario de host y política efectiva de macOS
+- T136 [systemd](../specialists/54.md) · inventario de host y política efectiva de systemd
+- T137 [Proxmox](../specialists/55.md) · inventario de host y política efectiva de Proxmox
+- T138 [VMware](../specialists/55.md) · inventario de host y política efectiva de VMware
+- T139 [Hyper-V](../specialists/55.md) · inventario de host y política efectiva de Hyper-V
+- T140 [Podman](../specialists/22.md) · inventario de host y política efectiva de Podman
+- T141 [Tailscale](../specialists/57.md) · matriz de rutas y política de borde de Tailscale
+- T142 [OpenVPN](../specialists/57.md) · matriz de rutas y política de borde de OpenVPN
+- T143 [ZeroTier](../specialists/57.md) · matriz de rutas y política de borde de ZeroTier
+- T144 [Netlify](../specialists/58.md) · matriz de rutas y política de borde de Netlify
+- T145 [Fastly](../specialists/58.md) · matriz de rutas y política de borde de Fastly
+- T146 [HAProxy](../specialists/58.md) · matriz de rutas y política de borde de HAProxy
+- T147 [Envoy](../specialists/58.md) · matriz de rutas y política de borde de Envoy
+- T148 [AWS CloudFront](../specialists/58.md) · matriz de rutas y política de borde de AWS CloudFront
+- T149 [Azure Front Door](../specialists/58.md) · matriz de rutas y política de borde de Azure Front Door
+- T150 [Istio](../specialists/51.md) · matriz de rutas y política de borde de Istio
+- T151 [Dokploy](../specialists/27.md) · inventario de proyectos y registro de despliegue de Dokploy
+- T152 [Plesk](../specialists/27.md) · inventario de proyectos y registro de despliegue de Plesk
+- T153 [cPanel](../specialists/27.md) · inventario de proyectos y registro de despliegue de cPanel
+- T154 [Webmin](../specialists/27.md) · inventario de proyectos y registro de despliegue de Webmin
+- T155 [Cockpit](../specialists/27.md) · inventario de proyectos y registro de despliegue de Cockpit
+- T156 [Gitea](../specialists/24.md) · inventario de proyectos y registro de despliegue de Gitea
+- T157 [Bitbucket](../specialists/24.md) · inventario de proyectos y registro de despliegue de Bitbucket
+- T158 [Argo CD](../specialists/24.md) · inventario de proyectos y registro de despliegue de Argo CD
+- T159 [Ansible](../specialists/24.md) · inventario de proyectos y registro de despliegue de Ansible
+- T160 [GitHub Actions](../specialists/24.md) · inventario de proyectos y registro de despliegue de GitHub Actions
+- T161 [Ollama](../specialists/28.md) · ficha de modelo o flujo y traza sintética de Ollama
+- T162 [LiteLLM](../specialists/28.md) · ficha de modelo o flujo y traza sintética de LiteLLM
+- T163 [Open WebUI](../specialists/28.md) · ficha de modelo o flujo y traza sintética de Open WebUI
+- T164 [Dify](../specialists/28.md) · ficha de modelo o flujo y traza sintética de Dify
+- T165 [Flowise](../specialists/28.md) · ficha de modelo o flujo y traza sintética de Flowise
+- T166 [LangChain](../specialists/28.md) · ficha de modelo o flujo y traza sintética de LangChain
+- T167 [Make](../specialists/28.md) · ficha de modelo o flujo y traza sintética de Make
+- T168 [Zapier](../specialists/28.md) · ficha de modelo o flujo y traza sintética de Zapier
+- T169 [Node-RED](../specialists/28.md) · ficha de modelo o flujo y traza sintética de Node-RED
+- T170 [Activepieces](../specialists/28.md) · ficha de modelo o flujo y traza sintética de Activepieces
+- T171 [Cliente de mensajería](../specialists/64.md) · matriz de titularidad y acta de desvinculación de Cliente de mensajería
+- T172 [WhatsApp Business](../specialists/64.md) · matriz de titularidad y acta de desvinculación de WhatsApp Business
+- T173 [Telegram](../specialists/64.md) · matriz de titularidad y acta de desvinculación de Telegram
+- T174 [Twilio](../specialists/64.md) · matriz de titularidad y acta de desvinculación de Twilio
+- T175 [Chatwoot](../specialists/64.md) · matriz de titularidad y acta de desvinculación de Chatwoot
+- T176 [Mattermost](../specialists/64.md) · matriz de titularidad y acta de desvinculación de Mattermost
+- T177 [Rocket.Chat](../specialists/64.md) · matriz de titularidad y acta de desvinculación de Rocket.Chat
+- T178 [Slack](../specialists/64.md) · matriz de titularidad y acta de desvinculación de Slack
+- T179 [Microsoft Teams](../specialists/64.md) · matriz de titularidad y acta de desvinculación de Microsoft Teams
+- T180 [Postfix](../specialists/59.md) · matriz de titularidad y acta de desvinculación de Postfix
+- T181 [Synology](../specialists/56.md) · matriz de compartición y recuperación de Synology
+- T182 [QNAP](../specialists/56.md) · matriz de compartición y recuperación de QNAP
+- T183 [TrueNAS](../specialists/56.md) · matriz de compartición y recuperación de TrueNAS
+- T184 [SFTP](../specialists/56.md) · matriz de compartición y recuperación de SFTP
+- T185 [Samba](../specialists/56.md) · matriz de compartición y recuperación de Samba
+- T186 [Google Drive](../specialists/56.md) · matriz de compartición y recuperación de Google Drive
+- T187 [OneDrive](../specialists/56.md) · matriz de compartición y recuperación de OneDrive
+- T188 [SharePoint](../specialists/56.md) · matriz de compartición y recuperación de SharePoint
+- T189 [Dropbox](../specialists/56.md) · matriz de compartición y recuperación de Dropbox
+- T190 [Box](../specialists/56.md) · matriz de compartición y recuperación de Box
+- T191 [Uptime Kuma](../specialists/29.md) · expediente de servicio e informe de eventos de Uptime Kuma
+- T192 [Sentry](../specialists/29.md) · expediente de servicio e informe de eventos de Sentry
+- T193 [Loki](../specialists/29.md) · expediente de servicio e informe de eventos de Loki
+- T194 [Zabbix](../specialists/29.md) · expediente de servicio e informe de eventos de Zabbix
+- T195 [Datadog](../specialists/29.md) · expediente de servicio e informe de eventos de Datadog
+- T196 [Stripe](../specialists/65.md) · expediente de servicio e informe de eventos de Stripe
+- T197 [PayPal](../specialists/65.md) · expediente de servicio e informe de eventos de PayPal
+- T198 [Redsys](../specialists/65.md) · expediente de servicio e informe de eventos de Redsys
+- T199 [FHIR](../specialists/66.md) · expediente de servicio e informe de eventos de FHIR
+- T200 [Intune](../specialists/60.md) · expediente de servicio e informe de eventos de Intune
+- X01 [Data Protection](../specialists/43.md) · anillo de claves y política sin valores
+- X02 [Publicación .NET](../specialists/43.md) · manifiesto de entrega
+- X03 [Contexto ORM](../specialists/50.md) · pruebas sintéticas de repositorio
+- X04 [Migraciones](../specialists/50.md) · acta de cambio de esquema
+- X05 [Publicación SPA](../specialists/49.md) · manifiesto estático
+- X06 [Estado del navegador](../specialists/49.md) · prueba de cambio de identidad
+- X07 [Identidad entre servicios](../specialists/51.md) · mapa de llamadas
+- X08 [Dependencia degradada](../specialists/51.md) · informe de simulacro
+- X09 [Trabajo diferido](../specialists/52.md) · historial de tarea ficticia
+- X10 [Reprocesamiento](../specialists/52.md) · registro de reintentos
+- X11 [Instancia cloud](../specialists/53.md) · inventario de instancia
+- X12 [Unidades de servicio](../specialists/54.md) · política efectiva del servicio
+- X13 [Movilidad de máquinas](../specialists/55.md) · acta de migración
+- X14 [Carpetas compartidas](../specialists/56.md) · informe de acceso efectivo
+- X15 [Alta de dispositivo VPN](../specialists/57.md) · registro seudonimizado
+- X16 [Caché de borde](../specialists/58.md) · pruebas de contenido ficticio
+- X17 [Dominio emisor](../specialists/59.md) · inventario de proveedores de correo
+- X18 [Dispositivo corporativo](../specialists/60.md) · inventario MDM
+- X19 [Dispositivo personal](../specialists/60.md) · acuerdo de uso
+- X20 [Ciclo del equipo](../specialists/60.md) · acta de entrega
+- X21 [Salida autorizada](../specialists/61.md) · ficha de transferencia
+- X22 [Alertas de datos](../specialists/61.md) · registro DLP censurado
+- X23 [Baja de titular](../specialists/62.md) · expediente de supresión
+- X24 [Restauración y bajas](../specialists/62.md) · simulacro de recuperación
+- X25 [Etiquetado automático](../specialists/63.md) · muestra sintética clasificada
+- X26 [Inventario de derivados](../specialists/63.md) · mapa de datos
+- X27 [Vinculación de cuenta](../specialists/64.md) · acta sintética de emparejamiento
+- X28 [Archivo de conversaciones](../specialists/64.md) · política de archivo
+- X29 [Historial sincronizado](../specialists/64.md) · acta de sincronización ficticia
+- X30 [Cambio de titular](../specialists/64.md) · prueba de reasignación
+- X31 [Conciliación de cobro](../specialists/65.md) · acta de pagos sintéticos
+- X32 [Mandatos financieros](../specialists/65.md) · matriz de aprobaciones
+- X33 [Acceso clínico](../specialists/66.md) · matriz sintética de asistencia
+- X34 [Datos de investigación](../specialists/66.md) · expediente de proyecto
+- X35 [Seudonimización](../specialists/67.md) · informe de diseño
+- X36 [Publicación anónima](../specialists/67.md) · dictamen de privacidad
+- X37 [Alta de finalidad](../specialists/68.md) · ficha de privacidad
+- X38 [Agente con acceso futuro](../specialists/68.md) · acta de consentimiento
+- X39 [Boletín defensivo](../specialists/69.md) · aviso oficial
+- X40 [Resolución de avisos](../specialists/70.md) · expediente de componente
+- X41 [Cronología probatoria](../specialists/71.md) · acta de custodia
+- X42 [Informe de incidente](../specialists/71.md) · borrador censurado
+- X43 [Deriva de configuración](../specialists/72.md) · comparativa por réplica
+- X44 [Identidad de release](../specialists/72.md) · acta de publicación
+- X45 [Independencia de copias](../specialists/73.md) · informe de almacenamiento
+- X46 [Retorno limpio](../specialists/73.md) · acta de simulacro
+- X47 [Continuidad de flujo](../specialists/74.md) · simulacro integral
+- X48 [Salida de proveedor](../specialists/74.md) · plan de transición
+- X49 [Garantías externas](../specialists/75.md) · evidencia del proveedor
+- X50 [Soporte externo](../specialists/75.md) · registro de sesión
+- X51 [Cuotas de servicio](../specialists/76.md) · panel de uso agregado
+- X52 [Consumo IA](../specialists/76.md) · registro de costes censurado
+- X53 [Fuente de conocimiento](../specialists/77.md) · ficha de referencia
+- X54 [Conflicto documental](../specialists/78.md) · línea de evidencia
+- X55 [Cobertura por nivel](../specialists/79.md) · matriz de alcance
+- X56 [Regresión del catálogo](../specialists/80.md) · acta de versión
+- X57 [Autonomía del agente](../specialists/80.md) · registro de encargo sintético
+- X58 [Alta de tecnología](../specialists/77.md) · expediente de ficha temporal
+- X59 [Obsolescencia](../specialists/78.md) · registro de referencias
+- X60 [Cierre de auditoría](../specialists/79.md) · acta de control
+- T201 [Windows Server](../specialists/82.md) · exportación de política resultante y estado del equipo de Windows Server
+- T202 [Microsoft Defender](../specialists/83.md) · exportación de política resultante y estado del equipo de Microsoft Defender
+- T203 [Windows Firewall](../specialists/84.md) · exportación de política resultante y estado del equipo de Windows Firewall
+- T204 [Group Policy](../specialists/85.md) · exportación de política resultante y estado del equipo de Group Policy
+- T205 [BitLocker](../specialists/81.md) · exportación de política resultante y estado del equipo de BitLocker
+- T206 [PowerShell](../specialists/81.md) · exportación de política resultante y estado del equipo de PowerShell
+- T207 [IIS](../specialists/82.md) · exportación de política resultante y estado del equipo de IIS
+- T208 [SMB](../specialists/82.md) · exportación de política resultante y estado del equipo de SMB
+- T209 [Windows Update](../specialists/81.md) · exportación de política resultante y estado del equipo de Windows Update
+- T210 [Windows Task Scheduler](../specialists/82.md) · exportación de política resultante y estado del equipo de Windows Task Scheduler
+- T211 [Red Hat Enterprise Linux](../specialists/86.md) · perfil de host y extracto administrativo saneado de Red Hat Enterprise Linux
+- T212 [AlmaLinux](../specialists/86.md) · perfil de host y extracto administrativo saneado de AlmaLinux
+- T213 [UFW](../specialists/87.md) · perfil de host y extracto administrativo saneado de UFW
+- T214 [nftables](../specialists/87.md) · perfil de host y extracto administrativo saneado de nftables
+- T215 [iptables](../specialists/87.md) · perfil de host y extracto administrativo saneado de iptables
+- T216 [firewalld](../specialists/87.md) · perfil de host y extracto administrativo saneado de firewalld
+- T217 [SELinux](../specialists/86.md) · perfil de host y extracto administrativo saneado de SELinux
+- T218 [AppArmor](../specialists/86.md) · perfil de host y extracto administrativo saneado de AppArmor
+- T219 [auditd](../specialists/86.md) · perfil de host y extracto administrativo saneado de auditd
+- T220 [journald](../specialists/86.md) · perfil de host y extracto administrativo saneado de journald
+- T221 [FileVault](../specialists/88.md) · informe de gestión de macOS por equipo y usuario de FileVault
+- T222 [Gatekeeper](../specialists/88.md) · informe de gestión de macOS por equipo y usuario de Gatekeeper
+- T223 [XProtect](../specialists/88.md) · informe de gestión de macOS por equipo y usuario de XProtect
+- T224 [System Integrity Protection](../specialists/88.md) · informe de gestión de macOS por equipo y usuario de System Integrity Protection
+- T225 [macOS Firewall](../specialists/88.md) · informe de gestión de macOS por equipo y usuario de macOS Firewall
+- T226 [Packet Filter](../specialists/88.md) · informe de gestión de macOS por equipo y usuario de Packet Filter
+- T227 [Llavero de macOS](../specialists/89.md) · informe de gestión de macOS por equipo y usuario de Llavero de macOS
+- T228 [Time Machine](../specialists/89.md) · informe de gestión de macOS por equipo y usuario de Time Machine
+- T229 [LaunchAgents](../specialists/89.md) · informe de gestión de macOS por equipo y usuario de LaunchAgents
+- T230 [LaunchDaemons](../specialists/89.md) · informe de gestión de macOS por equipo y usuario de LaunchDaemons
+- T231 [Homebrew](../specialists/99.md) · inventario corporativo autorizado de Homebrew
+- T232 [Fail2ban](../specialists/86.md) · inventario corporativo autorizado de Fail2ban
+- T233 [Cron](../specialists/86.md) · inventario corporativo autorizado de Cron
+- T234 [Visual Studio Code](../specialists/99.md) · inventario corporativo autorizado de Visual Studio Code
+- T235 [Visual Studio](../specialists/99.md) · inventario corporativo autorizado de Visual Studio
+- T236 [Agente de programación](../specialists/100.md) · inventario corporativo autorizado de Agente de programación
+- T237 [Claude Code](../specialists/100.md) · inventario corporativo autorizado de Claude Code
+- T238 [Git](../specialists/99.md) · inventario corporativo autorizado de Git
+- T239 [Windows Subsystem for Linux](../specialists/99.md) · inventario corporativo autorizado de Windows Subsystem for Linux
+- T240 [Microsoft Defender for Endpoint](../specialists/83.md) · inventario corporativo autorizado de Microsoft Defender for Endpoint
+- T241 [OpenWrt](../specialists/94.md) · matriz de conectividad aprobada y estado del proveedor de OpenWrt
+- T242 [pfSense](../specialists/94.md) · matriz de conectividad aprobada y estado del proveedor de pfSense
+- T243 [OPNsense](../specialists/94.md) · matriz de conectividad aprobada y estado del proveedor de OPNsense
+- T244 [UniFi Network](../specialists/95.md) · matriz de conectividad aprobada y estado del proveedor de UniFi Network
+- T245 [Wi-Fi](../specialists/95.md) · matriz de conectividad aprobada y estado del proveedor de Wi-Fi
+- T246 [IPP](../specialists/97.md) · matriz de conectividad aprobada y estado del proveedor de IPP
+- T247 [ONVIF](../specialists/97.md) · matriz de conectividad aprobada y estado del proveedor de ONVIF
+- T248 [MQTT](../specialists/97.md) · matriz de conectividad aprobada y estado del proveedor de MQTT
+- T249 [Azure Firewall](../specialists/91.md) · matriz de conectividad aprobada y estado del proveedor de Azure Firewall
+- T250 [AWS Network Firewall](../specialists/91.md) · matriz de conectividad aprobada y estado del proveedor de AWS Network Firewall
+- D01 [Encargo de funcionalidad](../specialists/40.md) · ficha de producto
+- D02 [Límites de servicio](../specialists/51.md) · contrato de arquitectura
+- D03 [Interfaz de entrada](../specialists/08.md) · contrato de datos sintéticos
+- D04 [Salida de aplicación](../specialists/07.md) · muestra ficticia de respuestas
+- D05 [Evolución de API](../specialists/09.md) · contrato versionado
+- D06 [Operación de negocio](../specialists/12.md) · matriz de transición
+- D07 [Escrituras concurrentes](../specialists/50.md) · prueba funcional aislada
+- D08 [Tarea interrumpida](../specialists/52.md) · acta de reanudación
+- D09 [Contenido de terceros](../specialists/10.md) · inventario de extensiones
+- D10 [Cliente instalado](../specialists/11.md) · acta de instalación ficticia
+- D11 [Sesión de aplicación](../specialists/14.md) · contrato de sesión
+- D12 [Archivos de aplicación](../specialists/18.md) · inventario de documentos ficticios
+- D13 [Contrato con proveedor](../specialists/75.md) · ficha técnica de integración
+- D14 [Errores y diagnóstico](../specialists/29.md) · resultados de manejo de fallo
+- D15 [Compatibilidad de datos](../specialists/102.md) · matriz de versiones
+- D16 [Componente compartido](../specialists/25.md) · contrato de librería
+- D17 [Vista compartida](../specialists/49.md) · matriz de interfaz
+- D18 [Compartir conversaciones](../specialists/64.md) · acta sintética con dos empresas
+- D19 [Aceptación defensiva](../specialists/41.md) · expediente de pruebas aisladas
+- D20 [Salida de desarrollo](../specialists/41.md) · acta de entrega a publicación
+- R01 [Candidata de publicación](../specialists/101.md) · ficha de entrega
+- R02 [Revisión de repositorio](../specialists/24.md) · acta de integración
+- R03 [Compilación controlada](../specialists/25.md) · expediente de build
+- R04 [Canal de entrega](../specialists/24.md) · política CI y CD
+- R05 [Entornos separados](../specialists/21.md) · inventario de entornos
+- R06 [Preparación de infraestructura](../specialists/53.md) · acta de disponibilidad
+- R07 [Antes de migrar](../specialists/102.md) · plan de migración
+- R08 [Validación de migración](../specialists/102.md) · acta de consistencia
+- R09 [Entrega de contenedores](../specialists/22.md) · registro de promoción
+- R10 [Publicación gradual](../specialists/23.md) · registro por etapa
+- R11 [Ejecución autorizada](../specialists/101.md) · bitácora de cambio
+- R12 [Servicio tras publicar](../specialists/104.md) · evidencias posteriores
+- R13 [Trabajos tras publicar](../specialists/104.md) · acta de continuidad
+- R14 [Retorno de aplicación](../specialists/103.md) · plan de reversión
+- R15 [Recuperación de datos separada](../specialists/103.md) · decisión del custodio
+- R16 [Cierre de publicación](../specialists/101.md) · acta final
+- P01 [Disponibilidad por servicio](../specialists/105.md) · serie temporal de indicadores
+- P02 [CPU y memoria](../specialists/106.md) · informe de capacidad
+- P03 [Almacenamiento operativo](../specialists/106.md) · informe de volúmenes
+- P04 [Procesos persistentes](../specialists/105.md) · historial de servicios
+- P05 [Mantenimiento diario](../specialists/107.md) · parte operativo
+- P06 [Mantenimiento semanal](../specialists/107.md) · acta semanal
+- P07 [Mantenimiento mensual](../specialists/107.md) · acta mensual
+- P08 [Ciclo de parches](../specialists/34.md) · calendario del proveedor
+- P09 [Desviación operativa](../specialists/33.md) · comparativa de referencia
+- P10 [Monitorización de trabajos](../specialists/29.md) · serie de tareas
+- P11 [Vigilancia de copias](../specialists/19.md) · informe de backup
+- P12 [Continuidad trimestral](../specialists/74.md) · acta del simulacro
+- P13 [Presupuesto operativo](../specialists/76.md) · desglose agregado
+- P14 [Proveedor en producción](../specialists/27.md) · parte de proveedor
+- P15 [Certificados y dominios](../specialists/06.md) · inventario de vigencias
+- P16 [Ensayo de pérdida del host](../specialists/98.md) · acta de continuidad aislada
+- P17 [Cierre de incidencia](../specialists/72.md) · registro posterior
+- P18 [Cambio de guardia](../specialists/105.md) · acta de traspaso
+- S01 [Puesto Windows](../specialists/81.md) · informe de equipo
+- S02 [Funciones Windows Server](../specialists/82.md) · matriz de funciones
+- S03 [Salud EDR](../specialists/83.md) · consola de protección censurada
+- S04 [Políticas de dominio](../specialists/85.md) · informe de directiva resultante
+- S05 [Servidor Linux](../specialists/86.md) · informe del host
+- S06 [Ejecución programada Linux](../specialists/54.md) · inventario de tareas
+- S07 [Puesto macOS](../specialists/88.md) · estado de seguridad de macOS
+- S08 [Privacidad en macOS](../specialists/89.md) · matriz de permisos por aplicación
+- S09 [Puesto de programación](../specialists/99.md) · perfil de desarrollo
+- S10 [Puesto de agente IA](../specialists/100.md) · política de permisos del agente
+- S11 [Periféricos e IoT](../specialists/97.md) · inventario de dispositivos
+- S12 [Hipervisor y huésped](../specialists/55.md) · perfil de virtualización
+- N01 [Política de puertos](../specialists/90.md) · matriz autorizada de servicio y zona
+- N02 [Accesibilidad desde Internet](../specialists/91.md) · mapa de publicación y prueba administrativa fechada
+- N03 [Coherencia de firewall](../specialists/90.md) · comparativa de capas
+- N04 [Filtrado por perfil Windows](../specialists/84.md) · informe resultante de firewall
+- N05 [Filtrado efectivo Linux](../specialists/87.md) · exportación del gestor responsable
+- N06 [Filtrado efectivo macOS](../specialists/88.md) · informe de aplicaciones y servicios
+- N07 [Router y red doméstica](../specialists/94.md) · inventario de red privada
+- N08 [Redes inalámbricas](../specialists/95.md) · matriz de acceso WiFi
+- N09 [Administración a distancia](../specialists/93.md) · registro de soporte
+- N10 [Publicación mediante proxy](../specialists/58.md) · contrato de borde
+- N11 [Túnel entre redes](../specialists/57.md) · inventario de túneles
+- N12 [Red de contenedores](../specialists/04.md) · mapa efectivo de publicación
+- B01 [Exposición de base de datos](../specialists/92.md) · política de consumidores y constancia de alcance
+- B02 [Motor SQL](../specialists/109.md) · matriz de instancia y roles
+- B03 [Colecciones y cachés](../specialists/110.md) · matriz de almacenes
+- B04 [Mantenimiento de datos](../specialists/108.md) · informe agregado del motor
+- B05 [Recuperación consistente](../specialists/111.md) · acta de restauración aislada
+- B06 [Resultados analíticos](../specialists/112.md) · prueba de conjuntos ficticios
+- B07 [Objetos privados](../specialists/113.md) · política de contenedor
+- B08 [NAS empresarial](../specialists/96.md) · expediente de almacenamiento
+- G01 [Revocación federada](../specialists/120.md) · prueba de baja sintética
+- G02 [Acciones críticas](../specialists/38.md) · matriz funcional
+- G03 [Aislamiento transversal](../specialists/37.md) · informe sintético A y B
+- G04 [Datos de funcionalidad](../specialists/68.md) · ficha de tratamiento
+- G05 [Delegación de agente](../specialists/114.md) · traza ficticia de delegación
+- G06 [Datos de inferencia](../specialists/115.md) · ficha de modelo
+- G07 [Límites de automatización](../specialists/116.md) · presupuesto por operación
+- G08 [Índice RAG](../specialists/117.md) · prueba sintética por organización
+- G09 [Autorización MCP](../specialists/118.md) · ficha de conector y consentimiento
+- G10 [Aprobación de acción externa](../specialists/119.md) · expediente sintético
+- G11 [Anomalías de actividad](../specialists/36.md) · línea temporal censurada
+- G12 [Priorización operativa](../specialists/70.md) · boletín y evidencia de versión
+- G13 [Dictamen transversal](../specialists/32.md) · acta de departamentos
+- G14 [Regresión del supervisor](../specialists/80.md) · prueba de ciclo completo
+- E01 [Cambio de IBAN](../specialists/133.md) · acta de simulación y procedimiento de confirmación · Cambio de IBAN · beneficiario y mandato
+- E02 [Supuesta dirección ejecutiva](../specialists/134.md) · acta de simulación y procedimiento de confirmación · Supuesta dirección ejecutiva · solicitud excepcional
+- E03 [Phishing](../specialists/136.md) · acta de simulación y procedimiento de confirmación · Phishing · mensaje sospechoso
+- E04 [Vishing](../specialists/134.md) · acta de simulación y procedimiento de confirmación · Vishing · llamada entrante
+- E05 [Recuperación por soporte](../specialists/135.md) · acta de simulación y procedimiento de confirmación · Recuperación por soporte · restablecimiento de cuenta
+- E06 [Deepfakes](../specialists/134.md) · acta de simulación y procedimiento de confirmación · Deepfakes · videollamada con instrucciones
+- E07 [Alta de proveedor de pago](../specialists/133.md) · acta de simulación y procedimiento de confirmación · Alta de proveedor de pago · datos de proveedor
+- E08 [Mensajería de soporte](../specialists/135.md) · acta de simulación y procedimiento de confirmación · Mensajería de soporte · ticket de acceso
+- T251 [Microsoft Attack Simulation Training](../specialists/134.md) · acta de simulación y procedimiento de confirmación · Microsoft Attack Simulation Training · campaña formativa
+- T252 [KnowBe4](../specialists/134.md) · acta de simulación y procedimiento de confirmación · KnowBe4 · plantilla de simulación
+- T253 [Cofense Reporter](../specialists/134.md) · acta de simulación y procedimiento de confirmación · Cofense Reporter · aviso del usuario
+- T254 [Hoxhunt](../specialists/134.md) · acta de simulación y procedimiento de confirmación · Hoxhunt · ejercicio de identificación
+- T255 [Proofpoint Security Awareness](../specialists/134.md) · acta de simulación y procedimiento de confirmación · Proofpoint Security Awareness · colectivo objetivo
+- T256 [Zendesk](../specialists/135.md) · acta de simulación y procedimiento de confirmación · Zendesk · petición de recuperación
+- T257 [DocuSign](../specialists/133.md) · acta de simulación y procedimiento de confirmación · DocuSign · solicitud de firma
+- E09 [Alta de empleado](../specialists/137.md) · matriz de puestos y actas minimizadas de alta, cambio y salida · Alta de empleado · permisos iniciales
+- E10 [Personal temporal](../specialists/137.md) · matriz de puestos y actas minimizadas de alta, cambio y salida · Personal temporal · fin de contrato
+- E11 [Formación de desarrollo](../specialists/138.md) · matriz de puestos y actas minimizadas de alta, cambio y salida · Formación de desarrollo · ejercicio por rol
+- E12 [Formación de guardia](../specialists/138.md) · matriz de puestos y actas minimizadas de alta, cambio y salida · Formación de guardia · relevo de incidencias
+- E13 [Formación de finanzas](../specialists/138.md) · matriz de puestos y actas minimizadas de alta, cambio y salida · Formación de finanzas · ejercicio de pago
+- E14 [Cambio de departamento](../specialists/139.md) · matriz de puestos y actas minimizadas de alta, cambio y salida · Cambio de departamento · privilegios previos
+- E15 [Salida de personal](../specialists/139.md) · matriz de puestos y actas minimizadas de alta, cambio y salida · Salida de personal · cuentas y delegaciones
+- T258 [Workday](../specialists/137.md) · matriz de puestos y actas minimizadas de alta, cambio y salida · Workday · estado laboral
+- T259 [BambooHR](../specialists/137.md) · matriz de puestos y actas minimizadas de alta, cambio y salida · BambooHR · fecha efectiva
+- T260 [Factorial](../specialists/137.md) · matriz de puestos y actas minimizadas de alta, cambio y salida · Factorial · documento laboral
+- T261 [SAP SuccessFactors](../specialists/137.md) · matriz de puestos y actas minimizadas de alta, cambio y salida · SAP SuccessFactors · unidad organizativa
+- T262 [Moodle](../specialists/138.md) · matriz de puestos y actas minimizadas de alta, cambio y salida · Moodle · curso obligatorio
+- T263 [Cornerstone OnDemand](../specialists/138.md) · matriz de puestos y actas minimizadas de alta, cambio y salida · Cornerstone OnDemand · matrícula de formación
+- T264 [Personio](../specialists/139.md) · matriz de puestos y actas minimizadas de alta, cambio y salida · Personio · tarea de salida
+- T265 [Rippling](../specialists/139.md) · matriz de puestos y actas minimizadas de alta, cambio y salida · Rippling · retirada de aplicaciones
+- E16 [Consulta fuera de función](../specialists/140.md) · expediente autorizado con contexto laboral minimizado · Consulta fuera de función · lectura excepcional
+- E17 [Exportación atípica](../specialists/142.md) · expediente autorizado con contexto laboral minimizado · Exportación atípica · volumen por función
+- E18 [Revisión laboral autorizada](../specialists/141.md) · expediente autorizado con contexto laboral minimizado · Revisión laboral autorizada · mandato de investigación
+- E19 [Transferencia a nube personal](../specialists/142.md) · expediente autorizado con contexto laboral minimizado · Transferencia a nube personal · destino de datos
+- E20 [Conflicto de funciones](../specialists/140.md) · expediente autorizado con contexto laboral minimizado · Conflicto de funciones · autor y aprobador
+- E21 [Acceso de investigadores](../specialists/141.md) · expediente autorizado con contexto laboral minimizado · Acceso de investigadores · historial de consulta
+- E22 [Soporte extraorganizativo](../specialists/142.md) · expediente autorizado con contexto laboral minimizado · Soporte extraorganizativo · delegación remota
+- E23 [Reporte confidencial](../specialists/140.md) · expediente autorizado con contexto laboral minimizado · Reporte confidencial · canal de recepción
+- T266 [Microsoft Purview Insider Risk Management](../specialists/141.md) · expediente autorizado con contexto laboral minimizado · Microsoft Purview Insider Risk Management · caso seudonimizado
+- T267 [Microsoft Purview DLP](../specialists/142.md) · expediente autorizado con contexto laboral minimizado · Microsoft Purview DLP · política de salida
+- T268 [Forcepoint DLP](../specialists/142.md) · expediente autorizado con contexto laboral minimizado · Forcepoint DLP · transferencia clasificada
+- T269 [Symantec DLP](../specialists/142.md) · expediente autorizado con contexto laboral minimizado · Symantec DLP · incidente de salida
+- T270 [Varonis](../specialists/140.md) · expediente autorizado con contexto laboral minimizado · Varonis · actividad de fichero
+- T271 [Proofpoint Insider Threat Management](../specialists/141.md) · expediente autorizado con contexto laboral minimizado · Proofpoint Insider Threat Management · datos de investigación
+- T272 [Netskope](../specialists/142.md) · expediente autorizado con contexto laboral minimizado · Netskope · destino SaaS
+- E24 [Sala de servidores](../specialists/143.md) · actas de mantenimiento y acceso físico sin planos sensibles · Sala de servidores · registro de entradas
+- E25 [Suministro eléctrico](../specialists/144.md) · actas de mantenimiento y acceso físico sin planos sensibles · Suministro eléctrico · carga crítica
+- E26 [Protección contra incendios](../specialists/145.md) · actas de mantenimiento y acceso físico sin planos sensibles · Protección contra incendios · certificado de inspección
+- E27 [Refrigeración de sala](../specialists/145.md) · actas de mantenimiento y acceso físico sin planos sensibles · Refrigeración de sala · alarma ambiental
+- E28 [Custodia de racks](../specialists/143.md) · actas de mantenimiento y acceso físico sin planos sensibles · Custodia de racks · inventario de llaves
+- E29 [Destrucción de soportes](../specialists/143.md) · actas de mantenimiento y acceso físico sin planos sensibles · Destrucción de soportes · cadena de entrega
+- E30 [Inundación de instalaciones](../specialists/145.md) · actas de mantenimiento y acceso físico sin planos sensibles · Inundación de instalaciones · continuidad de servicio
+- T273 [APC Smart-UPS](../specialists/144.md) · actas de mantenimiento y acceso físico sin planos sensibles · APC Smart-UPS · autonomía registrada
+- T274 [Eaton Intelligent Power Manager](../specialists/144.md) · actas de mantenimiento y acceso físico sin planos sensibles · Eaton Intelligent Power Manager · secuencia de apagado
+- T275 [Schneider EcoStruxure IT](../specialists/145.md) · actas de mantenimiento y acceso físico sin planos sensibles · Schneider EcoStruxure IT · umbral ambiental
+- T276 [Genetec Security Center](../specialists/143.md) · actas de mantenimiento y acceso físico sin planos sensibles · Genetec Security Center · perfil de visitante
+- T277 [LenelS2 OnGuard](../specialists/143.md) · actas de mantenimiento y acceso físico sin planos sensibles · LenelS2 OnGuard · zona de acceso
+- T278 [HID Origo](../specialists/143.md) · actas de mantenimiento y acceso físico sin planos sensibles · HID Origo · credencial física
+- T279 [Axis Camera Station](../specialists/145.md) · actas de mantenimiento y acceso físico sin planos sensibles · Axis Camera Station · grabación de acceso
+- T280 [Vertiv Power Insight](../specialists/144.md) · actas de mantenimiento y acceso físico sin planos sensibles · Vertiv Power Insight · servicio de alimentación
+- E31 [Seguridad funcional](../specialists/146.md) · inventario de ingeniería y actas de seguridad de proceso · Seguridad funcional · interdependencia con control
+- E32 [Zonas y conductos OT](../specialists/147.md) · inventario de ingeniería y actas de seguridad de proceso · Zonas y conductos OT · matriz de flujos
+- E33 [Recuperación de PLC](../specialists/148.md) · inventario de ingeniería y actas de seguridad de proceso · Recuperación de PLC · copia del proyecto
+- E34 [Soporte remoto industrial](../specialists/149.md) · inventario de ingeniería y actas de seguridad de proceso · Soporte remoto industrial · ventana del fabricante
+- E35 [Histórico industrial](../specialists/147.md) · inventario de ingeniería y actas de seguridad de proceso · Histórico industrial · datos de planta
+- E36 [Operación degradada](../specialists/146.md) · inventario de ingeniería y actas de seguridad de proceso · Operación degradada · procedimiento manual
+- E37 [Cambio de lógica industrial](../specialists/149.md) · inventario de ingeniería y actas de seguridad de proceso · Cambio de lógica industrial · orden de trabajo
+- E38 [Inventario pasivo OT](../specialists/148.md) · inventario de ingeniería y actas de seguridad de proceso · Inventario pasivo OT · versión de ingeniería
+- T281 [Siemens TIA Portal](../specialists/148.md) · inventario de ingeniería y actas de seguridad de proceso · Siemens TIA Portal · proyecto de automatización
+- T282 [Siemens WinCC](../specialists/146.md) · inventario de ingeniería y actas de seguridad de proceso · Siemens WinCC · roles de operador
+- T283 [Rockwell Studio 5000](../specialists/149.md) · inventario de ingeniería y actas de seguridad de proceso · Rockwell Studio 5000 · revisión de proyecto
+- T284 [Ignition SCADA](../specialists/147.md) · inventario de ingeniería y actas de seguridad de proceso · Ignition SCADA · pasarela industrial
+- T285 [OPC UA](../specialists/147.md) · inventario de ingeniería y actas de seguridad de proceso · OPC UA · relación de confianza
+- T286 [Modbus TCP](../specialists/147.md) · inventario de ingeniería y actas de seguridad de proceso · Modbus TCP · comunicaciones declaradas
+- T287 [BACnet](../specialists/146.md) · inventario de ingeniería y actas de seguridad de proceso · BACnet · automatización de edificio
+- E39 [Cadena de arranque](../specialists/150.md) · inventario por modelo y acta de recuperación del fabricante · Cadena de arranque · estado de inicio
+- E40 [Inventario de placas](../specialists/151.md) · inventario por modelo y acta de recuperación del fabricante · Inventario de placas · revisión física
+- E41 [Recuperación de arranque](../specialists/152.md) · inventario por modelo y acta de recuperación del fabricante · Recuperación de arranque · material de recuperación
+- E42 [Periféricos actualizables](../specialists/151.md) · inventario por modelo y acta de recuperación del fabricante · Periféricos actualizables · origen de actualización
+- E43 [Baja de hardware](../specialists/152.md) · inventario por modelo y acta de recuperación del fabricante · Baja de hardware · soporte persistente
+- E44 [Consola de gestión física](../specialists/150.md) · inventario por modelo y acta de recuperación del fabricante · Consola de gestión física · acceso de gestión
+- E45 [Ciclo de microcódigo](../specialists/151.md) · inventario por modelo y acta de recuperación del fabricante · Ciclo de microcódigo · versión declarada
+- T288 [UEFI](../specialists/150.md) · inventario por modelo y acta de recuperación del fabricante · UEFI · política de arranque
+- T289 [Secure Boot](../specialists/150.md) · inventario por modelo y acta de recuperación del fabricante · Secure Boot · estado efectivo
+- T290 [TPM 2.0](../specialists/152.md) · inventario por modelo y acta de recuperación del fabricante · TPM 2.0 · dependencias de recuperación
+- T291 [Dell iDRAC](../specialists/151.md) · inventario por modelo y acta de recuperación del fabricante · Dell iDRAC · firmware del controlador
+- T292 [HPE iLO](../specialists/151.md) · inventario por modelo y acta de recuperación del fabricante · HPE iLO · gestión fuera de banda
+- T293 [Lenovo XClarity](../specialists/151.md) · inventario por modelo y acta de recuperación del fabricante · Lenovo XClarity · inventario de chasis
+- T294 [Intel AMT](../specialists/152.md) · inventario por modelo y acta de recuperación del fabricante · Intel AMT · ciclo de aprovisionamiento
+- T295 [fwupd](../specialists/151.md) · inventario por modelo y acta de recuperación del fabricante · fwupd · actualización de equipo
+- E46 [Cobertura ante DDoS](../specialists/153.md) · serie de capacidad, contrato de protección y ejercicio de mesa · Cobertura ante DDoS · servicios publicados
+- E47 [Capacidad por organización](../specialists/154.md) · serie de capacidad, contrato de protección y ejercicio de mesa · Capacidad por organización · presupuesto por cliente
+- E48 [Escalado al operador](../specialists/155.md) · serie de capacidad, contrato de protección y ejercicio de mesa · Escalado al operador · contacto de emergencia
+- E49 [Degradación controlada](../specialists/154.md) · serie de capacidad, contrato de protección y ejercicio de mesa · Degradación controlada · funciones prioritarias
+- E50 [Continuidad DNS](../specialists/153.md) · serie de capacidad, contrato de protección y ejercicio de mesa · Continuidad DNS · dependencia de resolución
+- E51 [Coste de escalado](../specialists/154.md) · serie de capacidad, contrato de protección y ejercicio de mesa · Coste de escalado · presupuesto de infraestructura
+- E52 [Retirada de contención](../specialists/155.md) · serie de capacidad, contrato de protección y ejercicio de mesa · Retirada de contención · decisión de normalización
+- E53 [Cobertura del origen](../specialists/153.md) · serie de capacidad, contrato de protección y ejercicio de mesa · Cobertura del origen · arquitectura aprobada
+- T296 [AWS Shield](../specialists/153.md) · serie de capacidad, contrato de protección y ejercicio de mesa · AWS Shield · ámbito contratado
+- T297 [Azure DDoS Protection](../specialists/154.md) · serie de capacidad, contrato de protección y ejercicio de mesa · Azure DDoS Protection · recursos asociados
+- T298 [Google Cloud Armor](../specialists/155.md) · serie de capacidad, contrato de protección y ejercicio de mesa · Google Cloud Armor · política de borde
+- T299 [Cloudflare Magic Transit](../specialists/153.md) · serie de capacidad, contrato de protección y ejercicio de mesa · Cloudflare Magic Transit · tráfico contratado
+- T300 [Akamai Prolexic](../specialists/155.md) · serie de capacidad, contrato de protección y ejercicio de mesa · Akamai Prolexic · procedimiento de activación
+- T301 [Fastly DDoS Protection](../specialists/154.md) · serie de capacidad, contrato de protección y ejercicio de mesa · Fastly DDoS Protection · telemetría del borde
+- T302 [Imperva DDoS Protection](../specialists/155.md) · serie de capacidad, contrato de protección y ejercicio de mesa · Imperva DDoS Protection · gestión de incidentes
+- E54 [Inventario criptográfico](../specialists/156.md) · metadatos de custodia y actas de recuperación sin material secreto · Inventario criptográfico · identificador opaco de clave
+- E55 [Autoridades de certificación](../specialists/157.md) · metadatos de custodia y actas de recuperación sin material secreto · Autoridades de certificación · delegación de emisión
+- E56 [Recuperación de material protegido](../specialists/158.md) · metadatos de custodia y actas de recuperación sin material secreto · Recuperación de material protegido · dependencias históricas
+- E57 [Agilidad criptográfica](../specialists/159.md) · metadatos de custodia y actas de recuperación sin material secreto · Agilidad criptográfica · plan de transición
+- E58 [Separación de custodios](../specialists/156.md) · metadatos de custodia y actas de recuperación sin material secreto · Separación de custodios · autoridad de uso
+- E59 [Revocación de certificados](../specialists/157.md) · metadatos de custodia y actas de recuperación sin material secreto · Revocación de certificados · propagación de retirada
+- E60 [Rotación sin interrupción](../specialists/159.md) · metadatos de custodia y actas de recuperación sin material secreto · Rotación sin interrupción · coexistencia de versiones
+- T303 [AWS KMS](../specialists/156.md) · metadatos de custodia y actas de recuperación sin material secreto · AWS KMS · política de clave
+- T304 [Azure Key Vault](../specialists/157.md) · metadatos de custodia y actas de recuperación sin material secreto · Azure Key Vault · ciclo de certificados
+- T305 [Google Cloud KMS](../specialists/156.md) · metadatos de custodia y actas de recuperación sin material secreto · Google Cloud KMS · ámbito de uso
+- T306 [AWS CloudHSM](../specialists/158.md) · metadatos de custodia y actas de recuperación sin material secreto · AWS CloudHSM · plan de continuidad
+- T307 [HashiCorp Vault](../specialists/156.md) · metadatos de custodia y actas de recuperación sin material secreto · HashiCorp Vault · delegación de custodia
+- T308 [Microsoft AD CS](../specialists/157.md) · metadatos de custodia y actas de recuperación sin material secreto · Microsoft AD CS · plantilla de emisión
+- T309 [Azure Managed HSM](../specialists/158.md) · metadatos de custodia y actas de recuperación sin material secreto · Azure Managed HSM · procedimiento de recuperación
+- T310 [cert-manager](../specialists/159.md) · metadatos de custodia y actas de recuperación sin material secreto · cert-manager · renovación del certificado
+- E61 [Passkeys](../specialists/160.md) · matriz de acceso y pruebas sintéticas de alta, recuperación y revocación · Passkeys · registro de credencial
+- E62 [Zero Trust](../specialists/161.md) · matriz de acceso y pruebas sintéticas de alta, recuperación y revocación · Zero Trust · decisión de acceso
+- E63 [Pérdida de autenticador](../specialists/162.md) · matriz de acceso y pruebas sintéticas de alta, recuperación y revocación · Pérdida de autenticador · mecanismo alternativo
+- E64 [Identidad de carga](../specialists/163.md) · matriz de acceso y pruebas sintéticas de alta, recuperación y revocación · Identidad de carga · delegación de servicio
+- E65 [Acceso desde dispositivo externo](../specialists/161.md) · matriz de acceso y pruebas sintéticas de alta, recuperación y revocación · Acceso desde dispositivo externo · estado del dispositivo
+- E66 [Resistencia al phishing](../specialists/160.md) · matriz de acceso y pruebas sintéticas de alta, recuperación y revocación · Resistencia al phishing · política de factores
+- E67 [Alta asistida de factor](../specialists/162.md) · matriz de acceso y pruebas sintéticas de alta, recuperación y revocación · Alta asistida de factor · cambio de autenticador
+- E68 [Cuentas sin propietario](../specialists/163.md) · matriz de acceso y pruebas sintéticas de alta, recuperación y revocación · Cuentas sin propietario · patrocinador de servicio
+- T311 [WebAuthn](../specialists/160.md) · matriz de acceso y pruebas sintéticas de alta, recuperación y revocación · WebAuthn · asociación de credencial
+- T312 [FIDO2](../specialists/160.md) · matriz de acceso y pruebas sintéticas de alta, recuperación y revocación · FIDO2 · método habilitado
+- T313 [YubiKey](../specialists/162.md) · matriz de acceso y pruebas sintéticas de alta, recuperación y revocación · YubiKey · asignación de llave
+- T314 [Duo Security](../specialists/161.md) · matriz de acceso y pruebas sintéticas de alta, recuperación y revocación · Duo Security · política de acceso
+- T315 [Microsoft Entra Conditional Access](../specialists/161.md) · matriz de acceso y pruebas sintéticas de alta, recuperación y revocación · Microsoft Entra Conditional Access · política efectiva
+- T316 [SPIFFE](../specialists/163.md) · matriz de acceso y pruebas sintéticas de alta, recuperación y revocación · SPIFFE · identidad de servicio
+- T317 [SPIRE](../specialists/163.md) · matriz de acceso y pruebas sintéticas de alta, recuperación y revocación · SPIRE · identidad de carga registrada
+- E69 [Buzones compartidos](../specialists/164.md) · exportación administrativa de flujo, delegaciones y políticas de correo · Buzones compartidos · grupo delegado
+- E70 [Reenvío automático](../specialists/165.md) · exportación administrativa de flujo, delegaciones y políticas de correo · Reenvío automático · destino externo
+- E71 [Permiso de envío delegado](../specialists/164.md) · exportación administrativa de flujo, delegaciones y políticas de correo · Permiso de envío delegado · remitente efectivo
+- E72 [Correo entrante](../specialists/165.md) · exportación administrativa de flujo, delegaciones y políticas de correo · Correo entrante · tratamiento de mensaje simulado
+- E73 [Baja de buzón](../specialists/166.md) · exportación administrativa de flujo, delegaciones y políticas de correo · Baja de buzón · copia y retención
+- E74 [Recuperación de mensajería](../specialists/166.md) · exportación administrativa de flujo, delegaciones y políticas de correo · Recuperación de mensajería · continuidad de entrega
+- E75 [Reglas de bandeja](../specialists/165.md) · exportación administrativa de flujo, delegaciones y políticas de correo · Reglas de bandeja · regla de procesamiento
+- T318 [Microsoft 365](../specialists/164.md) · exportación administrativa de flujo, delegaciones y políticas de correo · Microsoft 365 · administración del tenant
+- T319 [Exchange Online](../specialists/164.md) · exportación administrativa de flujo, delegaciones y políticas de correo · Exchange Online · delegaciones de buzón
+- T320 [Microsoft Defender for Office 365](../specialists/165.md) · exportación administrativa de flujo, delegaciones y políticas de correo · Microsoft Defender for Office 365 · política de correo
+- T321 [Exchange Server](../specialists/164.md) · exportación administrativa de flujo, delegaciones y políticas de correo · Exchange Server · permisos administrativos
+- T322 [Gmail](../specialists/165.md) · exportación administrativa de flujo, delegaciones y políticas de correo · Gmail · enrutamiento corporativo
+- T323 [Mimecast](../specialists/165.md) · exportación administrativa de flujo, delegaciones y políticas de correo · Mimecast · excepción de entrega
+- T324 [Proofpoint Email Protection](../specialists/165.md) · exportación administrativa de flujo, delegaciones y políticas de correo · Proofpoint Email Protection · política de cuarentena
+- T325 [Zoho Mail](../specialists/166.md) · exportación administrativa de flujo, delegaciones y políticas de correo · Zoho Mail · retención del buzón
+- E76 [Datos móviles sin conexión](../specialists/167.md) · informe de gestión de dispositivo y prueba aislada de la aplicación · Datos móviles sin conexión · copia local
+- E77 [Enlaces de aplicación](../specialists/167.md) · informe de gestión de dispositivo y prueba aislada de la aplicación · Enlaces de aplicación · ruta de apertura
+- E78 [Baja selectiva móvil](../specialists/168.md) · informe de gestión de dispositivo y prueba aislada de la aplicación · Baja selectiva móvil · perfil de trabajo
+- E79 [Canal de instalación](../specialists/169.md) · informe de gestión de dispositivo y prueba aislada de la aplicación · Canal de instalación · procedencia del paquete
+- E80 [Equipo móvil perdido](../specialists/168.md) · informe de gestión de dispositivo y prueba aislada de la aplicación · Equipo móvil perdido · acta de retirada
+- E81 [Privacidad en pantalla](../specialists/167.md) · informe de gestión de dispositivo y prueba aislada de la aplicación · Privacidad en pantalla · vista bloqueada
+- E82 [Aplicación empresarial interna](../specialists/169.md) · informe de gestión de dispositivo y prueba aislada de la aplicación · Aplicación empresarial interna · colectivo habilitado
+- E83 [Dispositivo no gestionado](../specialists/168.md) · informe de gestión de dispositivo y prueba aislada de la aplicación · Dispositivo no gestionado · condición de acceso
+- T326 [Android](../specialists/168.md) · informe de gestión de dispositivo y prueba aislada de la aplicación · Android · perfil de trabajo
+- T327 [iOS](../specialists/167.md) · informe de gestión de dispositivo y prueba aislada de la aplicación · iOS · protección de datos de la aplicación
+- T328 [iPadOS](../specialists/167.md) · informe de gestión de dispositivo y prueba aislada de la aplicación · iPadOS · sesión en dispositivo compartido
+- T329 [Android Enterprise](../specialists/168.md) · informe de gestión de dispositivo y prueba aislada de la aplicación · Android Enterprise · inscripción de equipos
+- T330 [Apple Business Manager](../specialists/169.md) · informe de gestión de dispositivo y prueba aislada de la aplicación · Apple Business Manager · asignación de dispositivos
+- T331 [Jamf Pro](../specialists/168.md) · informe de gestión de dispositivo y prueba aislada de la aplicación · Jamf Pro · perfil distribuido
+- T332 [Google Play Console](../specialists/169.md) · informe de gestión de dispositivo y prueba aislada de la aplicación · Google Play Console · canal de publicación
+- E84 [Regla de correlación](../specialists/170.md) · línea temporal de registros minimizados y pruebas de reglas con etiquetas conocidas · Regla de correlación · secuencia sintética
+- E85 [Telemetría interrumpida](../specialists/173.md) · línea temporal de registros minimizados y pruebas de reglas con etiquetas conocidas · Telemetría interrumpida · pérdida de eventos
+- E86 [Triaje de alertas](../specialists/171.md) · línea temporal de registros minimizados y pruebas de reglas con etiquetas conocidas · Triaje de alertas · clasificación inicial
+- E87 [Detección como código](../specialists/170.md) · línea temporal de registros minimizados y pruebas de reglas con etiquetas conocidas · Detección como código · versión de regla
+- E88 [Respuesta orquestada](../specialists/172.md) · línea temporal de registros minimizados y pruebas de reglas con etiquetas conocidas · Respuesta orquestada · acción propuesta
+- E89 [Calidad de sincronización](../specialists/173.md) · línea temporal de registros minimizados y pruebas de reglas con etiquetas conocidas · Calidad de sincronización · desviación temporal
+- E90 [Fatiga de alertas](../specialists/171.md) · línea temporal de registros minimizados y pruebas de reglas con etiquetas conocidas · Fatiga de alertas · supresión temporal
+- T333 [Microsoft Sentinel](../specialists/170.md) · línea temporal de registros minimizados y pruebas de reglas con etiquetas conocidas · Microsoft Sentinel · regla analítica
+- T334 [Splunk Enterprise Security](../specialists/173.md) · línea temporal de registros minimizados y pruebas de reglas con etiquetas conocidas · Splunk Enterprise Security · normalización de eventos
+- T335 [Elastic Security](../specialists/170.md) · línea temporal de registros minimizados y pruebas de reglas con etiquetas conocidas · Elastic Security · regla de detección
+- T336 [Wazuh](../specialists/173.md) · línea temporal de registros minimizados y pruebas de reglas con etiquetas conocidas · Wazuh · estado del agente
+- T337 [IBM QRadar](../specialists/171.md) · línea temporal de registros minimizados y pruebas de reglas con etiquetas conocidas · IBM QRadar · expediente de alerta
+- T338 [Cortex XSOAR](../specialists/172.md) · línea temporal de registros minimizados y pruebas de reglas con etiquetas conocidas · Cortex XSOAR · procedimiento automatizado
+- T339 [Splunk SOAR](../specialists/172.md) · línea temporal de registros minimizados y pruebas de reglas con etiquetas conocidas · Splunk SOAR · conector de respuesta
+- T340 [TheHive](../specialists/171.md) · línea temporal de registros minimizados y pruebas de reglas con etiquetas conocidas · TheHive · expediente de incidente
+- E91 [Procedencia del aviso](../specialists/174.md) · aviso fechado del editor y registro de edición efectiva del componente · Procedencia del aviso · emisor y edición
+- E92 [Cobertura por distribución](../specialists/175.md) · aviso fechado del editor y registro de edición efectiva del componente · Cobertura por distribución · versión del paquete
+- E93 [Revisión de alerta retirada](../specialists/176.md) · aviso fechado del editor y registro de edición efectiva del componente · Revisión de alerta retirada · estado del aviso
+- E94 [Antigüedad de fuentes](../specialists/174.md) · aviso fechado del editor y registro de edición efectiva del componente · Antigüedad de fuentes · fecha de consulta
+- E95 [Afirmación de aplicabilidad](../specialists/175.md) · aviso fechado del editor y registro de edición efectiva del componente · Afirmación de aplicabilidad · declaración del fabricante
+- E96 [Priorización de mantenimiento](../specialists/176.md) · aviso fechado del editor y registro de edición efectiva del componente · Priorización de mantenimiento · impacto de negocio
+- E97 [Corrección compensatoria](../specialists/175.md) · aviso fechado del editor y registro de edición efectiva del componente · Corrección compensatoria · medida transitoria
+- E98 [Confirmación de versión](../specialists/176.md) · aviso fechado del editor y registro de edición efectiva del componente · Confirmación de versión · registro de ejecución
+- T341 [CISA KEV](../specialists/174.md) · aviso fechado del editor y registro de edición efectiva del componente · CISA KEV · registro público
+- T342 [OSV](../specialists/174.md) · aviso fechado del editor y registro de edición efectiva del componente · OSV · aviso de ecosistema
+- T343 [GitHub Advisory Database](../specialists/175.md) · aviso fechado del editor y registro de edición efectiva del componente · GitHub Advisory Database · declaración de paquete
+- T344 [Microsoft Security Update Guide](../specialists/175.md) · aviso fechado del editor y registro de edición efectiva del componente · Microsoft Security Update Guide · actualización publicada
+- T345 [Ubuntu Security Notices](../specialists/175.md) · aviso fechado del editor y registro de edición efectiva del componente · Ubuntu Security Notices · aviso de distribución
+- T346 [Red Hat Security Advisories](../specialists/176.md) · aviso fechado del editor y registro de edición efectiva del componente · Red Hat Security Advisories · estado de actualización
+- T347 [Debian Security Tracker](../specialists/176.md) · aviso fechado del editor y registro de edición efectiva del componente · Debian Security Tracker · decisión de soporte
+- E99 [Inventario de entrega](../specialists/177.md) · manifiesto versionado del artefacto y declaración de procedencia · Inventario de entrega · documento SBOM
+- E100 [Dependencias indirectas](../specialists/180.md) · manifiesto versionado del artefacto y declaración de procedencia · Dependencias indirectas · relaciones declaradas
+- E101 [Procedencia de artefacto](../specialists/179.md) · manifiesto versionado del artefacto y declaración de procedencia · Procedencia de artefacto · atestación de construcción
+- E102 [Estado de afectación VEX](../specialists/178.md) · manifiesto versionado del artefacto y declaración de procedencia · Estado de afectación VEX · dictamen del productor
+- E103 [Repositorio de paquetes](../specialists/180.md) · manifiesto versionado del artefacto y declaración de procedencia · Repositorio de paquetes · origen autorizado
+- E104 [Componentes empaquetados](../specialists/177.md) · manifiesto versionado del artefacto y declaración de procedencia · Componentes empaquetados · alcance de inventario
+- E105 [Custodia de versión](../specialists/179.md) · manifiesto versionado del artefacto y declaración de procedencia · Custodia de versión · evidencia de publicación
+- T348 [CycloneDX](../specialists/177.md) · manifiesto versionado del artefacto y declaración de procedencia · CycloneDX · lista de componentes
+- T349 [SPDX](../specialists/177.md) · manifiesto versionado del artefacto y declaración de procedencia · SPDX · paquete declarado
+- T350 [OpenVEX](../specialists/178.md) · manifiesto versionado del artefacto y declaración de procedencia · OpenVEX · estado comunicado
+- T351 [CSAF](../specialists/178.md) · manifiesto versionado del artefacto y declaración de procedencia · CSAF · árbol de productos
+- T352 [Sigstore](../specialists/179.md) · manifiesto versionado del artefacto y declaración de procedencia · Sigstore · identidad declarada de firma
+- T353 [in-toto](../specialists/179.md) · manifiesto versionado del artefacto y declaración de procedencia · in-toto · evidencia de cada etapa
+- T354 [JFrog Artifactory](../specialists/180.md) · manifiesto versionado del artefacto y declaración de procedencia · JFrog Artifactory · procedencia del paquete
+- T355 [Sonatype Nexus Repository](../specialists/180.md) · manifiesto versionado del artefacto y declaración de procedencia · Sonatype Nexus Repository · repositorio de construcción
+- E106 [Límites entre cuentas](../specialists/181.md) · exportación de políticas efectivas y jerarquía de recursos · Límites entre cuentas · relación entre organizaciones
+- E107 [Permisos heredados cloud](../specialists/182.md) · exportación de políticas efectivas y jerarquía de recursos · Permisos heredados cloud · concesión efectiva
+- E108 [Registro de administración](../specialists/183.md) · exportación de políticas efectivas y jerarquía de recursos · Registro de administración · traza de cambios
+- E109 [Región de alojamiento](../specialists/181.md) · exportación de políticas efectivas y jerarquía de recursos · Región de alojamiento · ubicación de réplicas
+- E110 [Identidad de automatización cloud](../specialists/182.md) · exportación de políticas efectivas y jerarquía de recursos · Identidad de automatización cloud · alcance de servicio
+- E111 [Salida de región](../specialists/183.md) · exportación de políticas efectivas y jerarquía de recursos · Salida de región · continuidad regional
+- E112 [Etiquetado de recursos](../specialists/181.md) · exportación de políticas efectivas y jerarquía de recursos · Etiquetado de recursos · responsable de coste y seguridad
+- E113 [Excepción de publicación cloud](../specialists/182.md) · exportación de políticas efectivas y jerarquía de recursos · Excepción de publicación cloud · política de exposición
+- T356 [AWS Organizations](../specialists/181.md) · exportación de políticas efectivas y jerarquía de recursos · AWS Organizations · restricciones de cuenta
+- T357 [AWS IAM Identity Center](../specialists/182.md) · exportación de políticas efectivas y jerarquía de recursos · AWS IAM Identity Center · asignación de permisos
+- T358 [AWS CloudTrail](../specialists/183.md) · exportación de políticas efectivas y jerarquía de recursos · AWS CloudTrail · eventos administrativos
+- T359 [Azure Policy](../specialists/181.md) · exportación de políticas efectivas y jerarquía de recursos · Azure Policy · resultado de cumplimiento
+- T360 [Azure RBAC](../specialists/182.md) · exportación de políticas efectivas y jerarquía de recursos · Azure RBAC · asignación de rol
+- T361 [Google Cloud IAM](../specialists/182.md) · exportación de políticas efectivas y jerarquía de recursos · Google Cloud IAM · vinculación de identidad
+- T362 [Google Cloud Audit Logs](../specialists/183.md) · exportación de políticas efectivas y jerarquía de recursos · Google Cloud Audit Logs · registros de servicio
+- E114 [Instancia contratada](../specialists/184.md) · inventario de instancias, permisos, integraciones y evidencias de baja · Instancia contratada · cuenta corporativa
+- E115 [Aplicación conectada](../specialists/185.md) · inventario de instancias, permisos, integraciones y evidencias de baja · Aplicación conectada · consentimiento delegado
+- E116 [Baja de integración SaaS](../specialists/186.md) · inventario de instancias, permisos, integraciones y evidencias de baja · Baja de integración SaaS · revocación documentada
+- E117 [Invitado externo SaaS](../specialists/184.md) · inventario de instancias, permisos, integraciones y evidencias de baja · Invitado externo SaaS · vigencia de colaboración
+- E118 [Sincronización de clientes](../specialists/185.md) · inventario de instancias, permisos, integraciones y evidencias de baja · Sincronización de clientes · campos transferidos
+- E119 [Exportación de salida](../specialists/186.md) · inventario de instancias, permisos, integraciones y evidencias de baja · Exportación de salida · portabilidad del conjunto
+- E120 [Automatización entre servicios](../specialists/185.md) · inventario de instancias, permisos, integraciones y evidencias de baja · Automatización entre servicios · actividad en cadena
+- T363 [Shopify](../specialists/184.md) · inventario de instancias, permisos, integraciones y evidencias de baja · Shopify · permisos de administración
+- T364 [HubSpot](../specialists/185.md) · inventario de instancias, permisos, integraciones y evidencias de baja · HubSpot · sincronización de contactos
+- T365 [Salesforce](../specialists/185.md) · inventario de instancias, permisos, integraciones y evidencias de baja · Salesforce · perfil y permisos acumulados
+- T366 [ServiceNow](../specialists/186.md) · inventario de instancias, permisos, integraciones y evidencias de baja · ServiceNow · exportación de expedientes
+- T367 [Notion](../specialists/184.md) · inventario de instancias, permisos, integraciones y evidencias de baja · Notion · página publicada
+- T368 [Airtable](../specialists/185.md) · inventario de instancias, permisos, integraciones y evidencias de baja · Airtable · automatización de base
+- T369 [Atlassian Jira](../specialists/184.md) · inventario de instancias, permisos, integraciones y evidencias de baja · Atlassian Jira · acceso a proyectos
+- T370 [Confluence](../specialists/186.md) · inventario de instancias, permisos, integraciones y evidencias de baja · Confluence · espacio de trabajo
+- E121 [Conjuntos de entrenamiento](../specialists/188.md) · ficha de modelo, procedencia de datos y evaluación con conjuntos ficticios · Conjuntos de entrenamiento · fuente de datos
+- E122 [Ajuste fino](../specialists/188.md) · ficha de modelo, procedencia de datos y evaluación con conjuntos ficticios · Ajuste fino · ejemplos de ajuste
+- E123 [Cadena de modelos](../specialists/187.md) · ficha de modelo, procedencia de datos y evaluación con conjuntos ficticios · Cadena de modelos · artefacto base
+- E124 [Contaminación de conjuntos](../specialists/189.md) · ficha de modelo, procedencia de datos y evaluación con conjuntos ficticios · Contaminación de conjuntos · independencia de evaluación
+- E125 [Deriva del modelo](../specialists/189.md) · ficha de modelo, procedencia de datos y evaluación con conjuntos ficticios · Deriva del modelo · métrica de referencia
+- E126 [Registro de inferencia](../specialists/190.md) · ficha de modelo, procedencia de datos y evaluación con conjuntos ficticios · Registro de inferencia · contenido registrado
+- E127 [Reversión de modelo](../specialists/190.md) · ficha de modelo, procedencia de datos y evaluación con conjuntos ficticios · Reversión de modelo · alternativa de servicio
+- E128 [Retirada de datos IA](../specialists/188.md) · ficha de modelo, procedencia de datos y evaluación con conjuntos ficticios · Retirada de datos IA · derivados documentados
+- T371 [Hugging Face Hub](../specialists/187.md) · ficha de modelo, procedencia de datos y evaluación con conjuntos ficticios · Hugging Face Hub · repositorio de modelo
+- T372 [MLflow](../specialists/190.md) · ficha de modelo, procedencia de datos y evaluación con conjuntos ficticios · MLflow · versión promovida
+- T373 [Kubeflow](../specialists/188.md) · ficha de modelo, procedencia de datos y evaluación con conjuntos ficticios · Kubeflow · conjunto montado
+- T374 [Amazon SageMaker](../specialists/190.md) · ficha de modelo, procedencia de datos y evaluación con conjuntos ficticios · Amazon SageMaker · modelo desplegado
+- T375 [Vertex AI](../specialists/189.md) · ficha de modelo, procedencia de datos y evaluación con conjuntos ficticios · Vertex AI · evaluación por versión
+- T376 [Azure Machine Learning](../specialists/188.md) · ficha de modelo, procedencia de datos y evaluación con conjuntos ficticios · Azure Machine Learning · almacén de datos
+- T377 [Weights and Biases](../specialists/189.md) · ficha de modelo, procedencia de datos y evaluación con conjuntos ficticios · Weights and Biases · seguimiento de experimentos
+- E129 [Preservación inicial](../specialists/191.md) · acta de custodia y línea temporal minimizada de evidencias autorizadas · Preservación inicial · mandato y custodio
+- E130 [Conciliación de relojes](../specialists/192.md) · acta de custodia y línea temporal minimizada de evidencias autorizadas · Conciliación de relojes · línea temporal
+- E131 [Transferencia probatoria](../specialists/191.md) · acta de custodia y línea temporal minimizada de evidencias autorizadas · Transferencia probatoria · acta de entrega
+- E132 [Alcance de análisis](../specialists/193.md) · acta de custodia y línea temporal minimizada de evidencias autorizadas · Alcance de análisis · límites del mandato
+- E133 [Evidencia cloud](../specialists/192.md) · acta de custodia y línea temporal minimizada de evidencias autorizadas · Evidencia cloud · periodo cubierto
+- E134 [Revisión de conclusiones](../specialists/193.md) · acta de custodia y línea temporal minimizada de evidencias autorizadas · Revisión de conclusiones · relación entre hechos e inferencias
+- E135 [Fin de custodia](../specialists/191.md) · acta de custodia y línea temporal minimizada de evidencias autorizadas · Fin de custodia · decisión de conservación
+- T378 [Autopsy](../specialists/191.md) · acta de custodia y línea temporal minimizada de evidencias autorizadas · Autopsy · expediente exportado
+- T379 [Timesketch](../specialists/192.md) · acta de custodia y línea temporal minimizada de evidencias autorizadas · Timesketch · marca temporal importada
+- T380 [Magnet AXIOM](../specialists/193.md) · acta de custodia y línea temporal minimizada de evidencias autorizadas · Magnet AXIOM · informe de análisis
+- T381 [FTK Imager](../specialists/191.md) · acta de custodia y línea temporal minimizada de evidencias autorizadas · FTK Imager · acta de adquisición
+- T382 [EnCase](../specialists/191.md) · acta de custodia y línea temporal minimizada de evidencias autorizadas · EnCase · custodia de expediente
+- T383 [Velociraptor](../specialists/193.md) · acta de custodia y línea temporal minimizada de evidencias autorizadas · Velociraptor · informe entregado
+- T384 [Plaso](../specialists/192.md) · acta de custodia y línea temporal minimizada de evidencias autorizadas · Plaso · cronología entregada
+- T385 [Microsoft Purview eDiscovery](../specialists/193.md) · acta de custodia y línea temporal minimizada de evidencias autorizadas · Microsoft Purview eDiscovery · caso autorizado
+- E136 [Canal de divulgación](../specialists/195.md) · ticket minimizado, acuse, decisión del propietario y comunicación aprobada · Canal de divulgación · ruta de contacto
+- E137 [Política de divulgación](../specialists/194.md) · ticket minimizado, acuse, decisión del propietario y comunicación aprobada · Política de divulgación · alcance publicado
+- E138 [Minimización de reportes](../specialists/195.md) · ticket minimizado, acuse, decisión del propietario y comunicación aprobada · Minimización de reportes · datos adjuntos
+- E139 [Triaje de producto](../specialists/196.md) · ticket minimizado, acuse, decisión del propietario y comunicación aprobada · Triaje de producto · asignación responsable
+- E140 [Coordinación con terceros](../specialists/194.md) · ticket minimizado, acuse, decisión del propietario y comunicación aprobada · Coordinación con terceros · calendario acordado
+- E141 [Confirmación de corrección](../specialists/196.md) · ticket minimizado, acuse, decisión del propietario y comunicación aprobada · Confirmación de corrección · acta del mantenedor
+- E142 [Acuse de recibo](../specialists/195.md) · ticket minimizado, acuse, decisión del propietario y comunicación aprobada · Acuse de recibo · referencia de seguimiento
+- E143 [Cierre de comunicación](../specialists/194.md) · ticket minimizado, acuse, decisión del propietario y comunicación aprobada · Cierre de comunicación · mensaje de resolución
+- T386 [security.txt](../specialists/195.md) · ticket minimizado, acuse, decisión del propietario y comunicación aprobada · security.txt · contacto declarado
+- T387 [GitHub Private Vulnerability Reporting](../specialists/195.md) · ticket minimizado, acuse, decisión del propietario y comunicación aprobada · GitHub Private Vulnerability Reporting · visibilidad del reporte
+- T388 [GitHub Security Advisories](../specialists/194.md) · ticket minimizado, acuse, decisión del propietario y comunicación aprobada · GitHub Security Advisories · borrador de comunicación
+- T389 [GitLab Service Desk](../specialists/196.md) · ticket minimizado, acuse, decisión del propietario y comunicación aprobada · GitLab Service Desk · ticket confidencial
+- T390 [Jira Service Management](../specialists/196.md) · ticket minimizado, acuse, decisión del propietario y comunicación aprobada · Jira Service Management · cola de reportes
+- T391 [Zammad](../specialists/195.md) · ticket minimizado, acuse, decisión del propietario y comunicación aprobada · Zammad · mensaje entrante
+- T392 [Request Tracker](../specialists/194.md) · ticket minimizado, acuse, decisión del propietario y comunicación aprobada · Request Tracker · historial de decisión
+- E144 [Apetito de riesgo](../specialists/197.md) · registro de riesgos, decisiones de dirección y prueba de continuidad · Apetito de riesgo · límite de tolerancia
+- E145 [Análisis de impacto BIA](../specialists/198.md) · registro de riesgos, decisiones de dirección y prueba de continuidad · Análisis de impacto BIA · servicios esenciales
+- E146 [Concentración de proveedores](../specialists/199.md) · registro de riesgos, decisiones de dirección y prueba de continuidad · Concentración de proveedores · dependencia común
+- E147 [Indicadores ejecutivos](../specialists/200.md) · registro de riesgos, decisiones de dirección y prueba de continuidad · Indicadores ejecutivos · tasa de cierre
+- E148 [Presupuesto de seguridad](../specialists/197.md) · registro de riesgos, decisiones de dirección y prueba de continuidad · Presupuesto de seguridad · decisión de inversión
+- E149 [Gestión de crisis](../specialists/198.md) · registro de riesgos, decisiones de dirección y prueba de continuidad · Gestión de crisis · sucesión de autoridad
+- E150 [Auditoría de excepciones](../specialists/200.md) · registro de riesgos, decisiones de dirección y prueba de continuidad · Auditoría de excepciones · excepción vencida
+- T393 [ServiceNow IRM](../specialists/197.md) · registro de riesgos, decisiones de dirección y prueba de continuidad · ServiceNow IRM · ficha de riesgo
+- T394 [Microsoft Purview Compliance Manager](../specialists/200.md) · registro de riesgos, decisiones de dirección y prueba de continuidad · Microsoft Purview Compliance Manager · indicador comunicado
+- T395 [OneTrust](../specialists/199.md) · registro de riesgos, decisiones de dirección y prueba de continuidad · OneTrust · registro de terceros
+- T396 [Archer](../specialists/198.md) · registro de riesgos, decisiones de dirección y prueba de continuidad · Archer · escenario de continuidad
+- T397 [AuditBoard](../specialists/200.md) · registro de riesgos, decisiones de dirección y prueba de continuidad · AuditBoard · hallazgo auditado
+- T398 [LogicGate](../specialists/197.md) · registro de riesgos, decisiones de dirección y prueba de continuidad · LogicGate · flujo de aceptación
+- T399 [ProcessUnity](../specialists/199.md) · registro de riesgos, decisiones de dirección y prueba de continuidad · ProcessUnity · reevaluación de proveedor
+- T400 [Drata](../specialists/200.md) · registro de riesgos, decisiones de dirección y prueba de continuidad · Drata · prueba de control

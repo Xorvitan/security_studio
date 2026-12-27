@@ -1,0 +1,10 @@
+{
+  "id": "SEC-LEARN-0042",
+  "source": "Casos ficticios A y B",
+  "lesson": "Registrar fecha de renovación acreditada",
+  "before": "renovación automática verificada",
+  "after": "renovación automática con última ejecución y próxima fecha documentadas",
+  "test": "Renovación fechada con siguiente ciclo",
+  "negative": "Una promesa sin registro queda NV",
+  "rollback": "Restaurar el paquete anterior validado"
+}

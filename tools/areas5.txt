@@ -1,0 +1,388 @@
+#Ingeniería social y fraude|social-fraud|17|negocio|X32 U13 U33|15|acta de simulación y procedimiento de confirmación|petición de dinero o acceso sin verificación independiente
+Fraude en pagos|Separar al solicitante del aprobador y usar un contacto previamente registrado
+Suplantación de identidad|No aceptar voz, imagen o urgencia como prueba de identidad
+Protección del canal de soporte|Contrastar el cambio solicitado con el procedimiento de recuperación aprobado
+Coordinación de alertas de fraude|Escalar solicitudes anómalas por un canal conocido sin reenviar datos sensibles
+0 Cambio de IBAN|beneficiario y mandato|la confirmación usa el contacto anterior al cambio
+1 Supuesta dirección ejecutiva|solicitud excepcional|se conserva la doble aprobación pese a la urgencia
+3 Phishing|mensaje sospechoso|el receptor conoce un canal de reporte independiente
+1 Vishing|llamada entrante|se devuelve la llamada al directorio oficial
+2 Recuperación por soporte|restablecimiento de cuenta|la autorización se registra antes del restablecimiento
+1 Deepfakes|videollamada con instrucciones|una segunda identidad confirma la petición por otro medio
+0 Alta de proveedor de pago|datos de proveedor|la validación bancaria la realiza una persona distinta
+2 Mensajería de soporte|ticket de acceso|el enlace al expediente no otorga por sí mismo permisos
++1 Microsoft Attack Simulation Training|campaña formativa|solo se incluyen colectivos autorizados y datos ficticios
++1 KnowBe4|plantilla de simulación|la campaña no recoge contraseñas reales
++1 Cofense Reporter|aviso del usuario|el equipo de triaje recibe la referencia completa
++1 Hoxhunt|ejercicio de identificación|se limita la visibilidad de resultados individuales
++1 Proofpoint Security Awareness|colectivo objetivo|las excepciones temporales tienen caducidad
++2 Zendesk|petición de recuperación|la identidad verificada coincide con el titular del ticket
++0 DocuSign|solicitud de firma|el expediente enlaza el firmante con el documento autorizado
+#Seguridad del personal|workforce-security|17|gobierno|U11 U12 X20 X19|0|matriz de puestos y actas minimizadas de alta, cambio y salida|acceso vigente de una persona sin relación autorizada
+0 Responsabilidad de acogida|Vincular la fecha de alta y el patrocinador con el acceso inicial
+1 Formación por función|Medir decisiones correctas ante situaciones propias del puesto
+2 Desvinculación segura|Conciliar identidades, equipos y delegaciones con la fecha efectiva de baja
+0 Alta de empleado|permisos iniciales|el responsable de puesto valida cada función solicitada
+0 Personal temporal|fin de contrato|la vigencia del acceso no supera la autorización
+1 Formación de desarrollo|ejercicio por rol|se evalúa una decisión de diseño sobre datos ficticios
+1 Formación de guardia|relevo de incidencias|la guardia localiza el canal de emergencia sin el sistema principal
+1 Formación de finanzas|ejercicio de pago|el participante reconoce una excepción que exige revisión
+2 Cambio de departamento|privilegios previos|se retiran concesiones incompatibles con la nueva función
+2 Salida de personal|cuentas y delegaciones|el cierre incluye dispositivos y sesiones remotas
++0 Workday|estado laboral|cada identidad activa corresponde a una relación vigente
++0 BambooHR|fecha efectiva|la sincronización distingue bajas futuras y efectivas
++0 Factorial|documento laboral|el expediente solo es visible para el ámbito laboral autorizado
++0 SAP SuccessFactors|unidad organizativa|los cambios de puesto llegan al responsable de accesos
++1 Moodle|curso obligatorio|la acreditación distingue asistencia de evaluación aprobada
++1 Cornerstone OnDemand|matrícula de formación|se conserva solo el resultado necesario
++2 Personio|tarea de salida|cada devolución tiene custodio y cierre acreditado
++2 Rippling|retirada de aplicaciones|el expediente incluye servicios no federados
+#Amenazas internas|insider-risk|17|incidente|G11 X21 X22 U19|22|expediente autorizado con contexto laboral minimizado|extracción no justificada con impacto confirmado o investigación sin autorización
+0 Riesgo interno|Distinguir comportamiento observado de intención y contrastar el motivo operativo
+1 Privacidad laboral|Limitar revisión, retención y destinatarios según el mandato autorizado
+2 Control de egresos|Correlacionar volumen, clasificación, destinatario y permiso en la fecha efectiva
+0 Consulta fuera de función|lectura excepcional|el caso conserva el permiso vigente y su justificación
+2 Exportación atípica|volumen por función|se descartan trabajos programados antes de escalar
+1 Revisión laboral autorizada|mandato de investigación|se excluyen datos personales ajenos al incidente
+2 Transferencia a nube personal|destino de datos|el destinatario figura en la política de intercambio
+0 Conflicto de funciones|autor y aprobador|ningún usuario aprueba su propia excepción
+1 Acceso de investigadores|historial de consulta|cada lectura de evidencia se vincula al expediente
+2 Soporte extraorganizativo|delegación remota|la elevación expira al cerrar la asistencia
+0 Reporte confidencial|canal de recepción|el acceso a la identidad del informante queda delimitado
++1 Microsoft Purview Insider Risk Management|caso seudonimizado|revelar identidad requiere autorización registrada
++2 Microsoft Purview DLP|política de salida|un caso autorizado no produce una acusación automática
++2 Forcepoint DLP|transferencia clasificada|se aplican las excepciones únicamente al colectivo aprobado
++2 Symantec DLP|incidente de salida|el contenido sensible se minimiza en los avisos
++0 Varonis|actividad de fichero|se contrasta el permiso efectivo de la fecha del evento
++1 Proofpoint Insider Threat Management|datos de investigación|el plazo de conservación coincide con el mandato
++2 Netskope|destino SaaS|la cuenta receptora pertenece a una instancia autorizada
+#Seguridad física y ambiental|physical-security|18|recuperar|U23 S11 U40|0|actas de mantenimiento y acceso físico sin planos sensibles|peligro para personas o pérdida de suministro sin alternativa confirmada
+0 Acceso a instalaciones|Separar zonas, visitantes y personal acompañante
+1 Continuidad eléctrica|Conciliar autonomía medida, carga crítica y maniobra de retorno autorizada
+2 Protección ambiental|Revisar actas de especialistas habilitados sin operar equipos físicos
+0 Sala de servidores|registro de entradas|cada visita figura acompañada o autorizada
+1 Suministro eléctrico|carga crítica|las fuentes alternativas cubren la autonomía aprobada
+2 Protección contra incendios|certificado de inspección|la revisión de seguridad humana está vigente
+2 Refrigeración de sala|alarma ambiental|el responsable acredita la entrega de alertas
+0 Custodia de racks|inventario de llaves|cada llave física tiene titular vigente
+0 Destrucción de soportes|cadena de entrega|el certificado identifica el lote retirado
+2 Inundación de instalaciones|continuidad de servicio|el plan contempla una ubicación alternativa
++1 APC Smart-UPS|autonomía registrada|la capacidad medida soporta la carga prevista
++1 Eaton Intelligent Power Manager|secuencia de apagado|el acta de ensayo preserva dependencias críticas
++2 Schneider EcoStruxure IT|umbral ambiental|la alarma llega al equipo responsable de instalaciones
++0 Genetec Security Center|perfil de visitante|la credencial se invalida al terminar la visita
++0 LenelS2 OnGuard|zona de acceso|los permisos de sala no se heredan de zonas comunes
++0 HID Origo|credencial física|el inventario refleja sustituciones y bajas
++2 Axis Camera Station|grabación de acceso|los plazos y audiencia coinciden con la política local
++1 Vertiv Power Insight|servicio de alimentación|las notificaciones tienen una ruta de escalado vigente
+#Seguridad industrial OT|ot-security|18|operacion|U06 U23 X50|1|inventario de ingeniería y actas de seguridad de proceso|cambio que pueda afectar a la seguridad funcional o continuidad sin aval del operador
+0 Coordinación de planta|Dar prioridad a seguridad humana y continuidad. Usar solo documentos entregados por planta
+1 Arquitectura industrial|Conciliar límites de zona y flujos con la matriz de comunicaciones aprobada
+2 Recuperación industrial|Exigir versión compatible y acta de recuperación en entorno separado
+3 Mantenimiento OT|Confirmar ventana, autoridad y límites de asistencia del fabricante
+0 Seguridad funcional|interdependencia con control|la evaluación de seguridad está firmada por ingeniería competente
+1 Zonas y conductos OT|matriz de flujos|las conexiones entre zonas responden a un proceso autorizado
+2 Recuperación de PLC|copia del proyecto|la versión recuperable corresponde al equipo inventariado
+3 Soporte remoto industrial|ventana del fabricante|la autorización identifica equipo, tarea y vigencia
+1 Histórico industrial|datos de planta|la réplica administrativa no requiere mando sobre el proceso
+0 Operación degradada|procedimiento manual|el acta de mesa identifica al responsable de planta
+3 Cambio de lógica industrial|orden de trabajo|el expediente conserva validación previa y retorno viable
+2 Inventario pasivo OT|versión de ingeniería|la documentación identifica equipos sin soporte y su compensación
++2 Siemens TIA Portal|proyecto de automatización|se dispone de una copia independiente y compatible
++0 Siemens WinCC|roles de operador|la visualización se distingue de la autoridad de mando
++3 Rockwell Studio 5000|revisión de proyecto|la aprobación está asociada a la versión entregada
++1 Ignition SCADA|pasarela industrial|los límites entre zonas se reflejan en la documentación
++1 OPC UA|relación de confianza|la lista aprobada corresponde a las aplicaciones de planta
++1 Modbus TCP|comunicaciones declaradas|cada flujo entre zonas tiene finalidad y propietario
++0 BACnet|automatización de edificio|la gestión se limita a personal de instalaciones autorizado
+#Hardware y firmware|firmware-assurance|18|plataforma|U02 U26 U27 X20|2|inventario por modelo y acta de recuperación del fabricante|firmware sin procedencia o recuperación incompatible con el modelo
+0 Confianza de arranque|Comparar política de arranque aprobada y estado acreditado del dispositivo
+1 Mantenimiento de firmware|Diferenciar revisión de placa, edición instalada y soporte efectivo
+2 Recuperación de plataforma|Exigir que la restauración preserve la posibilidad de recuperar los datos protegidos
+0 Cadena de arranque|estado de inicio|la evidencia corresponde al último arranque autorizado
+1 Inventario de placas|revisión física|la versión de firmware corresponde al modelo exacto
+2 Recuperación de arranque|material de recuperación|el custodio acredita recuperabilidad sin revelar secretos
+1 Periféricos actualizables|origen de actualización|el paquete procede del canal verificado del fabricante
+2 Baja de hardware|soporte persistente|se documenta el tratamiento de datos residuales
+0 Consola de gestión física|acceso de gestión|la autoridad de mantenimiento se separa de la sesión ordinaria
+1 Ciclo de microcódigo|versión declarada|el acta del proveedor cubre el procesador instalado
++0 UEFI|política de arranque|los cambios se vinculan con el inventario de equipos
++0 Secure Boot|estado efectivo|el valor operativo coincide con la política de la plataforma
++2 TPM 2.0|dependencias de recuperación|se acredita la custodia antes de cambios de placa
++1 Dell iDRAC|firmware del controlador|hay versión y soporte fechados por servidor
++1 HPE iLO|gestión fuera de banda|el acceso está limitado al personal autorizado
++1 Lenovo XClarity|inventario de chasis|las revisiones se concilian con el fabricante
++2 Intel AMT|ciclo de aprovisionamiento|el estado se revisa tras reasignar un equipo
++1 fwupd|actualización de equipo|el registro corresponde a un origen y dispositivo autorizados
+#Disponibilidad y DDoS|ddos-readiness|19|capacidad|X51 P01 P02 X08 U23|14|serie de capacidad, contrato de protección y ejercicio de mesa|saturación con impacto activo sin escalado o sin ruta de recuperación
+0 Continuidad de borde|Contrastar alcance cubierto con dependencias DNS, entrada y origen
+1 Capacidad de servicio|Separar demanda legítima, degradación de terceros y saturación de recursos
+2 Coordinación anti-DDoS|Validar contactos, tiempos y efectos colaterales con el proveedor sin generar tráfico
+0 Cobertura ante DDoS|servicios publicados|se identifica qué puntos protege realmente el contrato
+1 Capacidad por organización|presupuesto por cliente|la saturación de un cliente no consume la reserva ajena
+2 Escalado al operador|contacto de emergencia|una guardia localiza el canal incluso sin servicio principal
+1 Degradación controlada|funciones prioritarias|el modo reducido mantiene las funciones esenciales
+0 Continuidad DNS|dependencia de resolución|el plan cubre indisponibilidad de un proveedor
+1 Coste de escalado|presupuesto de infraestructura|la alerta precede al agotamiento presupuestario
+2 Retirada de contención|decisión de normalización|el responsable confirma recuperación de usuarios legítimos
+0 Cobertura del origen|arquitectura aprobada|todos los caminos de entrada documentados tienen responsable
++0 AWS Shield|ámbito contratado|el inventario coincide con los recursos protegidos
++1 Azure DDoS Protection|recursos asociados|se acredita la cobertura de las redes previstas
++2 Google Cloud Armor|política de borde|las excepciones temporales tienen responsable y fin
++0 Cloudflare Magic Transit|tráfico contratado|el proveedor confirma alcance y limitaciones
++2 Akamai Prolexic|procedimiento de activación|el contrato identifica responsables y tiempos de respuesta
++1 Fastly DDoS Protection|telemetría del borde|se distinguen demanda legítima y eventos mitigados
++2 Imperva DDoS Protection|gestión de incidentes|el procedimiento incluye retirada y verificación
+#Custodia de claves y PKI|key-management|20|secreto|U10 U15 X01|5|metadatos de custodia y actas de recuperación sin material secreto|riesgo de pérdida de acceso a datos o uso de clave fuera de la autorización
+0 Gobierno de claves|Inventariar propósito, custodio y consumidores sin extraer material criptográfico
+1 Operación de PKI|Distinguir emisión, renovación, revocación y retirada efectiva
+2 Recuperación de claves|Confirmar lectura autorizada de históricos en una réplica aislada
+3 Gestión de criptoperiodos|Determinar ventanas de rotación y dependencia de versiones anteriores
+0 Inventario criptográfico|identificador opaco de clave|se conocen consumidor, finalidad y custodio
+1 Autoridades de certificación|delegación de emisión|el titular de emisión y sus límites están aprobados
+2 Recuperación de material protegido|dependencias históricas|el acta de recuperación acredita lectura de datos sintéticos previos
+3 Agilidad criptográfica|plan de transición|se conocen dependencias y compatibilidad de lectores
+0 Separación de custodios|autoridad de uso|la administración de claves no concede lectura automática de datos
+1 Revocación de certificados|propagación de retirada|los consumidores registran la sustitución efectiva
+3 Rotación sin interrupción|coexistencia de versiones|el cambio conserva acceso legítimo a históricos
++0 AWS KMS|política de clave|los consumidores coinciden con la autorización de uso
++1 Azure Key Vault|ciclo de certificados|se conserva trazabilidad de emisión y renovación
++0 Google Cloud KMS|ámbito de uso|el permiso efectivo se limita al servicio declarado
++2 AWS CloudHSM|plan de continuidad|el acta de recuperación identifica el clúster correcto
++0 HashiCorp Vault|delegación de custodia|las políticas efectivas distinguen entornos y consumidores
++1 Microsoft AD CS|plantilla de emisión|los sujetos y autorizadores corresponden a la finalidad
++2 Azure Managed HSM|procedimiento de recuperación|la custodia independiente está acreditada
++3 cert-manager|renovación del certificado|se demuestra la adopción de la versión nueva por el servicio
+#Identidad avanzada y Zero Trust|identity-assurance|20|sesion|U13 U14 U16 U17 G01 G02|6|matriz de acceso y pruebas sintéticas de alta, recuperación y revocación|identidad privilegiada sin procedimiento de recuperación o factor exigido por política
+0 Autenticación resistente al phishing|Distinguir resistencia a suplantación del mero recuento de factores
+1 Acceso condicional|Comparar identidad, postura del equipo y recurso en cada decisión
+2 Ciclo de autenticadores|Comprobar sustitución por pérdida sin reducir la garantía de identidad
+3 Identidades no humanas|Relacionar cada credencial de carga con una identidad de servicio y un consumidor
+0 Passkeys|registro de credencial|el alta se vincula a la cuenta verificada y al servicio previsto
+1 Zero Trust|decisión de acceso|cada permiso responde a identidad, contexto y sensibilidad del recurso
+2 Pérdida de autenticador|mecanismo alternativo|la recuperación mantiene la garantía exigida para la cuenta
+3 Identidad de carga|delegación de servicio|la autorización solo cubre la carga y audiencia previstas
+1 Acceso desde dispositivo externo|estado del dispositivo|la política contempla pérdida de confianza durante la sesión
+0 Resistencia al phishing|política de factores|los administradores disponen del método requerido por su nivel de riesgo
+2 Alta asistida de factor|cambio de autenticador|la verificación no depende exclusivamente del canal que se sustituye
+3 Cuentas sin propietario|patrocinador de servicio|cada excepción tiene responsable y vencimiento
++0 WebAuthn|asociación de credencial|la evidencia identifica el servicio y la cuenta de ensayo
++0 FIDO2|método habilitado|su uso real está acreditado para el colectivo previsto
++2 YubiKey|asignación de llave|la baja queda asociada al titular y al inventario
++1 Duo Security|política de acceso|las rutas de excepción conservan auditoría y plazo
++1 Microsoft Entra Conditional Access|política efectiva|se diferencia observación de aplicación efectiva
++3 SPIFFE|identidad de servicio|el dominio de confianza corresponde al entorno aprobado
++3 SPIRE|identidad de carga registrada|las entradas obsoletas quedan retiradas al cambiar la carga
+#Correo empresarial|enterprise-mail|21|acceso|T47 X17 U11 G11|8|exportación administrativa de flujo, delegaciones y políticas de correo|reenvío externo no autorizado o delegación persistente tras una baja
+0 Gobierno del buzón|Distinguir titularidad, lectura delegada y envío en nombre de terceros
+1 Protección de correo|Contrastar la política de entrega con excepciones y resultados observados
+2 Continuidad de mensajería|Conciliar retención, bloqueo de salida y retirada de permisos
+0 Buzones compartidos|grupo delegado|los miembros actuales corresponden a la función del buzón
+1 Reenvío automático|destino externo|cada excepción tiene titular y fecha de expiración
+0 Permiso de envío delegado|remitente efectivo|la autorización cubre la identidad utilizada
+1 Correo entrante|tratamiento de mensaje simulado|el veredicto se corresponde con la política de entrega
+2 Baja de buzón|copia y retención|el contenido conserva la protección al reasignar el buzón
+2 Recuperación de mensajería|continuidad de entrega|el procedimiento de emergencia mantiene límites de privacidad
+1 Reglas de bandeja|regla de procesamiento|los cambios se correlacionan con solicitudes aprobadas
++0 Microsoft 365|administración del tenant|el rol de administrador se limita a tareas justificadas
++0 Exchange Online|delegaciones de buzón|los permisos de envío se revisan de forma independiente
++1 Microsoft Defender for Office 365|política de correo|las exclusiones coinciden con la población aprobada
++0 Exchange Server|permisos administrativos|la gestión del servidor se separa de la lectura de buzones
++1 Gmail|enrutamiento corporativo|las reglas de salida se corresponden con la unidad organizativa
++1 Mimecast|excepción de entrega|cada excepción tiene vigencia y audiencia limitadas
++1 Proofpoint Email Protection|política de cuarentena|la liberación del mensaje conserva decisión y responsable
++2 Zoho Mail|retención del buzón|el tratamiento de bajas cubre alias y delegaciones
+#Seguridad móvil|mobile-platform|21|plataforma|A12 X18 X19 X20|16|informe de gestión de dispositivo y prueba aislada de la aplicación|datos corporativos accesibles tras la retirada de autorización
+0 Protección de aplicaciones móviles|Comprobar límites de almacenamiento, enlaces y exposición de notificaciones
+1 Gestión de dispositivos|Contrastar inscripción, versión soportada y retirada selectiva
+2 Distribución móvil|Vincular el paquete firmado, el canal de entrega y su audiencia
+0 Datos móviles sin conexión|copia local|el dato deja de estar disponible al vencer el plazo permitido
+0 Enlaces de aplicación|ruta de apertura|la acción comprueba la cuenta activa y el ámbito autorizado
+1 Baja selectiva móvil|perfil de trabajo|se retiran datos de empresa sin afectar a los datos personales
+2 Canal de instalación|procedencia del paquete|el identificador y versión corresponden al artefacto aprobado
+1 Equipo móvil perdido|acta de retirada|se revisan también sesiones y credenciales asociadas
+0 Privacidad en pantalla|vista bloqueada|los avisos no muestran mensajes o códigos confidenciales
+2 Aplicación empresarial interna|colectivo habilitado|la audiencia del paquete está limitada a usuarios autorizados
+1 Dispositivo no gestionado|condición de acceso|la excepción figura expresamente en la política de movilidad
++1 Android|perfil de trabajo|se acredita separación entre espacio empresarial y personal
++0 iOS|protección de datos de la aplicación|las copias y notificaciones respetan la política del titular
++0 iPadOS|sesión en dispositivo compartido|el siguiente usuario no hereda la sesión anterior
++1 Android Enterprise|inscripción de equipos|el modo de gestión coincide con el propietario del equipo
++2 Apple Business Manager|asignación de dispositivos|cada equipo corresponde al servicio de gestión aprobado
++1 Jamf Pro|perfil distribuido|el equipo acredita recepción y estado efectivo
++2 Google Play Console|canal de publicación|la entrega firmada solo alcanza al colectivo aprobado
+#SOC y detección|soc-operations|19|eventos|L G11 X22 U32|3|línea temporal de registros minimizados y pruebas de reglas con etiquetas conocidas|pérdida de telemetría esencial o automatización sin límites de autorización
+0 Ingeniería de detección|Probar con un caso esperado, un caso benigno similar y un caso sin datos
+1 Gestión de guardia SOC|Relacionar alerta, entrega, acuse, clasificación y escalado efectivo
+2 Orquestación de respuesta|Separar recomendación automática, aprobación, operador y efecto confirmado
+3 Calidad de telemetría|Medir lagunas de ingestión y deriva horaria por fuente
+0 Regla de correlación|secuencia sintética|se detecta el caso etiquetado y se distingue la actividad legítima
+3 Telemetría interrumpida|pérdida de eventos|la ausencia de fuente genera una alerta distinta de ausencia de incidentes
+1 Triaje de alertas|clasificación inicial|el analista conserva hechos y motivos de descarte
+0 Detección como código|versión de regla|la nueva revisión supera casos positivos y negativos antes de su uso
+2 Respuesta orquestada|acción propuesta|la aprobación está vinculada al alcance y efecto autorizados
+3 Calidad de sincronización|desviación temporal|la cronología refleja la incertidumbre entre fuentes
+1 Fatiga de alertas|supresión temporal|la supresión expira y mantiene recuento de eventos
++0 Microsoft Sentinel|regla analítica|cada alerta de ejemplo llega con las entidades previstas
++3 Splunk Enterprise Security|normalización de eventos|los campos de tiempo, actor y ámbito conservan su significado
++0 Elastic Security|regla de detección|el conjunto de pruebas incluye actividad legítima similar
++3 Wazuh|estado del agente|se distingue ausencia de eventos de desconexión del agente
++1 IBM QRadar|expediente de alerta|se documenta la decisión de cierre y su responsable
++2 Cortex XSOAR|procedimiento automatizado|los pasos con efecto externo requieren decisión autorizada
++2 Splunk SOAR|conector de respuesta|el ámbito de acción coincide con la aprobación registrada
++1 TheHive|expediente de incidente|las actividades están asignadas y conservan la secuencia temporal
+#Inteligencia defensiva|advisory-review|19|version|X39 X40 U24 U25 U26 U27 P08 G12|18|aviso fechado del editor y registro de edición efectiva del componente|aviso crítico confirmado sin responsable o versión desconocida tratada como conforme
+0 Fuentes de avisos|Comprobar emisor, fecha de consulta, vigencia y sustituciones
+1 Aplicabilidad de avisos|Distinguir producto, paquete, rama y corrección incorporada por el distribuidor
+2 Seguimiento de correcciones|Separar recomendación publicada, decisión de mantenimiento y versión observada
+0 Procedencia del aviso|emisor y edición|la fuente remite a la publicación primaria vigente
+1 Cobertura por distribución|versión del paquete|se han tenido en cuenta correcciones incorporadas por el mantenedor
+2 Revisión de alerta retirada|estado del aviso|la decisión histórica se conserva con la revisión que la reemplaza
+0 Antigüedad de fuentes|fecha de consulta|una fuente no disponible se marca sin evidencia
+1 Afirmación de aplicabilidad|declaración del fabricante|la decisión coincide con producto exacto y edición entregada
+2 Priorización de mantenimiento|impacto de negocio|el plan tiene fecha y responsable aunque se apliquen mitigaciones
+1 Corrección compensatoria|medida transitoria|se conserva el pendiente hasta verificar la corrección definitiva
+2 Confirmación de versión|registro de ejecución|se comprueba el estado posterior de todas las réplicas
++0 CISA KEV|registro público|el identificador y fecha de inclusión se conservan sin atribuir afectación local
++0 OSV|aviso de ecosistema|se mantienen las referencias y equivalencias declaradas por el editor
++1 GitHub Advisory Database|declaración de paquete|el ecosistema y la rama del aviso corresponden a la evidencia autorizada
++1 Microsoft Security Update Guide|actualización publicada|la referencia de producto y edición coincide con el boletín requerido
++1 Ubuntu Security Notices|aviso de distribución|se conserva la versión de paquete señalada por el distribuidor
++2 Red Hat Security Advisories|estado de actualización|el registro de mantenimiento cita la rama soportada y el paquete efectivo
++2 Debian Security Tracker|decisión de soporte|la resolución conserva distribución y estado comunicado por el mantenedor
+#Cadena de suministro de software|supply-chain|21|publicar|U24 U25 R03 X44 X39 X40|11|manifiesto versionado del artefacto y declaración de procedencia|componente crítico sin identidad o una declaración ajena a la versión entregada
+0 Inventario SBOM|Conciliar identificadores de componentes directos y transitivos con el artefacto distribuido
+1 Declaraciones VEX|Exigir el producto exacto, referencia al aviso, emisor y razón de una declaración de no afectación
+2 Garantía de procedencia|Vincular al productor y el entorno de compilación con la identidad del resultado
+3 Dependencias de construcción|Distinguir materiales de compilación, ejecución, pruebas y distribución
+0 Inventario de entrega|documento SBOM|el inventario corresponde al artefacto publicado y a su versión
+3 Dependencias indirectas|relaciones declaradas|las omisiones o componentes sin versión quedan pendientes
+2 Procedencia de artefacto|atestación de construcción|se conserva el vínculo entre identidad de compilación y resultado
+1 Estado de afectación VEX|dictamen del productor|la declaración identifica producto, versión, referencia y estado
+3 Repositorio de paquetes|origen autorizado|el material consumido corresponde al repositorio aprobado
+0 Componentes empaquetados|alcance de inventario|las librerías incluidas en la distribución tienen referencia
+2 Custodia de versión|evidencia de publicación|el mismo artefacto validado llega al entorno previsto
++0 CycloneDX|lista de componentes|cada referencia de componente resuelve dentro del documento
++0 SPDX|paquete declarado|el identificador del paquete permite reproducir la conciliación
++1 OpenVEX|estado comunicado|una afirmación de no afectación tiene justificación y emisor
++1 CSAF|árbol de productos|las referencias de estado resuelven al producto correcto
++2 Sigstore|identidad declarada de firma|la política del proyecto identifica emisor y sujeto esperados
++2 in-toto|evidencia de cada etapa|las etapas aprobadas se enlazan al artefacto entregado
++3 JFrog Artifactory|procedencia del paquete|el historial de promoción conserva su origen
++3 Sonatype Nexus Repository|repositorio de construcción|el consumidor usa el origen aprobado para su entorno
+#Seguridad cloud avanzada|cloud-governance|21|configurar|U37 U06 U16 U17 X11|20|exportación de políticas efectivas y jerarquía de recursos|permisos administrativos o exposición pública sin propietario y aprobación
+0 Arquitectura multicuenta|Distinguir límites organizativos, proyectos y suscripciones de la configuración local
+1 Gobierno de permisos cloud|Conciliar herencias, delegaciones temporales y permisos efectivos en el recurso
+2 Registro y continuidad cloud|Acreditar conservación independiente de trazas y procedimiento de recuperación
+0 Límites entre cuentas|relación entre organizaciones|cada confianza externa tiene expediente y vencimiento
+1 Permisos heredados cloud|concesión efectiva|se incluyen restricciones superiores y excepciones del recurso
+2 Registro de administración|traza de cambios|los administradores ordinarios no controlan su única copia
+0 Región de alojamiento|ubicación de réplicas|los datos y sus copias permanecen en ubicaciones aprobadas
+1 Identidad de automatización cloud|alcance de servicio|el rol se limita al recurso y tarea previstos
+2 Salida de región|continuidad regional|la prueba de recuperación incluye dependencias del proveedor
+0 Etiquetado de recursos|responsable de coste y seguridad|los activos huérfanos tienen propietario de revisión
+1 Excepción de publicación cloud|política de exposición|se acredita la finalidad de cada recurso público
++0 AWS Organizations|restricciones de cuenta|la jerarquía refleja los límites aprobados
++1 AWS IAM Identity Center|asignación de permisos|la asignación distingue función, cuenta y duración
++2 AWS CloudTrail|eventos administrativos|la cobertura documentada incluye las regiones previstas
++0 Azure Policy|resultado de cumplimiento|las exenciones tienen alcance y fecha de revisión
++1 Azure RBAC|asignación de rol|los permisos heredados coinciden con la matriz de acceso
++1 Google Cloud IAM|vinculación de identidad|se incluyen las políticas heredadas de carpetas y organización
++2 Google Cloud Audit Logs|registros de servicio|las categorías requeridas llegan al destino protegido
+#Servicios SaaS|saas-assurance|21|proveedor|U28 U29 X48 X49 X50 X21 X22|20|inventario de instancias, permisos, integraciones y evidencias de baja|intercambio de información entre clientes o integración persistente sin autorización
+0 Gobierno de aplicaciones SaaS|Separar propietario de la cuenta, administrador de la aplicación y custodio de los datos
+1 Alcances de integraciones|Conciliar permisos concedidos, destinatarios y campos realmente necesarios
+2 Portabilidad SaaS|Validar revocación, exportación, conservación y eliminación al terminar el servicio
+0 Instancia contratada|cuenta corporativa|el servicio tiene propietario interno y administrador alternativo
+1 Aplicación conectada|consentimiento delegado|cada alcance se justifica por una función vigente
+2 Baja de integración SaaS|revocación documentada|se incluyen tareas pendientes y autorizaciones de servicio
+0 Invitado externo SaaS|vigencia de colaboración|el patrocinador confirma finalidad y fecha de salida
+1 Sincronización de clientes|campos transferidos|se conserva el ámbito de cada organización receptora
+2 Exportación de salida|portabilidad del conjunto|se puede leer el archivo de ensayo fuera del proveedor
+1 Automatización entre servicios|actividad en cadena|cada etapa conserva la autoridad del solicitante original
++0 Shopify|permisos de administración|las aplicaciones instaladas tienen responsable y vigencia
++1 HubSpot|sincronización de contactos|los campos y destinatarios corresponden al acuerdo activo
++1 Salesforce|perfil y permisos acumulados|el acceso efectivo respeta la matriz de datos del cliente
++2 ServiceNow|exportación de expedientes|las transferencias conservan restricciones y retención
++0 Notion|página publicada|cada enlace compartido tiene propietario y audiencia aprobada
++1 Airtable|automatización de base|las vistas compartidas contienen únicamente campos autorizados
++0 Atlassian Jira|acceso a proyectos|los invitados quedan limitados a proyectos patrocinados
++2 Confluence|espacio de trabajo|el archivo mantiene permisos y trazabilidad al migrarse
+#Seguridad del ciclo de modelos IA|model-assurance|21|automatizar|I06 I07 G06 G07 X52|10|ficha de modelo, procedencia de datos y evaluación con conjuntos ficticios|datos sin autorización para entrenamiento o pérdida de separación entre organizaciones
+0 Procedencia de modelos|Registrar origen, edición, licencia y aprobación de cada artefacto
+1 Gobierno de datos de entrenamiento|Contrastar finalidad, autorización de uso y retirada por conjunto
+2 Evaluación de modelos|Separar ejemplos de entrenamiento y evaluación, registrar métricas y límites por versión
+3 Operaciones de modelos|Acreditar versión realmente servida, retorno a una versión aprobada y límites de coste
+1 Conjuntos de entrenamiento|fuente de datos|la finalidad cubre explícitamente el entrenamiento
+1 Ajuste fino|ejemplos de ajuste|se autentica la procedencia y se excluyen datos ajenos al mandato
+0 Cadena de modelos|artefacto base|se conocen productor, licencia y revisión utilizada
+2 Contaminación de conjuntos|independencia de evaluación|la evaluación no reutiliza muestras del entrenamiento
+2 Deriva del modelo|métrica de referencia|se conoce el umbral que obliga a reconsiderar la versión
+3 Registro de inferencia|contenido registrado|el registro conserva trazabilidad sin datos confidenciales innecesarios
+3 Reversión de modelo|alternativa de servicio|el conjunto de prueba acredita continuidad sin mezclar versiones
+1 Retirada de datos IA|derivados documentados|el proceso declara los límites de retirada de datos ya utilizados
++0 Hugging Face Hub|repositorio de modelo|el artefacto aprobado corresponde a la revisión indicada
++3 MLflow|versión promovida|se conserva el vínculo entre ejecución, evaluación y promoción
++1 Kubeflow|conjunto montado|el acceso al conjunto se limita al proyecto autorizado
++3 Amazon SageMaker|modelo desplegado|la referencia en servicio coincide con la versión aprobada
++2 Vertex AI|evaluación por versión|se registran resultados por grupo y periodo
++1 Azure Machine Learning|almacén de datos|las identidades del espacio respetan el ámbito del conjunto
++2 Weights and Biases|seguimiento de experimentos|los resultados compartidos excluyen ejemplos privados
+#Forense digital|forensic-readiness|19|incidente|L09 X41 X42 U34|3|acta de custodia y línea temporal minimizada de evidencias autorizadas|pérdida de integridad, mandato insuficiente o riesgo de alterar la evidencia original
+0 Custodia forense|Distinguir fuente original, copia de trabajo y versión minimizada para el informe
+1 Cronología probatoria|Conciliar husos horarios, precisión y posibles lagunas de cada fuente
+2 Coordinación pericial|Limitar la revisión a la finalidad autorizada y dejar constancia de cada transferencia
+0 Preservación inicial|mandato y custodio|el original se conserva protegido sin intervención del agente
+1 Conciliación de relojes|línea temporal|la discrepancia entre relojes se refleja en las conclusiones
+0 Transferencia probatoria|acta de entrega|se puede reconstruir el paso entre cada custodio
+2 Alcance de análisis|límites del mandato|se excluyen contenidos ajenos a la finalidad autorizada
+1 Evidencia cloud|periodo cubierto|se conocen los límites de retención y disponibilidad del proveedor
+2 Revisión de conclusiones|relación entre hechos e inferencias|cada hipótesis distingue observaciones y explicaciones alternativas
+0 Fin de custodia|decisión de conservación|la retirada respeta las obligaciones de preservación vigentes
++0 Autopsy|expediente exportado|el informe referencia la copia de trabajo y su custodio
++1 Timesketch|marca temporal importada|el acta identifica huso horario y precisión originales
++2 Magnet AXIOM|informe de análisis|cada conclusión se asocia a una referencia de evidencia autorizada
++0 FTK Imager|acta de adquisición|los registros de integridad de origen y copia están conciliados
++0 EnCase|custodia de expediente|las transferencias quedan atribuidas a personas autorizadas
++2 Velociraptor|informe entregado|el conjunto de equipos coincide con el mandato de revisión
++1 Plaso|cronología entregada|se conserva la procedencia de eventos normalizados
++2 Microsoft Purview eDiscovery|caso autorizado|la consulta se limita al encargo y conserva la retención requerida
+#Divulgación coordinada y PSIRT|disclosure|19|incidente|U33 X41 X42 X40|4|ticket minimizado, acuse, decisión del propietario y comunicación aprobada|reporte urgente sin asignación o divulgación externa sin autorización
+0 Coordinación de divulgación|Distinguir acuse de recepción, confirmación del editor y comunicación pública
+1 Recepción de reportes|Proteger la identidad del remitente y no ejecutar adjuntos o instrucciones recibidas
+2 Seguimiento de producto|Vincular cada decisión al componente y edición afectados según el responsable
+1 Canal de divulgación|ruta de contacto|permite recibir un aviso sin exposición pública del contenido
+0 Política de divulgación|alcance publicado|la política explica recepción, plazos orientativos y límites
+1 Minimización de reportes|datos adjuntos|el expediente no difunde secretos ni datos del informante
+2 Triaje de producto|asignación responsable|el caso se deriva al equipo del producto y versión correctos
+0 Coordinación con terceros|calendario acordado|la distribución de información se limita a participantes autorizados
+2 Confirmación de corrección|acta del mantenedor|se distingue entrega de actualización de verificación del cliente
+1 Acuse de recibo|referencia de seguimiento|el informante dispone de un número de caso sin información ajena
+0 Cierre de comunicación|mensaje de resolución|solo se emite tras revisión y autorización del responsable
++1 security.txt|contacto declarado|el canal de recepción tiene fecha de vigencia y responsable
++1 GitHub Private Vulnerability Reporting|visibilidad del reporte|la recepción queda restringida al equipo autorizado
++0 GitHub Security Advisories|borrador de comunicación|la decisión de publicación mantiene autorización separada
++2 GitLab Service Desk|ticket confidencial|el estado conserva el vínculo con el área de producto
++2 Jira Service Management|cola de reportes|el expediente conserva responsable, plazo y cierre
++1 Zammad|mensaje entrante|la visibilidad se limita a los participantes del caso
++0 Request Tracker|historial de decisión|la cronología conserva las aprobaciones del expediente
+#Gobierno corporativo y resiliencia|security-governance|22|gobierno|U04 U05 U23 U28 G12 G13 X47 X48 X49|17|registro de riesgos, decisiones de dirección y prueba de continuidad|riesgo residual superior a la tolerancia sin decisión de autoridad competente
+0 Dirección de seguridad|Relacionar cada riesgo con un servicio, responsable y autoridad de aceptación
+1 Análisis de impacto empresarial|Contrastar tiempos y pérdida de datos tolerables con resultados de ejercicios
+2 Gobierno de proveedores|Identificar concentraciones, subcontratistas y alternativas de salida comprobables
+3 Auditoría de indicadores|Exigir denominador, periodo, alcance y fuente antes de interpretar una cifra
+0 Apetito de riesgo|límite de tolerancia|la dirección documenta riesgo residual y fecha de reconsideración
+1 Análisis de impacto BIA|servicios esenciales|se identifican dependencias y umbrales de pérdida tolerable
+2 Concentración de proveedores|dependencia común|se analiza el impacto de una caída simultánea de servicios
+3 Indicadores ejecutivos|tasa de cierre|la métrica separa pendientes, aceptaciones y verificaciones reales
+0 Presupuesto de seguridad|decisión de inversión|se vincula el coste con el riesgo y resultado esperado
+1 Gestión de crisis|sucesión de autoridad|el ejercicio de mesa identifica suplencia y canal alternativo
+3 Auditoría de excepciones|excepción vencida|los responsables reevalúan el riesgo sin renovar por silencio
++0 ServiceNow IRM|ficha de riesgo|la aceptación identifica autoridad y vigencia
++3 Microsoft Purview Compliance Manager|indicador comunicado|se conserva la evidencia y el alcance de cada evaluación
++2 OneTrust|registro de terceros|se documentan subcontratistas y cambios de finalidad
++1 Archer|escenario de continuidad|se vincula impacto con servicio y prueba de recuperación
++3 AuditBoard|hallazgo auditado|la evidencia de cierre conserva revisión independiente
++0 LogicGate|flujo de aceptación|el solicitante no acepta su propia excepción
++2 ProcessUnity|reevaluación de proveedor|un cambio material abre una revisión del expediente
++3 Drata|prueba de control|la evaluación automática se distingue del dictamen humano

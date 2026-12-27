@@ -1,0 +1,82 @@
+[
+  {
+    "id": "F01",
+    "label": "5 minutos",
+    "interval": 5,
+    "objective": "Disponibilidad de servicios críticos y estado de las dependencias",
+    "profiles": "P01 P04",
+    "mode": "production-health"
+  },
+  {
+    "id": "F02",
+    "label": "Cada hora",
+    "interval": 60,
+    "objective": "Errores, saturación, espacio y trabajos sin progreso",
+    "profiles": "P02 P03 P10",
+    "mode": "production-health"
+  },
+  {
+    "id": "F03",
+    "label": "Diaria",
+    "interval": 1440,
+    "objective": "Copias, riesgos nuevos y cambios de proveedores",
+    "profiles": "P05 P11 X39",
+    "mode": "preventive-maintenance"
+  },
+  {
+    "id": "F04",
+    "label": "Semanal",
+    "interval": 10080,
+    "objective": "Parches, registros, deriva y permisos modificados",
+    "profiles": "P06 P08 P09",
+    "mode": "patch-management"
+  },
+  {
+    "id": "F05",
+    "label": "Mensual",
+    "interval": "month",
+    "objective": "Revisión integral de controles aplicables y mantenimiento",
+    "profiles": "P07 U35 X60",
+    "mode": "360"
+  },
+  {
+    "id": "F06",
+    "label": "Trimestral",
+    "interval": "quarter",
+    "objective": "Recuperación, proveedores y recertificación de accesos",
+    "profiles": "P12 P14 U12",
+    "mode": "disaster-recovery"
+  },
+  {
+    "id": "F07",
+    "label": "Semestral",
+    "interval": "half",
+    "objective": "Arquitectura, versiones y obsolescencia",
+    "profiles": "U03 U26 X59",
+    "mode": "architecture-review"
+  },
+  {
+    "id": "F08",
+    "label": "Anual",
+    "interval": "year",
+    "objective": "Continuidad, objetivos y simulacro de pérdida del host",
+    "profiles": "P16 X47 U23",
+    "mode": "disaster-recovery"
+  },
+  {
+    "id": "F09",
+    "label": "Por publicación",
+    "interval": null,
+    "objective": "Validación del servicio tras el cambio autorizado",
+    "profiles": "R12 R13 R16",
+    "mode": "post-deploy"
+  },
+  {
+    "id": "F10",
+    "label": "Por incidente",
+    "interval": null,
+    "objective": "Preservación, revisión de controles y cierre",
+    "profiles": "L09 X41 P17",
+    "mode": "incident"
+  }
+]

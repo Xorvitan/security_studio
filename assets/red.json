@@ -1,0 +1,77 @@
+{
+  "project": "Firma-ficticia",
+  "date": "2026-12-20",
+  "assets": [
+    {
+      "id": "portal",
+      "environment": "ensayo",
+      "mode": "config",
+      "terms": [
+        "ASP.NET Core",
+        "React",
+        "Vite",
+        "MCP",
+        "multi-tenant"
+      ],
+      "dependsOn": [
+        "identidad",
+        "archivo"
+      ],
+      "minLevel": "L2",
+      "results": [
+        {
+          "id": "SEC-T52-01",
+          "level": "L2",
+          "state": "OK",
+          "observed": "2026-12-18",
+          "environment": "ensayo",
+          "ref": "EV-01",
+          "reason": "El acta de ensayo identifica responsables del anillo de claves."
+        },
+        {
+          "id": "SEC-M03-01",
+          "state": "PARCIAL",
+          "priority": "P1",
+          "reason": "El informe de ensayo cubre solo una de dos réplicas.",
+          "action": "Completar la evidencia sintética por réplica.",
+          "verify": "Revisar el acta de ambas réplicas.",
+          "owner": "Calidad",
+          "ref": "EV-02",
+          "environment": "ensayo",
+          "observed": "2026-12-19",
+          "level": "L4"
+        }
+      ]
+    },
+    {
+      "id": "identidad",
+      "terms": [
+        "SSO propio"
+      ],
+      "mode": "config",
+      "changedAt": "2026-12-19",
+      "results": [
+        {
+          "id": "SEC-T81-01",
+          "state": "OK",
+          "reason": "La política previa indicaba MFA.",
+          "ref": "EV-03",
+          "observed": "2026-12-18",
+          "level": "L2"
+        }
+      ]
+    },
+    {
+      "id": "archivo",
+      "terms": [
+        "Cliente de mensajería"
+      ],
+      "mode": "privacy",
+      "dependsOn": [
+        "identidad"
+      ],
+      "results": []
+    }
+  ],
+  "catalogVersion": "5.1.1"
+}

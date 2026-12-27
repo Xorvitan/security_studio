@@ -1,0 +1,35 @@
+name: Proponer un control o una mejora
+description: Amplía una guía, un procedimiento o el catálogo con ejemplos ficticios.
+title: "[Mejora] "
+body:
+  - type: markdown
+    attributes:
+      value: Usa la vía privada de SECURITY.md para posibles fallos de seguridad de la herramienta.
+  - type: input
+    id: area
+    attributes:
+      label: Área y perfil
+      description: Indica el identificador existente, la tecnología y las versiones aplicables.
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Qué riesgo aborda y qué propones
+      description: Aporta una referencia primaria, su fecha y las excepciones conocidas.
+    validations:
+      required: true
+  - type: textarea
+    id: evidencia
+    attributes:
+      label: Cómo comprobar la mejora
+      description: Incluye evidencia mínima y ejemplos sintéticos de éxito, fallo y falta de datos.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacidad
+    attributes:
+      label: Privacidad
+      options:
+        - label: He usado únicamente datos inventados que puedo compartir.
+          required: true

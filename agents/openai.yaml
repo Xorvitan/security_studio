@@ -1,0 +1,5 @@
+interface:
+  display_name: "Security Studio"
+  short_description: "Revisión, diagnóstico y corrección supervisada"
+  brand_color: "#10373C"
+  default_prompt: "Usa $security-studio para revisar el alcance autorizado, priorizar riesgos y señalar controles sin evidencia."

@@ -1,0 +1,180 @@
+#social-fraud
+3 origen verificado|Usar una referencia anterior a la petición para identificar al solicitante
+3 canal independiente|Verificar fuera del hilo original sin reutilizar el contacto recibido
+3 segregación de aprobación|Separar quien confirma identidad de quien aprueba el efecto económico
+4 urgencia simulada|Mantener la validación ante un supuesto de presión jerárquica
+3 aviso sin exposición|Minimizar el contenido al derivar una sospecha al responsable
+4 suplencia practicada|Acreditar que el suplente puede detener el trámite sin el titular
+3 recuperación del trámite|Exigir autorización renovada para reanudar la petición suspendida
+4 tratamiento de error|Ensayar aviso al equipo de fraude y corrección de un falso positivo
+#workforce-security
+2 asignación por puesto|Vincular las obligaciones al puesto y contrato vigentes
+3 colectivo conciliado|Contrastar el censo autorizado y los colectivos realmente cubiertos
+3 plazo de incorporación|Resolver altas o transferencias con formación y acceso pendientes
+4 decisión práctica|Medir la decisión en un supuesto laboral ficticio y documentar el error
+3 responsables sustitutos|Asignar al supervisor que atiende la ausencia del titular
+3 confidencialidad laboral|Limitar el detalle individual a responsables con mandato vigente
+3 transición entre puestos|Contrastar funciones antiguas y nuevas al cambiar la relación
+3 bajas y contratistas|Verificar que el cese retira acceso y conserva obligaciones pendientes
+#insider-risk
+2 mandato de revisión|Delimitar propósito, periodo y audiencia con las áreas autorizadas
+3 minimización laboral|Reemplazar identificadores personales por referencias seudónimas
+3 contexto funcional|Comparar la actividad con funciones y autorizaciones de la fecha
+4 excepción legítima|Validar una operación autorizada de volumen similar antes de escalar
+3 corroboración independiente|Exigir una segunda fuente para distinguir anomalía de incumplimiento
+3 preservación restringida|Conservar referencias originales bajo custodia separada
+3 revisión de atribución|Separar hechos, cuenta utilizada e identidad humana confirmada
+3 fin de investigación|Retirar accesos del equipo revisor y aplicar la conservación aprobada
+#physical-security
+2 zonas y custodios|Delimitar la instalación afectada y su custodio habilitado
+3 inspección vigente|Reconciliar inspecciones pendientes y mantenimiento acreditado
+3 dependencias de sala|Relacionar la condición observada con equipos y servicios esenciales
+3 seguridad de personas|Exigir evaluación del responsable de prevención antes de intervenir
+4 emergencia de mesa|Verificar decisiones del turno de guardia con el canal habitual ausente
+3 acceso de contratistas|Acreditar vigencia, supervisión y retirada de permisos físicos
+3 alertas ambientales|Vincular cada anomalía de la instalación a su destinatario de guardia
+4 restablecimiento seguro|Exigir un acta de retorno aceptada por el responsable de instalaciones
+#ot-security
+2 responsabilidad de planta|Identificar operador, proceso afectado y autoridad de seguridad funcional
+3 frontera documentada|Conciliar las zonas de ingeniería y operación con planos aprobados
+3 soporte industrial|Confirmar compatibilidad de las versiones declaradas por el mantenedor
+3 acceso de terceros|Acreditar supervisión y vencimiento de cada ventana de asistencia
+2 impacto de parada|Registrar restricciones de proceso y dependencias de seguridad humana
+4 contingencia de mesa|Contrastar una pérdida de soporte con el procedimiento aprobado de planta
+4 recuperación aislada|Exigir acta de ensayo separado y conformidad de ingeniería
+3 control de cambio OT|Conciliar proyecto aprobado y versión final según informe del operador
+#firmware-assurance
+3 identidad de hardware|Reconciliar modelo, revisión de placa e inventario del fabricante
+3 origen del componente|Conservar prueba de procedencia del distribuidor autorizado
+3 soporte efectivo|Relacionar versión instalada con soporte y fin de mantenimiento
+3 política de inicio|Contrastar el informe de arranque con la política de la plataforma
+2 compatibilidad prevista|Confirmar dependencias con disco protegido y recuperación del equipo
+4 recuperación ensayada|Solicitar evidencia de recuperación autorizada para el modelo preciso
+3 cambios de custodio|Revisar el traspaso de gestión al sustituir componentes físicos
+3 estado posterior|Contrastar el inventario tras mantenimiento con la versión aprobada
+#ddos-readiness
+2 cobertura contratada|Mapear las rutas declaradas a las garantías del operador
+3 consumo legítimo|Medir demanda normal por horario, servicio y organización
+3 reserva crítica|Separar capacidad para servicios esenciales de la destinada a procesos auxiliares
+3 alerta temprana|Ajustar el aviso al margen entre capacidad y tiempo de reacción
+4 escalado practicado|Ensayar en mesa la indisponibilidad del portal principal de soporte
+4 degradación legítima|Verificar mediante evidencias de ensayo la continuidad de usuarios prioritarios
+3 límite de costes|Revisar el impacto de escalado y las autoridades para ampliar gasto
+4 retirada gradual|Verificar en ejercicio de mesa la normalización y el seguimiento posterior
+#key-management
+3 propósito exclusivo|Conciliar uso declarado con identidades consumidoras y entorno
+3 separación de funciones|Distinguir administración de material, uso y autorización de retirada
+3 custodia sin valores|Registrar referencias opacas y excluir material secreto de los informes
+3 plazos de sustitución|Identificar vigencia y consumidores pendientes de migración
+4 recuperación acreditada|Validar el acta de recuperación de datos ficticios protegidos
+4 continuidad histórica|Contrastar acceso legítimo antes y después de una rotación simulada
+3 revocación propagada|Verificar retirada efectiva en los consumidores correspondientes
+3 retiro definitivo|Exigir inventario de dependencias resueltas antes de autorizar destrucción
+#identity-assurance
+3 nivel de garantía|Vincular cada acceso al nivel requerido por el recurso
+3 alta confirmada|Contrastar titularidad y autoridad de alta con el registro del proveedor
+3 factor efectivo|Distinguir método configurado de método realmente utilizado
+4 recuperación equivalente|Validar que una pérdida simulada no reduce la garantía exigida
+3 acceso de emergencia|Limitar excepciones en tiempo y revisar registros de utilización
+4 cambio de contexto|Confirmar reevaluación tras pérdida de postura o cambio de función
+4 revocación extremo a extremo|Revisar el cese de autorizaciones derivadas y sesiones activas
+3 cobertura de cuentas|Conciliar identidades federadas, locales y de automatización
+#enterprise-mail
+3 ámbito de buzones|Identificar titulares, alias, cuentas compartidas y dominios afectados
+3 delegación efectiva|Conciliar lectura y envío delegado con los permisos aprobados
+3 salida externa|Revisar reglas efectivas de reenvío y destinatarios permitidos
+3 excepciones de entrega|Limitar duración y ámbito de las excepciones de transporte
+3 cambios de reglas|Cruzar la fecha de cambio con identidad administradora y ticket
+4 caso de cuarentena|Confirmar con evidencia sintética el tratamiento de un mensaje dudoso
+3 retirada de accesos|Acreditar revocación de sesiones y delegaciones tras una baja
+4 continuidad del buzón|Comprobar restitución de acceso autorizado sin restaurar delegaciones retiradas
+#mobile-platform
+3 inscripción y titular|Vincular titular, modo de gestión y dispositivo de ensayo
+3 versión admitida|Contrastar sistema y compilación móvil con soporte y canal aprobado
+3 permisos efectivos|Contrastar permisos concedidos con la función aprobada
+4 separación de perfiles|Verificar aislamiento entre espacio personal y empresarial con datos ficticios
+4 exposición en reposo|Verificar el comportamiento con pantalla bloqueada y aplicación en segundo plano
+4 pérdida de conectividad|Contrastar lectura local autorizada y caducidad fuera de línea
+4 cambio de usuario|Verificar que la sesión siguiente no recupera datos del titular previo
+4 retirada selectiva|Comprobar retirada corporativa y preservación de datos personales en ensayo
+#soc-operations
+3 cobertura de fuentes|Conciliar fuentes esperadas, activas y silenciosas por intervalo
+3 calidad temporal|Acreditar sincronización y desfases conocidos antes de correlacionar
+3 contexto de organización|Vincular alertas a identidad y organización de origen sin cruzar ámbitos
+4 evento esperado|Revisar una secuencia etiquetada que debe generar una alerta
+4 caso benigno|Comparar una secuencia legítima similar y registrar alertas indebidas
+4 ausencia de telemetría|Separar ausencia de detección de ausencia de registros
+3 entrega y guardia|Acreditar recepción, acuse y escalado por falta de respuesta
+3 control de automatismos|Separar aviso, propuesta y autorización de cualquier respuesta con efectos
+#advisory-review
+3 procedencia primaria|Registrar referencia oficial y fecha de revisión del aviso recibido
+3 identificación de edición|Conciliar fabricante, producto, paquete y rama de la evidencia entregada
+3 vigencia del aviso|Comprobar sustituciones, rectificaciones y retirada por el editor
+3 distribución efectiva|Consultar la decisión del distribuidor sobre parches incorporados
+3 impacto declarado|Separar el estado comunicado por el editor de la exposición observada
+3 prioridad por contexto|Relacionar criticidad del servicio, estado confirmado y fecha objetivo
+3 seguimiento de medida|Conservar las mitigaciones temporales separadas del cierre definitivo
+3 versión posterior|Exigir evidencia del componente en ejecución tras mantenimiento
+#supply-chain
+3 identidad del artefacto|Conciliar nombre, edición y referencia de distribución del entregable
+3 procedencia del material|Acreditar productor, origen y decisión de confianza del proyecto
+3 componentes indirectos|Registrar cobertura transitiva y elementos sin versión conocida
+3 ámbito de compilación|Separar dependencias de ensayo, construcción y ejecución
+3 integridad de referencias|Resolver referencias entre componentes y conservar las no conciliadas
+3 declaraciones de estado|Exigir declaración aplicable del productor y justificación de no afectación
+4 cambio de dependencia|Contrastar dos manifiestos de ejemplo y conservar altas y retiradas
+3 entrega final|Acreditar correspondencia entre el paquete aprobado y el distribuido
+#cloud-governance
+3 jerarquía efectiva|Conciliar organización, cuenta, proyecto y recurso
+3 permisos acumulados|Resolver las concesiones heredadas y restricciones superiores
+3 delegaciones externas|Identificar autoridad, finalidad y caducidad de cada relación entre cuentas
+3 ubicación de réplicas|Revisar ubicación real de recursos, trazas y copias declaradas
+3 acceso público|Contrastar las políticas efectivas con las excepciones aprobadas
+3 continuidad de trazas|Acreditar conservación de actividad en un destino administrado por separado
+4 aislamiento por cuenta|Revisar evidencias sintéticas de lectura permitida y denegada entre cuentas
+4 contingencia regional|Confirmar que la recuperación conserva restricciones del ámbito original
+#saas-assurance
+3 instancia y contrato|Vincular la cuenta contratada con el administrador corporativo
+3 usuarios externos|Acreditar patrocinio y plazo de invitados en cada espacio
+3 integraciones autorizadas|Revisar consentimientos delegados y conexiones de servicio
+3 minimización de campos|Contrastar datos transferidos y fines aprobados por destinatario
+4 separación de clientes|Verificar que el intercambio de ensayo no mezcla organizaciones
+3 retención contratada|Relacionar historiales y copias con los plazos del contrato
+4 retirada de autorización|Contrastar baja de usuario, sesiones e integraciones derivadas
+4 salida del proveedor|Revisar prueba de portabilidad y procedimiento de eliminación
+#model-assurance
+3 origen y licencia|Conciliar proveedor, versión y condiciones de uso del modelo y datos
+3 finalidad del conjunto|Registrar autorización de uso y restricciones de entrenamiento
+3 separación de evaluación|Acreditar independencia entre datos de ajuste y evaluación
+4 aislamiento en inferencia|Contrastar dos organizaciones ficticias y ausencia de respuestas con datos ajenos
+4 calidad por versión|Comparar el resultado con una referencia aceptada y anotar regresiones
+3 privacidad de telemetría|Limitar contenido de entradas, salidas y registros conservados
+3 límites de coste|Definir umbrales de uso y criterios de pausa por cliente
+4 retorno controlado|Acreditar recuperación de la versión anterior con ejemplos sintéticos
+#forensic-readiness
+2 mandato probatorio|Confirmar finalidad, autoridad y límites de la revisión
+3 referencia de origen|Separar el identificador de original y copia de trabajo
+3 integridad declarada|Contrastar actas de integridad sin operar el soporte original
+3 cadena de custodia|Conciliar cada entrega con fecha, persona autorizada y recepción
+3 precisión de reloj|Registrar zona, desfase y límites del orden inferido
+3 lagunas de evidencia|Identificar periodos no cubiertos y explicaciones alternativas
+3 informe minimizado|Separar conclusión verificable de hipótesis y proteger datos personales
+3 conservación final|Contrastar obligación de preservación con el plazo de retirada
+#disclosure
+2 límites publicados|Definir productos y responsables del canal de recepción
+3 protección del remitente|Minimizar la identidad del informante y restringir acceso al expediente
+3 acuse trazable|Asignar número de caso y fecha sin confirmar la alegación prematuramente
+3 clasificación inicial|Registrar el impacto comunicado y las incertidumbres sin reproducir el incidente
+3 derivación al propietario|Relacionar producto, versión y responsable del seguimiento
+3 comunicaciones coordinadas|Separar borrador, aprobación, destinatarios y decisión de publicación
+3 constancia de resolución|Solicitar decisión del mantenedor y estado de mantenimiento
+3 seguimiento al cierre|Revisar rectificaciones y condiciones de reapertura
+#security-governance
+2 autoridad de aceptación|Relacionar la decisión de riesgo con la autoridad que puede aceptarla
+3 cuantificación de impacto|Explicitar supuestos, rango de pérdida y dependencias del servicio
+3 tolerancia y desviación|Contrastar exposición residual y umbral aprobado por dirección
+3 recursos asignados|Vincular presupuesto, plazo y responsable de la respuesta
+3 concentración externa|Identificar dependencias comunes y proveedores alternativos reales
+3 calidad del indicador|Documentar denominador, periodo y exclusiones de cada métrica
+4 continuidad ejecutiva|Contrastar decisiones de suplencia en un ejercicio de mesa
+3 revisión de excepciones|Reabrir tolerancias vencidas y preservar la decisión previa

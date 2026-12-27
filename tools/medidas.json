@@ -1,0 +1,1902 @@
+{
+  "SEC-U07-06": {
+    "criterion": "balanceador alineado",
+    "action": "Conciliar destinos y puertos del balanceador con procesos activos"
+  },
+  "SEC-U10-02": {
+    "criterion": "cadena válida",
+    "action": "Completar la cadena autorizada en cada terminación"
+  },
+  "SEC-U11-01": {
+    "criterion": "altas con solicitud",
+    "action": "Vincular cada alta al expediente aprobado antes de conceder acceso"
+  },
+  "SEC-U11-04": {
+    "criterion": "grupo acorde al puesto",
+    "action": "Recalcular grupos con el puesto vigente"
+  },
+  "SEC-U12-09": {
+    "criterion": "recertificación reciente",
+    "action": "Revalidar roles con su titular y fechar la revisión"
+  },
+  "SEC-U16-02": {
+    "criterion": "elevación con motivo",
+    "action": "Asociar elevación con tarea y vencimiento"
+  },
+  "SEC-U16-05": {
+    "criterion": "acción atribuible",
+    "action": "Relacionar cada acción privilegiada con identidad nominativa"
+  },
+  "SEC-U16-06": {
+    "criterion": "fin automático",
+    "action": "Retirar elevación al terminar la ventana"
+  },
+  "SEC-U17-07": {
+    "criterion": "actividad esperada descrita",
+    "action": "Delimitar horarios y operaciones esperados por servicio"
+  },
+  "SEC-U19-07": {
+    "criterion": "transferencias revisadas",
+    "action": "Conciliar emisor, receptor y finalidad de cada transferencia"
+  },
+  "SEC-U20-02": {
+    "criterion": "inicio de cómputo claro",
+    "action": "Fijar el evento desde el que corre la retención"
+  },
+  "SEC-U23-10": {
+    "criterion": "lecciones incorporadas",
+    "action": "Convertir cada lección de continuidad en un cambio ensayado"
+  },
+  "SEC-U24-01": {
+    "criterion": "producto inequívoco",
+    "action": "Separar fabricante, producto, edición y variante instalada"
+  },
+  "SEC-U25-04": {
+    "criterion": "plataforma coincide",
+    "action": "Comprobar arquitectura y plataforma cubiertas por el aviso"
+  },
+  "SEC-U25-10": {
+    "criterion": "incertidumbre explícita",
+    "action": "Registrar datos de aplicabilidad ausentes sin declarar afectación"
+  },
+  "SEC-U28-04": {
+    "criterion": "subcontratistas revisados",
+    "action": "Exigir el inventario de subcontratistas de la prestación"
+  },
+  "SEC-U28-08": {
+    "criterion": "portabilidad prevista",
+    "action": "Ensayar exportación e importación con la alternativa prevista"
+  },
+  "SEC-U31-02": {
+    "criterion": "revisor distinto",
+    "action": "Designar revisor distinto del autor del cambio"
+  },
+  "SEC-U32-01": {
+    "criterion": "fuentes esenciales cubiertas",
+    "action": "Reconciliar orígenes esenciales con el inventario del colector"
+  },
+  "SEC-U32-03": {
+    "criterion": "latencia de recepción aceptable",
+    "action": "Medir demora desde emisión hasta recepción por fuente"
+  },
+  "SEC-U32-08": {
+    "criterion": "alarma de silencio",
+    "action": "Detectar cese de eventos con una señal independiente"
+  },
+  "SEC-U33-03": {
+    "criterion": "coordinador disponible",
+    "action": "Nombrar coordinador de incidente y suplente localizable"
+  },
+  "SEC-U39-03": {
+    "criterion": "caso permitido cubierto",
+    "action": "Añadir un ejemplo funcional que debe poder completarse"
+  },
+  "SEC-U39-04": {
+    "criterion": "caso denegado cubierto",
+    "action": "Añadir un ejemplo adverso que debe quedar rechazado"
+  },
+  "SEC-U39-06": {
+    "criterion": "estado inicial reproducible",
+    "action": "Restablecer el conjunto inicial de datos sintéticos entre ensayos"
+  },
+  "SEC-U39-08": {
+    "criterion": "aserciones de confidencialidad",
+    "action": "Comprobar ausencia de campos ajenos en las salidas"
+  },
+  "SEC-T07-02": {
+    "criterion": "DocumentRoot por sitio",
+    "action": "Separar DocumentRoot de Apache por sitio y excluir material privado"
+  },
+  "SEC-T12-02": {
+    "criterion": "instalación reproducible",
+    "action": "Fijar las dependencias de Composer con el archivo de bloqueo aprobado"
+  },
+  "SEC-T12-05": {
+    "criterion": "scripts de instalación revisados",
+    "action": "Admitir únicamente scripts de instalación revisados por el mantenedor"
+  },
+  "SEC-T13-03": {
+    "criterion": "modo producción definido",
+    "action": "Declarar el modo de producción del proceso Node.js efectivo"
+  },
+  "SEC-T14-01": {
+    "criterion": "gestor fijado",
+    "action": "Fijar versión del gestor npm en la cadena de construcción"
+  },
+  "SEC-T14-02": {
+    "criterion": "lock coherente",
+    "action": "Reconciliar el bloqueo npm con el manifiesto sin actualizar a ciegas"
+  },
+  "SEC-T15-01": {
+    "criterion": "intérprete soportado",
+    "action": "Migrar el intérprete Python tras ensayar dependencias"
+  },
+  "SEC-T15-07": {
+    "criterion": "servidor de producción apropiado",
+    "action": "Adoptar un servidor de aplicación mantenido para producción"
+  },
+  "SEC-T16-01": {
+    "criterion": "núcleo mantenido",
+    "action": "Actualizar el núcleo de WordPress tras comprobar extensiones"
+  },
+  "SEC-T17-08": {
+    "criterion": "reembolsos auditados",
+    "action": "Conciliar cada reembolso WooCommerce con orden, actor y proveedor"
+  },
+  "SEC-T18-09": {
+    "criterion": "cron supervisado",
+    "action": "Acreditar última ejecución y fallos de cron en Drupal"
+  },
+  "SEC-T23-06": {
+    "criterion": "plantillas sin campos sensibles innecesarios",
+    "action": "Excluir campos privados innecesarios de las plantillas de índice"
+  },
+  "SEC-T23-09": {
+    "criterion": "clúster saludable",
+    "action": "Restablecer asignación y redundancia del clúster según la referencia"
+  },
+  "SEC-T26-06": {
+    "criterion": "persistencia explícita",
+    "action": "Declarar volúmenes y probar conservación al recrear servicios"
+  },
+  "SEC-T27-10": {
+    "criterion": "acciones auditadas",
+    "action": "Vincular acciones de Portainer con proyecto, actor y autorización"
+  },
+  "SEC-T28-06": {
+    "criterion": "admisión de pods aplicada",
+    "action": "Aplicar a cada espacio la política de admisión prevista"
+  },
+  "SEC-T29-07": {
+    "criterion": "namespace correcto",
+    "action": "Comprobar el espacio de destino de Helm antes de promover"
+  },
+  "SEC-T31-01": {
+    "criterion": "tenant correcto",
+    "action": "Vincular recursos y entrega al directorio de Azure autorizado"
+  },
+  "SEC-T31-05": {
+    "criterion": "Azure Policy aplicada",
+    "action": "Resolver diferencias entre asignación de Azure Policy y ámbito real"
+  },
+  "SEC-T31-06": {
+    "criterion": "NSG alineados",
+    "action": "Conciliar grupos de seguridad de red por interfaz y subred"
+  },
+  "SEC-T33-06": {
+    "criterion": "ciclo de vida definido",
+    "action": "Alinear transiciones y expiración de objetos con retención y custodia"
+  },
+  "SEC-T36-01": {
+    "criterion": "visibilidad heredada revisada",
+    "action": "Revisar visibilidad efectiva del grupo y proyectos hijos"
+  },
+  "SEC-T36-05": {
+    "criterion": "runners por confianza",
+    "action": "Separar ejecutores según la confianza de los trabajos"
+  },
+  "SEC-T38-05": {
+    "criterion": "planes tratados como sensibles",
+    "action": "Restringir acceso y conservación de planes de Terraform"
+  },
+  "SEC-T38-09": {
+    "criterion": "deriva evaluada",
+    "action": "Conciliar diferencias de infraestructura con el cambio aprobado"
+  },
+  "SEC-T42-04": {
+    "criterion": "flujos permitidos",
+    "action": "Permitir solo los flujos de identidad previstos por cliente"
+  },
+  "SEC-T44-06": {
+    "criterion": "apps soportadas",
+    "action": "Sustituir aplicaciones de Nextcloud sin mantenimiento tras ensayar compatibilidad"
+  },
+  "SEC-T44-09": {
+    "criterion": "cron saludable",
+    "action": "Verificar planificación y resultado de tareas de fondo de Nextcloud"
+  },
+  "SEC-T45-02": {
+    "criterion": "equipos por proyecto",
+    "action": "Asignar equipos de Coolify solo a proyectos gestionados"
+  },
+  "SEC-T46-01": {
+    "criterion": "miembros por función",
+    "action": "Reconciliar la membresía de Cloudflare con responsabilidades vigentes"
+  },
+  "SEC-T47-02": {
+    "criterion": "DKIM gestionado",
+    "action": "Asignar custodia y rotación de DKIM al gestor de correo autorizado"
+  },
+  "SEC-T47-09": {
+    "criterion": "cuarentena revisada",
+    "action": "Asignar revisión de cuarentena y documentar liberaciones"
+  },
+  "SEC-T47-10": {
+    "criterion": "bajas de buzón gestionadas",
+    "action": "Retirar delegaciones y conservar el buzón según la baja aprobada"
+  },
+  "SEC-T49-06": {
+    "criterion": "separación entre clientes",
+    "action": "Separar ficheros SQLite y concesiones de aplicación por cliente"
+  },
+  "SEC-T50-01": {
+    "criterion": "selector de base según diseño",
+    "action": "Vincular el selector de base Odoo al destino autorizado"
+  },
+  "SEC-A02-06": {
+    "criterion": "SameSite coherente",
+    "action": "Ajustar SameSite al flujo legítimo entre sitios y verificar inicio de sesión"
+  },
+  "SEC-A03-02": {
+    "criterion": "tipos admitidos explícitos",
+    "action": "Limitar los tipos aceptados por campo en el contrato de servidor"
+  },
+  "SEC-A03-08": {
+    "criterion": "campos editables definidos",
+    "action": "Admitir únicamente los campos editables para cada operación"
+  },
+  "SEC-A04-01": {
+    "criterion": "formatos permitidos",
+    "action": "Alinear formatos de fichero admitidos con el procesador disponible"
+  },
+  "SEC-A06-02": {
+    "criterion": "métodos permitidos explícitos",
+    "action": "Restringir métodos al contrato publicado de cada operación"
+  },
+  "SEC-A06-06": {
+    "criterion": "respuesta mínima",
+    "action": "Reducir campos de la respuesta REST a la finalidad del consumidor"
+  },
+  "SEC-A07-07": {
+    "criterion": "mutaciones auditadas",
+    "action": "Atribuir mutaciones GraphQL a identidad, recurso y resultado"
+  },
+  "SEC-A09-05": {
+    "criterion": "tipos permitidos",
+    "action": "Limitar los eventos recibidos a los tipos acordados con el emisor"
+  },
+  "SEC-A10-02": {
+    "criterion": "audiencia prevista",
+    "action": "Alinear audiencia con el recurso de destino registrado"
+  },
+  "SEC-A10-04": {
+    "criterion": "flujo adecuado al cliente",
+    "action": "Seleccionar el flujo admitido para la clase de cliente"
+  },
+  "SEC-A10-05": {
+    "criterion": "PKCE cuando procede",
+    "action": "Verificar la aplicación de PKCE en clientes pertinentes mediante la biblioteca mantenida"
+  },
+  "SEC-A11-01": {
+    "criterion": "biblioteca mantenida",
+    "action": "Adoptar una biblioteca JWT mantenida y verificar interoperabilidad"
+  },
+  "SEC-A11-06": {
+    "criterion": "audiencia contrastada",
+    "action": "Comprobar audiencia de cada consumidor con la política de identidad"
+  },
+  "SEC-A12-06": {
+    "criterion": "transporte según plataforma",
+    "action": "Aplicar la política de transporte admitida por la plataforma móvil"
+  },
+  "SEC-A12-09": {
+    "criterion": "distribución firmada",
+    "action": "Verificar procedencia y firma de la distribución móvil en el canal oficial"
+  },
+  "SEC-A15-01": {
+    "criterion": "funciones según plan",
+    "action": "Alinear funciones habilitadas con derechos del plan vigente"
+  },
+  "SEC-A17-06": {
+    "criterion": "uso único",
+    "action": "Consumir la invitación una sola vez de manera atómica"
+  },
+  "SEC-A18-03": {
+    "criterion": "filtros aplicados",
+    "action": "Aplicar los filtros autorizados también al archivo exportado"
+  },
+  "SEC-A19-08": {
+    "criterion": "rebotes tratados",
+    "action": "Interrumpir reenvíos improcedentes a destinos rechazados y conciliar rebotes"
+  },
+  "SEC-M07-04": {
+    "criterion": "trabajadores limpian estado",
+    "action": "Descartar el contexto de cada trabajador incluso en cancelaciones"
+  },
+  "SEC-M09-09": {
+    "criterion": "estadísticas globales anonimizadas",
+    "action": "Revisar agregados globales y suprimir grupos identificables"
+  },
+  "SEC-L01-08": {
+    "criterion": "correlación disponible",
+    "action": "Introducir referencia común de operación sin datos personales"
+  },
+  "SEC-L02-06": {
+    "criterion": "MFA correlacionado",
+    "action": "Relacionar segundo factor, identidad y sesión en la misma ventana"
+  },
+  "SEC-L03-03": {
+    "criterion": "elevaciones con ticket",
+    "action": "Vincular cada elevación con solicitud y periodo autorizados"
+  },
+  "SEC-L03-08": {
+    "criterion": "uso de emergencia revisado",
+    "action": "Someter el uso de emergencia a revisión independiente"
+  },
+  "SEC-L04-10": {
+    "criterion": "acciones fuera de patrón revisadas",
+    "action": "Contrastar acciones atípicas con finalidad, permiso y actividad real"
+  },
+  "SEC-L06-02": {
+    "criterion": "desfase cuantificado",
+    "action": "Estimar la diferencia de reloj por origen y anotar el margen"
+  },
+  "SEC-L06-10": {
+    "criterion": "fuentes contradictorias preservadas",
+    "action": "Conservar ambas fuentes sin sobrescribir discrepancias"
+  },
+  "SEC-L08-05": {
+    "criterion": "receptor de guardia",
+    "action": "Confirmar destinatario efectivo y relevo del turno"
+  },
+  "SEC-L10-08": {
+    "criterion": "línea base revisada",
+    "action": "Comparar el estado recuperado con la última referencia sana"
+  },
+  "SEC-L10-10": {
+    "criterion": "aprendizaje anonimizado",
+    "action": "Anonimizar el escenario antes de proponer una prueba futura"
+  },
+  "SEC-I01-02": {
+    "criterion": "herramientas necesarias",
+    "action": "Retirar del encargo las herramientas sin necesidad funcional"
+  },
+  "SEC-I05-05": {
+    "criterion": "procedencia de recuerdos",
+    "action": "Asociar cada recuerdo con procedencia, ámbito y titular"
+  },
+  "SEC-I05-07": {
+    "criterion": "corrección disponible",
+    "action": "Permitir al titular corregir información y propagar el cambio"
+  },
+  "SEC-I06-02": {
+    "criterion": "región permitida",
+    "action": "Seleccionar región permitida para procesamiento y derivados"
+  },
+  "SEC-I06-03": {
+    "criterion": "uso para entrenamiento según acuerdo",
+    "action": "Alinear el uso para entrenamiento con el acuerdo vigente"
+  },
+  "SEC-I06-06": {
+    "criterion": "subprocesadores evaluados",
+    "action": "Revisar los subprocesadores por región y finalidad contratadas"
+  },
+  "SEC-I07-03": {
+    "criterion": "licencia revisada",
+    "action": "Verificar que la licencia del modelo permite el uso previsto"
+  },
+  "SEC-I08-01": {
+    "criterion": "formato validado",
+    "action": "Validar estructura y tipos de salida antes de cualquier consumidor"
+  },
+  "SEC-I08-02": {
+    "criterion": "campos permitidos",
+    "action": "Limitar el esquema de respuesta a campos autorizados"
+  },
+  "SEC-I08-08": {
+    "criterion": "incertidumbre visible",
+    "action": "Separar afirmaciones verificadas de hipótesis del modelo"
+  },
+  "SEC-I10-04": {
+    "criterion": "conflictos evaluados",
+    "action": "Preservar y resolver contradicciones entre reglas antes de promoverlas"
+  },
+  "SEC-I10-08": {
+    "criterion": "regresión superada",
+    "action": "Repetir casos favorables, adversos y sin evidencia con la regla candidata"
+  },
+  "SEC-T57-03": {
+    "criterion": "FastAPI · documentación interactiva según audiencia",
+    "action": "Restringir documentación interactiva de FastAPI a la audiencia acordada"
+  },
+  "SEC-T66-01": {
+    "criterion": "Poetry · poetry.lock coherente",
+    "action": "Conciliar poetry.lock y manifiesto con la versión de Poetry adoptada"
+  },
+  "SEC-T66-02": {
+    "criterion": "Poetry · grupos de desarrollo excluidos",
+    "action": "Separar dependencias de desarrollo de la instalación productiva"
+  },
+  "SEC-T69-01": {
+    "criterion": "Yarn · gestor fijado",
+    "action": "Fijar versión de Yarn compatible con el proyecto"
+  },
+  "SEC-T72-01": {
+    "criterion": "Next.js · frontera servidor cliente definida",
+    "action": "Separar recursos de servidor de los enviados por Next.js al navegador"
+  },
+  "SEC-T73-02": {
+    "criterion": "Vue · estado de tienda reiniciado",
+    "action": "Reiniciar el estado privado de la tienda al cambiar de identidad"
+  },
+  "SEC-T76-01": {
+    "criterion": "Svelte · estado SSR por petición",
+    "action": "Crear el estado SSR por petición sin reutilizar datos de otro usuario"
+  },
+  "SEC-T78-03": {
+    "criterion": "TypeScript · declaraciones publicadas revisadas",
+    "action": "Acotar las declaraciones publicadas a la interfaz de TypeScript aprobada"
+  },
+  "SEC-T83-02": {
+    "criterion": "Authentik · flujos de alta revisados",
+    "action": "Revisar altas y asignación inicial de grupos en Authentik"
+  },
+  "SEC-T85-03": {
+    "criterion": "Clerk · plantillas de claims mínimas",
+    "action": "Limitar las declaraciones de identidad de Clerk a las consumidas"
+  },
+  "SEC-T89-01": {
+    "criterion": "Okta · asignaciones por grupo",
+    "action": "Reconciliar grupos de Okta con asignaciones de aplicaciones"
+  },
+  "SEC-T103-01": {
+    "criterion": "Chroma · separación por base y tenant",
+    "action": "Separar colecciones de Chroma por ámbito y titular autorizado"
+  },
+  "SEC-T112-01": {
+    "criterion": "Kafka · ACL por topic",
+    "action": "Delimitar permisos de Kafka por tema, productor y consumidor"
+  },
+  "SEC-T118-02": {
+    "criterion": "Google PubSub · temas por proyecto",
+    "action": "Asignar temas y suscripciones de PubSub al proyecto correcto"
+  },
+  "SEC-T133-02": {
+    "criterion": "Rocky Linux · SELinux conforme",
+    "action": "Restablecer la política SELinux acordada tras evaluar efectos en servicios"
+  },
+  "SEC-T138-02": {
+    "criterion": "VMware · plantillas de huéspedes mantenidas",
+    "action": "Actualizar la plantilla maestra de huéspedes antes de clonar"
+  },
+  "SEC-T145-02": {
+    "criterion": "Fastly · backend validado",
+    "action": "Acreditar la identidad y confianza del servidor de origen de Fastly"
+  },
+  "SEC-T153-01": {
+    "criterion": "cPanel · separación WHM y cliente",
+    "action": "Separar administración WHM de la cuenta del cliente"
+  },
+  "SEC-T155-02": {
+    "criterion": "Cockpit · elevaciones auditadas",
+    "action": "Registrar elevaciones de Cockpit por persona y motivo"
+  },
+  "SEC-T166-01": {
+    "criterion": "LangChain · herramientas permitidas explícitas",
+    "action": "Acotar herramientas de LangChain a las funciones del encargo"
+  },
+  "SEC-T166-03": {
+    "criterion": "LangChain · callbacks censurados",
+    "action": "Excluir trazas privadas y secretos de los callbacks"
+  },
+  "SEC-T175-01": {
+    "criterion": "Chatwoot · bandejas por equipo",
+    "action": "Asignar bandejas de Chatwoot a equipos con necesidad acreditada"
+  },
+  "SEC-T177-03": {
+    "criterion": "Rocket.Chat · apps instaladas revisadas",
+    "action": "Revisar aplicaciones instaladas y concesiones de Rocket.Chat"
+  },
+  "SEC-T179-01": {
+    "criterion": "Microsoft Teams · invitados revisados",
+    "action": "Validar patrocinador y caducidad de invitados de Teams"
+  },
+  "SEC-T179-03": {
+    "criterion": "Microsoft Teams · reuniones con audiencia definida",
+    "action": "Aplicar las restricciones de audiencia también a las grabaciones"
+  },
+  "SEC-T188-02": {
+    "criterion": "SharePoint · sitios de invitados gobernados",
+    "action": "Limitar sitios de SharePoint con invitados a la colaboración prevista"
+  },
+  "SEC-T188-03": {
+    "criterion": "SharePoint · etiquetas de sensibilidad",
+    "action": "Propagar etiquetas de sensibilidad a bibliotecas y documentos derivados"
+  },
+  "SEC-T195-02": {
+    "criterion": "Datadog · etiquetas sin PII",
+    "action": "Retirar identificadores personales de etiquetas de Datadog"
+  },
+  "SEC-T200-01": {
+    "criterion": "Intune · inscripción de equipos gobernada",
+    "action": "Vincular altas de Intune a dispositivos y grupos autorizados"
+  },
+  "SEC-X01-03": {
+    "criterion": "persistencia prevista",
+    "action": "Persistir el anillo de protección entre reinicios autorizados"
+  },
+  "SEC-X01-05": {
+    "criterion": "cifrado en reposo",
+    "action": "Aplicar protección en reposo mediante el almacén gestionado aprobado"
+  },
+  "SEC-X01-06": {
+    "criterion": "rotación planificada",
+    "action": "Coordinar la rotación manteniendo lectura de los datos vigentes"
+  },
+  "SEC-X02-02": {
+    "criterion": "RID correcto",
+    "action": "Alinear el identificador de ejecución .NET con la plataforma destino"
+  },
+  "SEC-X04-07": {
+    "criterion": "transformación validada",
+    "action": "Conciliar las transformaciones con una muestra conocida de origen"
+  },
+  "SEC-X04-08": {
+    "criterion": "reversibilidad valorada",
+    "action": "Documentar qué transformaciones requieren corrección hacia delante"
+  },
+  "SEC-X06-07": {
+    "criterion": "trabajador offline gobernado",
+    "action": "Versionar el trabajador sin conexión y delimitar datos conservados"
+  },
+  "SEC-X07-05": {
+    "criterion": "audiencia correcta",
+    "action": "Vincular la audiencia del servicio al destinatario real"
+  },
+  "SEC-X07-07": {
+    "criterion": "rotación sin corte",
+    "action": "Escalonar la transición de identidades de servicio y confirmar todos los consumidores"
+  },
+  "SEC-X08-01": {
+    "criterion": "timeout acordado",
+    "action": "Ajustar el tiempo de espera al presupuesto total de la operación"
+  },
+  "SEC-X08-06": {
+    "criterion": "estado parcial visible",
+    "action": "Señalar resultados incompletos sin presentarlos como definitivos"
+  },
+  "SEC-X10-02": {
+    "criterion": "motivo de reenvío",
+    "action": "Registrar causa y efecto anterior antes de aprobar el reenvío"
+  },
+  "SEC-X11-03": {
+    "criterion": "región permitida",
+    "action": "Vincular región de la instancia a la política de ubicación"
+  },
+  "SEC-X11-09": {
+    "criterion": "snapshot externo",
+    "action": "Mantener una instantánea recuperable fuera del dominio de fallo"
+  },
+  "SEC-X11-10": {
+    "criterion": "fin de vida",
+    "action": "Fijar retiro de la instancia con inventario de consumidores"
+  },
+  "SEC-X13-08": {
+    "criterion": "monitoreo restituido",
+    "action": "Restablecer telemetría y alertas tras trasladar la máquina"
+  },
+  "SEC-X15-03": {
+    "criterion": "estado de gestión",
+    "action": "Confirmar gestión vigente antes de admitir el dispositivo en VPN"
+  },
+  "SEC-X17-03": {
+    "criterion": "rotación de firmas",
+    "action": "Coordinar rotación de firmas de correo con el proveedor y la publicación autorizada"
+  },
+  "SEC-X18-08": {
+    "criterion": "último contacto",
+    "action": "Investigar equipos sin contacto reciente con el gestor"
+  },
+  "SEC-X18-09": {
+    "criterion": "procedimiento por pérdida",
+    "action": "Asignar protocolo de pérdida con responsable y preservación de datos"
+  },
+  "SEC-X19-04": {
+    "criterion": "transferencia regulada",
+    "action": "Acotar transferencia entre espacio corporativo y personal"
+  },
+  "SEC-X20-01": {
+    "criterion": "número interno",
+    "action": "Asignar un identificador de inventario independiente del usuario"
+  },
+  "SEC-X20-02": {
+    "criterion": "estado inicial",
+    "action": "Documentar estado de entrega del equipo antes de asignarlo"
+  },
+  "SEC-X21-09": {
+    "criterion": "confirmación de recepción",
+    "action": "Acreditar recepción por el destinatario autorizado"
+  },
+  "SEC-X21-10": {
+    "criterion": "destrucción acordada",
+    "action": "Pactar plazo y constancia de destrucción con el destinatario"
+  },
+  "SEC-X22-07": {
+    "criterion": "falso positivo revisado",
+    "action": "Contrastar la alerta con un flujo legítimo y otro fuera de política"
+  },
+  "SEC-X25-06": {
+    "criterion": "omisiones medidas",
+    "action": "Medir clasificaciones omitidas con una muestra etiquetada independiente"
+  },
+  "SEC-X25-07": {
+    "criterion": "corrección humana posible",
+    "action": "Incorporar revisión humana trazable de etiquetas incorrectas"
+  },
+  "SEC-X25-08": {
+    "criterion": "herencia de etiquetas",
+    "action": "Definir cómo heredan clasificación las copias y transformaciones"
+  },
+  "SEC-X25-10": {
+    "criterion": "sesgo por idioma evaluado",
+    "action": "Comparar errores de etiquetado por idioma con muestras equivalentes"
+  },
+  "SEC-X26-04": {
+    "criterion": "etiqueta heredada",
+    "action": "Propagar al derivado las restricciones del origen"
+  },
+  "SEC-X27-06": {
+    "criterion": "estado de transición",
+    "action": "Hacer explícita la transición entre cuenta pendiente y vinculada"
+  },
+  "SEC-X29-03": {
+    "criterion": "pausa respetada",
+    "action": "Impedir entregas de sincronización durante la pausa"
+  },
+  "SEC-X29-04": {
+    "criterion": "reanudación consistente",
+    "action": "Conciliar el último cursor confirmado antes de reanudar"
+  },
+  "SEC-X31-04": {
+    "criterion": "divisa validada",
+    "action": "Contrastar divisa y precisión con la orden y el proveedor"
+  },
+  "SEC-X31-05": {
+    "criterion": "estado confirmado",
+    "action": "Conciliar estado final con el comprobante del proveedor"
+  },
+  "SEC-X32-02": {
+    "criterion": "beneficiario contrastado",
+    "action": "Revalidar identidad del beneficiario contra el mandato vigente"
+  },
+  "SEC-X33-02": {
+    "criterion": "relación asistencial",
+    "action": "Exigir relación asistencial vigente o excepción autorizada y trazable"
+  },
+  "SEC-X36-02": {
+    "criterion": "audiencia prevista",
+    "action": "Definir audiencia de la publicación antes de valorar anonimización"
+  },
+  "SEC-X36-04": {
+    "criterion": "grupos pequeños tratados",
+    "action": "Agrupar o suprimir celdas que permitan reconocer grupos pequeños"
+  },
+  "SEC-X37-03": {
+    "criterion": "necesidad evaluada",
+    "action": "Justificar necesidad frente a una alternativa menos invasiva"
+  },
+  "SEC-X38-03": {
+    "criterion": "selección individual disponible",
+    "action": "Permitir seleccionar recursos individuales sin incluir futuras altas por defecto"
+  },
+  "SEC-X41-10": {
+    "criterion": "destrucción planificada",
+    "action": "Fijar eliminación de evidencias tras resolver requisitos de custodia"
+  },
+  "SEC-X42-06": {
+    "criterion": "fuentes enlazadas",
+    "action": "Relacionar cada hecho del informe con su referencia original"
+  },
+  "SEC-X42-07": {
+    "criterion": "incertidumbre explícita",
+    "action": "Separar hechos, inferencias y preguntas pendientes del incidente"
+  },
+  "SEC-X43-02": {
+    "criterion": "estado observado",
+    "action": "Capturar estado efectivo por instancia y comparar con la referencia"
+  },
+  "SEC-X47-01": {
+    "criterion": "función crítica definida",
+    "action": "Identificar la función imprescindible desde el usuario final"
+  },
+  "SEC-X47-04": {
+    "criterion": "comunicación interna",
+    "action": "Acordar canal interno y responsables de comunicación de continuidad"
+  },
+  "SEC-X47-07": {
+    "criterion": "objetivo de pérdida",
+    "action": "Traducir el objetivo de pérdida en un punto de recuperación medible"
+  },
+  "SEC-X47-10": {
+    "criterion": "acta de lecciones",
+    "action": "Asignar responsable y fecha a cada lección del simulacro"
+  },
+  "SEC-X49-02": {
+    "criterion": "producto incluido",
+    "action": "Verificar inclusión del producto exacto en la garantía externa"
+  },
+  "SEC-X49-03": {
+    "criterion": "región incluida",
+    "action": "Confirmar que la región utilizada está dentro de la garantía"
+  },
+  "SEC-X49-05": {
+    "criterion": "exclusiones revisadas",
+    "action": "Contrastar exclusiones del proveedor con las funciones utilizadas"
+  },
+  "SEC-X49-10": {
+    "criterion": "revisor designado",
+    "action": "Nombrar al revisor de garantías distinto del proveedor"
+  },
+  "SEC-X50-10": {
+    "criterion": "resumen de actuación",
+    "action": "Exigir resumen de actuación y retirada de permisos de soporte"
+  },
+  "SEC-X53-02": {
+    "criterion": "URL canónica",
+    "action": "Vincular la fuente al documento original mantenido"
+  },
+  "SEC-X53-05": {
+    "criterion": "licencia respetada",
+    "action": "Ajustar conservación y reutilización al permiso de la fuente"
+  },
+  "SEC-X54-06": {
+    "criterion": "documento sustituido citado",
+    "action": "Marcar la edición sustituida y enlazar su sucesora"
+  },
+  "SEC-X54-07": {
+    "criterion": "contradicción preservada",
+    "action": "Retener versiones contradictorias hasta resolver aplicabilidad"
+  },
+  "SEC-X55-09": {
+    "criterion": "exclusiones motivadas",
+    "action": "Exigir motivo verificable por perfil excluido del denominador"
+  },
+  "SEC-X56-03": {
+    "criterion": "caso conforme",
+    "action": "Añadir una referencia que debe seguir superando la evaluación"
+  },
+  "SEC-X56-04": {
+    "criterion": "caso negativo",
+    "action": "Añadir una desviación conocida que debe seguir detectándose"
+  },
+  "SEC-X57-03": {
+    "criterion": "sin herencia entre proyectos",
+    "action": "Separar instrucciones, memoria y concesiones de proyectos distintos"
+  },
+  "SEC-X57-10": {
+    "criterion": "pérdida de visibilidad informada",
+    "action": "Señalar el alcance que quedó sin visibilidad y pedir evidencia alternativa"
+  },
+  "SEC-X58-03": {
+    "criterion": "documentación primaria",
+    "action": "Vincular la ficha nueva con documentación primaria aplicable"
+  },
+  "SEC-X58-10": {
+    "criterion": "propuesta de incorporación",
+    "action": "Preparar borrador de alta con pruebas y revisión separada"
+  },
+  "SEC-T204-04": {
+    "criterion": "Group Policy · directiva resultante por equipo",
+    "action": "Contrastar la directiva de grupo resultante por equipo"
+  },
+  "SEC-T209-02": {
+    "criterion": "Windows Update · última evaluación reciente",
+    "action": "Actualizar constancia de evaluación de Windows Update por equipo"
+  },
+  "SEC-T217-05": {
+    "criterion": "SELinux · denegaciones revisadas",
+    "action": "Relacionar denegaciones SELinux con función y política esperadas"
+  },
+  "SEC-T218-05": {
+    "criterion": "AppArmor · denegaciones contextualizadas",
+    "action": "Contrastar denegaciones AppArmor con el perfil y servicio correspondientes"
+  },
+  "SEC-T228-04": {
+    "criterion": "Time Machine · exclusiones revisadas",
+    "action": "Revisar exclusiones de Time Machine frente al conjunto que debe recuperarse"
+  },
+  "SEC-T231-02": {
+    "criterion": "Homebrew · fórmulas mantenidas",
+    "action": "Sustituir fórmulas abandonadas de Homebrew por alternativas mantenidas"
+  },
+  "SEC-T237-01": {
+    "criterion": "Claude Code · proyecto de confianza definido",
+    "action": "Delimitar el espacio de confianza de Claude Code al proyecto autorizado"
+  },
+  "SEC-T237-02": {
+    "criterion": "Claude Code · acciones sensibles supervisadas",
+    "action": "Exigir revisión previa de los efectos sensibles del agente"
+  },
+  "SEC-T239-01": {
+    "criterion": "Windows Subsystem for Linux · distribuciones mantenidas",
+    "action": "Mantener el ciclo de soporte de las distribuciones WSL por separado"
+  },
+  "SEC-T240-01": {
+    "criterion": "Microsoft Defender for Endpoint · equipo incorporado",
+    "action": "Confirmar incorporación efectiva del equipo al servicio de protección"
+  },
+  "SEC-T244-02": {
+    "criterion": "UniFi Network · asignación de redes inalámbricas",
+    "action": "Asignar cada red inalámbrica al segmento y audiencia previstos"
+  },
+  "SEC-D01-04": {
+    "criterion": "propósito acordado",
+    "action": "Acordar con producto el fin de la función y sus límites"
+  },
+  "SEC-D03-02": {
+    "criterion": "longitud por campo",
+    "action": "Fijar longitudes por campo de acuerdo con su representación y almacenamiento"
+  },
+  "SEC-D03-04": {
+    "criterion": "unidades inequívocas",
+    "action": "Declarar y normalizar las unidades del contrato de entrada"
+  },
+  "SEC-D03-06": {
+    "criterion": "valores opcionales definidos",
+    "action": "Separar campo omitido, vacío y valor explícito"
+  },
+  "SEC-D04-04": {
+    "criterion": "idioma y formato",
+    "action": "Aplicar representación de salida según idioma y formato acordados"
+  },
+  "SEC-D06-01": {
+    "criterion": "estado de partida válido",
+    "action": "Exigir precondición de estado antes de cada transición"
+  },
+  "SEC-D06-09": {
+    "criterion": "estado final consistente",
+    "action": "Confirmar estado final y efectos vinculados de la operación"
+  },
+  "SEC-D07-01": {
+    "criterion": "unidad de consistencia definida",
+    "action": "Definir qué escrituras deben confirmarse o descartarse juntas"
+  },
+  "SEC-D07-08": {
+    "criterion": "restos parciales tratados",
+    "action": "Conciliar los restos de operaciones interrumpidas antes de reanudar"
+  },
+  "SEC-D09-08": {
+    "criterion": "desactivación ensayada",
+    "action": "Simular la retirada del contenido externo y medir continuidad"
+  },
+  "SEC-D10-09": {
+    "criterion": "limpieza al salir",
+    "action": "Retirar estado privado local al cerrar la sesión"
+  },
+  "SEC-D12-03": {
+    "criterion": "derecho a sustituir",
+    "action": "Exigir permiso específico para sustituir un archivo existente"
+  },
+  "SEC-D12-04": {
+    "criterion": "formatos previstos",
+    "action": "Limitar formatos a los interpretados por el procesador del documento"
+  },
+  "SEC-D13-08": {
+    "criterion": "respuesta externa validada",
+    "action": "Contrastar la respuesta del proveedor con el contrato antes de aceptarla"
+  },
+  "SEC-D15-03": {
+    "criterion": "campos nulos previstos",
+    "action": "Diferenciar valores nulos de valores ausentes durante la transición"
+  },
+  "SEC-D15-04": {
+    "criterion": "valores predeterminados acordados",
+    "action": "Acordar valores iniciales compatibles con lectores antiguos y nuevos"
+  },
+  "SEC-D16-10": {
+    "criterion": "regresión por consumidor",
+    "action": "Repetir el contrato de integración para cada consumidor del componente"
+  },
+  "SEC-D19-01": {
+    "criterion": "casos de uso cubiertos",
+    "action": "Cubrir los casos de uso aceptados con ejemplos reproducibles"
+  },
+  "SEC-D19-09": {
+    "criterion": "efectos externos simulados",
+    "action": "Simular los efectos externos sin contactar servicios reales"
+  },
+  "SEC-D20-04": {
+    "criterion": "revisor designado",
+    "action": "Designar responsable independiente para aceptar la salida a publicación"
+  },
+  "SEC-R02-03": {
+    "criterion": "autor atribuible",
+    "action": "Relacionar la revisión con autor identificado y contribución exacta"
+  },
+  "SEC-R02-09": {
+    "criterion": "etiqueta atribuible",
+    "action": "Asociar la etiqueta de entrega a la revisión aprobada y su emisor"
+  },
+  "SEC-R03-03": {
+    "criterion": "cadena de herramientas fijada",
+    "action": "Fijar las versiones de las herramientas de construcción"
+  },
+  "SEC-R04-01": {
+    "criterion": "separación por nivel de confianza",
+    "action": "Separar canales de entrega por confianza de los artefactos"
+  },
+  "SEC-R09-02": {
+    "criterion": "plataforma correcta",
+    "action": "Conciliar arquitectura de la imagen con los nodos de destino"
+  },
+  "SEC-R09-03": {
+    "criterion": "variables previstas",
+    "action": "Suministrar únicamente variables declaradas para ese entorno"
+  },
+  "SEC-R10-01": {
+    "criterion": "grupo inicial definido",
+    "action": "Seleccionar el grupo piloto y los criterios para ampliar la entrega"
+  },
+  "SEC-R10-10": {
+    "criterion": "fin de transición",
+    "action": "Confirmar retirada de la versión saliente y de sus trabajos residuales"
+  },
+  "SEC-R11-08": {
+    "criterion": "supervisión disponible",
+    "action": "Asignar operador de seguimiento durante toda la ventana"
+  },
+  "SEC-R12-09": {
+    "criterion": "rendimiento aceptable",
+    "action": "Comparar latencia y tasa de errores con los objetivos previos"
+  },
+  "SEC-R13-04": {
+    "criterion": "reanudación confirmada",
+    "action": "Acreditar reanudación efectiva a partir del último trabajo confirmado"
+  },
+  "SEC-R15-05": {
+    "criterion": "pérdida máxima aceptada",
+    "action": "Documentar qué pérdida puede aceptar el custodio antes de valorar recuperación"
+  },
+  "SEC-P01-01": {
+    "criterion": "flujo prioritario",
+    "action": "Identificar la operación principal que debe seguir disponible"
+  },
+  "SEC-P01-02": {
+    "criterion": "objetivo de disponibilidad",
+    "action": "Fijar la proporción y periodo esperado de operaciones correctas"
+  },
+  "SEC-P04-04": {
+    "criterion": "progreso funcional",
+    "action": "Verificar avance del trabajo mediante resultados y no solo presencia del proceso"
+  },
+  "SEC-P10-02": {
+    "criterion": "latencia de inicio",
+    "action": "Medir demora entre planificación e inicio real"
+  },
+  "SEC-P10-04": {
+    "criterion": "ritmo de completado",
+    "action": "Comparar unidades completadas con las recibidas por periodo"
+  },
+  "SEC-P11-02": {
+    "criterion": "último éxito",
+    "action": "Identificar la última generación íntegra y su alcance"
+  },
+  "SEC-P11-10": {
+    "criterion": "RPO contrastado",
+    "action": "Comparar antigüedad de la copia recuperable con la pérdida admitida"
+  },
+  "SEC-P12-05": {
+    "criterion": "contactos de emergencia",
+    "action": "Revalidar contactos y suplentes en el simulacro de continuidad"
+  },
+  "SEC-P14-03": {
+    "criterion": "estado comunicado",
+    "action": "Confirmar la comunicación del estado del proveedor y su impacto local"
+  },
+  "SEC-P14-07": {
+    "criterion": "subcontratistas revisados",
+    "action": "Reevaluar continuidad ante cambios de subcontratistas"
+  },
+  "SEC-P16-01": {
+    "criterion": "simulación sin producción",
+    "action": "Simular pérdida del host fuera de la infraestructura productiva"
+  },
+  "SEC-P17-02": {
+    "criterion": "fuentes preservadas",
+    "action": "Conservar las fuentes originales con su ventana y custodio"
+  },
+  "SEC-P17-03": {
+    "criterion": "causa sustentada",
+    "action": "Contrastar la hipótesis causal con una explicación alternativa"
+  },
+  "SEC-P17-06": {
+    "criterion": "actividad legítima restituida",
+    "action": "Revisar operaciones legítimas tras retirar la contención"
+  },
+  "SEC-P18-05": {
+    "criterion": "última acción",
+    "action": "Documentar última actuación y resultado antes del relevo"
+  },
+  "SEC-P18-08": {
+    "criterion": "restricciones operativas",
+    "action": "Transferir límites de operación y condiciones de parada al nuevo turno"
+  },
+  "SEC-P18-09": {
+    "criterion": "contactos disponibles",
+    "action": "Revalidar disponibilidad de guardia y escalado alternativo"
+  },
+  "SEC-P18-10": {
+    "criterion": "acuse de recepción",
+    "action": "Recoger acuse del turno entrante y dudas pendientes"
+  },
+  "SEC-S01-09": {
+    "criterion": "periféricos gobernados",
+    "action": "Aplicar la política de periféricos por función del equipo"
+  },
+  "SEC-S03-01": {
+    "criterion": "parque cubierto",
+    "action": "Conciliar inventario de equipos con los que informan al servicio de protección"
+  },
+  "SEC-S03-02": {
+    "criterion": "último contacto",
+    "action": "Resolver divergencias entre último contacto y estado visible del agente"
+  },
+  "SEC-S03-10": {
+    "criterion": "restablecimiento acordado",
+    "action": "Acordar criterios para reincorporar el equipo tras aislamiento"
+  },
+  "SEC-S04-07": {
+    "criterion": "conflictos resueltos",
+    "action": "Resolver precedencia entre directivas de dominio y locales"
+  },
+  "SEC-S05-03": {
+    "criterion": "elevación mínima",
+    "action": "Limitar elevación Linux a la función operativa acreditada"
+  },
+  "SEC-S07-02": {
+    "criterion": "FileVault administrado",
+    "action": "Confirmar estado y custodia de recuperación FileVault por equipo"
+  },
+  "SEC-S07-04": {
+    "criterion": "estado XProtect",
+    "action": "Contrastar vigencia y estado efectivo de XProtect con el informe de gestión"
+  },
+  "SEC-S11-10": {
+    "criterion": "restablecimiento al retirar",
+    "action": "Acreditar desvinculación y restablecimiento antes de reasignar el dispositivo"
+  },
+  "SEC-N05-08": {
+    "criterion": "paridad de familias",
+    "action": "Comprobar que la intención de filtrado cubre IPv4 e IPv6"
+  },
+  "SEC-N09-01": {
+    "criterion": "persona nominativa",
+    "action": "Sustituir accesos remotos compartidos por responsables individuales"
+  },
+  "SEC-N11-09": {
+    "criterion": "supervisión de estado",
+    "action": "Vincular estado del túnel con alertas y responsable de guardia"
+  },
+  "SEC-N12-09": {
+    "criterion": "estado tras recreación",
+    "action": "Comparar los flujos publicados antes y después de recrear contenedores"
+  },
+  "SEC-B03-02": {
+    "criterion": "rol por consumidor",
+    "action": "Asignar un rol por consumidor de colección o caché"
+  },
+  "SEC-G02-05": {
+    "criterion": "estado permitido",
+    "action": "Validar el estado que admite la acción crítica antes de confirmarla"
+  },
+  "SEC-G02-08": {
+    "criterion": "confirmación comprensible",
+    "action": "Mostrar al aprobador el objeto y las consecuencias de la acción"
+  },
+  "SEC-G04-01": {
+    "criterion": "necesidad por campo",
+    "action": "Justificar por separado el propósito de cada campo"
+  },
+  "SEC-G05-02": {
+    "criterion": "herramientas mínimas",
+    "action": "Acotar herramientas delegadas a las imprescindibles para la tarea"
+  },
+  "SEC-G06-03": {
+    "criterion": "campos permitidos",
+    "action": "Filtrar los campos admitidos antes de enviar información a inferencia"
+  },
+  "SEC-G06-08": {
+    "criterion": "subprocesadores revisados",
+    "action": "Contrastar los subprocesadores de inferencia con lo autorizado"
+  },
+  "SEC-G08-02": {
+    "criterion": "licencia de uso",
+    "action": "Documentar permiso de uso del contenido antes de indexar"
+  },
+  "SEC-G08-05": {
+    "criterion": "citaciones permitidas",
+    "action": "Limitar citas a material que el destinatario puede consultar"
+  },
+  "SEC-G08-09": {
+    "criterion": "reindexado consistente",
+    "action": "Conciliar la visibilidad en el índice reconstruido con la fuente vigente"
+  },
+  "SEC-G10-04": {
+    "criterion": "herramienta concreta",
+    "action": "Vincular la aprobación a la herramienta y destino exactos"
+  },
+  "SEC-G11-09": {
+    "criterion": "incertidumbre visible",
+    "action": "Marcar señales sin atribución suficiente en la cronología"
+  },
+  "SEC-G12-03": {
+    "criterion": "plataforma correcta",
+    "action": "Vincular la prioridad con la plataforma realmente desplegada"
+  },
+  "SEC-G14-01": {
+    "criterion": "diseño revisado",
+    "action": "Repetir el escenario de diseño antes de aceptar cambios del supervisor"
+  },
+  "SEC-G14-02": {
+    "criterion": "desarrollo contrastado",
+    "action": "Contrastar decisiones de desarrollo sobre una función sintética"
+  },
+  "SEC-G14-06": {
+    "criterion": "supervisión de agentes",
+    "action": "Probar límites de delegación y efectos externos en simulación"
+  },
+  "SEC-G14-09": {
+    "criterion": "mejora propuesta",
+    "action": "Preparar la regla candidata con prueba de no regresión y alternativa de retorno"
+  },
+  "SEC-G11-01": {
+    "criterion": "fallo separado de éxito",
+    "action": "Clasificar el resultado registrado sin inferir acceso de una denegación",
+    "key": "incidente"
+  },
+  "SEC-G11-02": {
+    "criterion": "actor conciliado",
+    "action": "Conciliar el identificador del evento con el actor vigente en esa fecha",
+    "key": "incidente"
+  },
+  "SEC-G11-03": {
+    "criterion": "sesión vinculada",
+    "action": "Relacionar autenticación y operaciones mediante una referencia opaca de sesión",
+    "key": "incidente"
+  },
+  "SEC-G11-04": {
+    "criterion": "actividad técnica diferenciada",
+    "action": "Separar automatizaciones previstas de actividad interactiva",
+    "key": "incidente"
+  },
+  "SEC-G11-05": {
+    "criterion": "ubicación contextualizada",
+    "action": "Contrastar los cambios de ubicación con rutas empresariales y viajes autorizados",
+    "key": "incidente"
+  },
+  "SEC-G11-06": {
+    "criterion": "permiso en fecha",
+    "action": "Reconstruir el permiso que estaba vigente al producirse el hecho",
+    "key": "incidente"
+  },
+  "SEC-G11-08": {
+    "criterion": "volumen justificado",
+    "action": "Comparar cantidad de operaciones con el trabajo autorizado para ese periodo",
+    "key": "incidente"
+  },
+  "SEC-G11-10": {
+    "criterion": "escalado autorizado",
+    "action": "Identificar autoridad y canal de escalado antes de transmitir datos de la investigación",
+    "key": "incidente"
+  },
+  "SEC-D18-01": {
+    "criterion": "propietario de conversación",
+    "action": "Resolver quién puede compartir la conversación antes de ofrecer la acción",
+    "key": "entidad"
+  },
+  "SEC-D18-02": {
+    "criterion": "destinatarios elegibles",
+    "action": "Aplicar la lista de destinatarios elegibles en servidor y al entregar",
+    "key": "entidad"
+  },
+  "SEC-D18-03": {
+    "criterion": "pertenencia vigente",
+    "action": "Revalidar pertenencia al consultar un recurso previamente compartido",
+    "key": "entidad"
+  },
+  "SEC-D18-04": {
+    "criterion": "fragmento compartido limitado",
+    "action": "Entregar exclusivamente el fragmento incluido en la decisión",
+    "key": "entidad"
+  },
+  "SEC-D18-05": {
+    "criterion": "historial previo delimitado",
+    "action": "Separar permiso sobre el historial anterior del permiso sobre el fragmento actual",
+    "key": "entidad"
+  },
+  "SEC-D18-06": {
+    "criterion": "mensajes futuros optativos",
+    "action": "Exigir una elección específica para incorporar mensajes posteriores",
+    "key": "entidad"
+  },
+  "SEC-D18-07": {
+    "criterion": "adjuntos con permiso separado",
+    "action": "Comprobar por separado la autorización de cada adjunto y previsualización",
+    "key": "entidad"
+  },
+  "SEC-D18-09": {
+    "criterion": "aviso al titular según acuerdo",
+    "action": "Aplicar el acuerdo de aviso al titular sin incluir contenido privado en la notificación",
+    "key": "entidad"
+  },
+  "SEC-D18-10": {
+    "criterion": "registro de uso",
+    "action": "Conservar actor, alcance y resultado de la operación sin guardar el texto del chat",
+    "key": "entidad"
+  },
+  "SEC-M01-01": {
+    "criterion": "membresía activa acreditada",
+    "action": "Condicionar cada acción a pertenencia activa acreditada por el servicio",
+    "key": "entidad"
+  },
+  "SEC-M01-02": {
+    "criterion": "organización activa inequívoca",
+    "action": "Exigir un único contexto de organización para cada decisión",
+    "key": "entidad"
+  },
+  "SEC-M01-03": {
+    "criterion": "selección vinculada a identidad",
+    "action": "Validar la selección de la organización frente a la identidad del servidor",
+    "key": "entidad"
+  },
+  "SEC-M01-04": {
+    "criterion": "ausencia de contexto bloquea operación",
+    "action": "Denegar la acción cuando el contexto falte o sea contradictorio",
+    "key": "entidad"
+  },
+  "SEC-M01-05": {
+    "criterion": "cambio de organización renueva contexto",
+    "action": "Renovar contexto, permisos y vistas privadas al cambiar de organización",
+    "key": "entidad"
+  },
+  "SEC-M01-06": {
+    "criterion": "roles independientes por entidad",
+    "action": "Resolver los roles de cada empresa sin unir concesiones de otras empresas",
+    "key": "entidad"
+  },
+  "SEC-M01-07": {
+    "criterion": "baja revoca pertenencia",
+    "action": "Propagar la baja hasta los trabajos que aún conservan permisos",
+    "key": "entidad"
+  },
+  "SEC-M01-08": {
+    "criterion": "invitación no transfiere permisos",
+    "action": "Separar aceptación de invitación y concesión de capacidades",
+    "key": "entidad"
+  },
+  "SEC-M01-09": {
+    "criterion": "usuarios compartidos con ámbito explícito",
+    "action": "Exigir alcance por empresa para los usuarios de pertenencia múltiple",
+    "key": "entidad"
+  },
+  "SEC-M01-10": {
+    "criterion": "organización suspendida bloqueada",
+    "action": "Impedir nuevas operaciones en entidades suspendidas según la política de continuidad",
+    "key": "entidad"
+  },
+  "SEC-M02-01": {
+    "criterion": "propiedad de cada registro definida",
+    "action": "Reconciliar la titularidad de registros huérfanos con el custodio sin reasignación automática",
+    "key": "entidad"
+  },
+  "SEC-M02-03": {
+    "criterion": "alta asignada a entidad correcta",
+    "action": "Derivar el propietario de un alta del contexto autorizado en servidor",
+    "key": "entidad"
+  },
+  "SEC-M02-04": {
+    "criterion": "actualización conserva titular",
+    "action": "Separar actualización ordinaria y transferencia de titularidad",
+    "key": "entidad"
+  },
+  "SEC-M02-05": {
+    "criterion": "borrado acotado",
+    "action": "Limitar la eliminación y sus efectos en cascada a recursos del ámbito aprobado",
+    "key": "entidad"
+  },
+  "SEC-M02-06": {
+    "criterion": "relaciones entre registros coherentes",
+    "action": "Validar la pertenencia de ambos extremos de cada relación entre registros",
+    "key": "entidad"
+  },
+  "SEC-M02-07": {
+    "criterion": "unicidad según ámbito",
+    "action": "Ajustar la unicidad al ámbito acordado evitando revelar registros de otras empresas",
+    "key": "entidad"
+  },
+  "SEC-M02-08": {
+    "criterion": "transacción mantiene contexto",
+    "action": "Mantener el contexto de la entidad desde el inicio hasta la confirmación de la transacción",
+    "key": "entidad"
+  },
+  "SEC-M02-10": {
+    "criterion": "migraciones preservan propiedad",
+    "action": "Conciliar los propietarios de origen y destino en cada lote de migración",
+    "key": "entidad"
+  },
+  "SEC-N04-01": {
+    "criterion": "perfil de red vigente",
+    "action": "Verificar correspondencia entre adaptador y perfil de red en Windows",
+    "key": "red"
+  },
+  "SEC-N04-03": {
+    "criterion": "entradas según servicio",
+    "action": "Limitar entradas al servicio y perfil que las necesitan",
+    "key": "red"
+  },
+  "SEC-N04-04": {
+    "criterion": "salidas según finalidad",
+    "action": "Relacionar salidas con una función documentada y un destino permitido",
+    "key": "red"
+  },
+  "SEC-N04-05": {
+    "criterion": "excepciones locales controladas",
+    "action": "Revisar la combinación de excepciones locales y políticas centrales",
+    "key": "red"
+  },
+  "SEC-N04-06": {
+    "criterion": "administración remota acotada",
+    "action": "Reservar la administración remota de Windows a la vía de soporte autorizada",
+    "key": "red"
+  },
+  "SEC-N04-07": {
+    "criterion": "reglas antiguas tratadas",
+    "action": "Revisar reglas sin propietario o de programas retirados antes de proponer su baja",
+    "key": "red"
+  },
+  "SEC-N04-08": {
+    "criterion": "registro según política",
+    "action": "Ajustar registro de decisiones del firewall con retención y acceso definidos",
+    "key": "red"
+  },
+  "SEC-N04-09": {
+    "criterion": "cambios de perfil revisados",
+    "action": "Revalidar reglas de Windows al pasar entre perfiles de red",
+    "key": "red"
+  },
+  "SEC-N04-10": {
+    "criterion": "acceso alternativo acreditado",
+    "action": "Ensayar la vía alternativa de gestión con el responsable de soporte",
+    "key": "red"
+  },
+  "SEC-N05-01": {
+    "criterion": "autoridad de filtrado identificada",
+    "action": "Determinar qué herramienta y política prevalecen para cada interfaz de Linux",
+    "key": "red"
+  },
+  "SEC-N05-03": {
+    "criterion": "política persistente",
+    "action": "Alinear el estado activo con la política que se recupera al reiniciar",
+    "key": "red"
+  },
+  "SEC-N05-04": {
+    "criterion": "gestores heredados conciliados",
+    "action": "Resolver conflictos entre gestores de filtrado antes de modificar la referencia",
+    "key": "red"
+  },
+  "SEC-N05-05": {
+    "criterion": "tráfico reenviado justificado",
+    "action": "Conciliar reenvíos entre interfaces con los flujos autorizados",
+    "key": "red"
+  },
+  "SEC-N05-06": {
+    "criterion": "zonas por interfaz",
+    "action": "Asignar cada interfaz a la zona que corresponde a su función",
+    "key": "red"
+  },
+  "SEC-N05-07": {
+    "criterion": "contenedores contemplados",
+    "action": "Incluir las publicaciones del entorno de contenedores en la valoración de filtrado",
+    "key": "red"
+  },
+  "SEC-N05-09": {
+    "criterion": "ajustes temporales fechados",
+    "action": "Vincular las excepciones transitorias con fecha de retirada",
+    "key": "red"
+  },
+  "SEC-N05-10": {
+    "criterion": "recuperación administrativa disponible",
+    "action": "Validar la recuperación de gestión sin depender de la misma vía afectada",
+    "key": "red"
+  },
+  "SEC-N06-02": {
+    "criterion": "entradas por aplicación",
+    "action": "Revisar autorizaciones de entrada por aplicación y firma administrada",
+    "key": "red"
+  },
+  "SEC-N06-03": {
+    "criterion": "acceso remoto previsto",
+    "action": "Delimitar acceso remoto y usuarios habilitados en macOS",
+    "key": "red"
+  },
+  "SEC-N06-04": {
+    "criterion": "pantalla compartida autorizada",
+    "action": "Vincular la pantalla compartida con una autorización de soporte vigente",
+    "key": "red"
+  },
+  "SEC-N06-05": {
+    "criterion": "carpetas compartidas delimitadas",
+    "action": "Limitar carpetas compartidas y sus permisos a las necesarias",
+    "key": "red"
+  },
+  "SEC-N06-06": {
+    "criterion": "aplicaciones antiguas tratadas",
+    "action": "Retirar permisos de entrada de aplicaciones ausentes o reemplazadas tras confirmar dependencias",
+    "key": "red"
+  },
+  "SEC-N06-07": {
+    "criterion": "política MDM conciliada",
+    "action": "Resolver la diferencia entre el ajuste visible y el perfil MDM que lo administra",
+    "key": "red"
+  },
+  "SEC-N06-08": {
+    "criterion": "filtrado adicional documentado",
+    "action": "Distinguir control por aplicación y filtrado de red adicional en la referencia",
+    "key": "red"
+  },
+  "SEC-N06-09": {
+    "criterion": "perfil de red pública valorado",
+    "action": "Valorar por separado los servicios admitidos en redes no gestionadas",
+    "key": "red"
+  },
+  "SEC-N06-10": {
+    "criterion": "recuperación del soporte",
+    "action": "Validar la alternativa de soporte antes de restringir opciones de acceso remoto",
+    "key": "red"
+  },
+  "SEC-U21-01": {
+    "criterion": "datos críticos incluidos",
+    "action": "Cruzar el inventario de datos críticos con los orígenes efectivamente respaldados",
+    "key": "copia"
+  },
+  "SEC-U21-02": {
+    "criterion": "configuración incluida",
+    "action": "Incluir la configuración mínima necesaria para reconstruir el servicio",
+    "key": "copia"
+  },
+  "SEC-U21-03": {
+    "criterion": "frecuencia acorde al RPO",
+    "action": "Ajustar frecuencia y retraso efectivo a la pérdida de datos admitida",
+    "key": "copia"
+  },
+  "SEC-U21-05": {
+    "criterion": "integridad comprobada",
+    "action": "Contrastar integridad del conjunto mediante comprobación y recuperación aislada",
+    "key": "copia"
+  },
+  "SEC-U21-06": {
+    "criterion": "destino aislado",
+    "action": "Separar el dominio de fallo de la copia del sistema protegido",
+    "key": "copia"
+  },
+  "SEC-U21-07": {
+    "criterion": "protección contra borrado",
+    "action": "Separar permiso de producir respaldos del permiso de eliminar generaciones",
+    "key": "copia"
+  },
+  "SEC-U21-08": {
+    "criterion": "acceso restringido",
+    "action": "Reducir permisos de consulta y recuperación al equipo de custodia",
+    "key": "copia"
+  },
+  "SEC-U21-09": {
+    "criterion": "capacidad suficiente",
+    "action": "Reservar espacio para el conjunto completo y su crecimiento durante la retención",
+    "key": "copia"
+  },
+  "SEC-U21-10": {
+    "criterion": "alertas de fallo probadas",
+    "action": "Ensayar el aviso al operador con una incidencia sintética de respaldo",
+    "key": "copia"
+  },
+  "SEC-T06-03": {
+    "criterion": "server_name con titular",
+    "action": "Vincular cada nombre de sitio de Nginx al responsable del dominio",
+    "key": "configurar"
+  },
+  "SEC-T06-04": {
+    "criterion": "servidor predeterminado controlado",
+    "action": "Establecer el comportamiento previsto del sitio predeterminado para nombres no asociados",
+    "key": "configurar"
+  },
+  "SEC-T06-05": {
+    "criterion": "raíces públicas delimitadas",
+    "action": "Limitar el árbol publicado a los archivos destinados al servicio web",
+    "key": "configurar"
+  },
+  "SEC-T06-06": {
+    "criterion": "listado de directorios según política",
+    "action": "Ajustar el listado de directorios por ubicación según necesidad aprobada",
+    "key": "configurar"
+  },
+  "SEC-T06-07": {
+    "criterion": "proxies de confianza acotados",
+    "action": "Aceptar información de intermediarios únicamente desde proxies identificados",
+    "key": "configurar"
+  },
+  "SEC-T06-08": {
+    "criterion": "límites de cuerpo adecuados",
+    "action": "Alinear límites de solicitud entre Nginx y aplicación para las cargas legítimas",
+    "key": "configurar"
+  },
+  "SEC-T06-09": {
+    "criterion": "logs por servicio con rotación",
+    "action": "Separar registros por servicio, conservar trazabilidad y verificar rotación",
+    "key": "configurar"
+  },
+  "SEC-T06-10": {
+    "criterion": "recarga de versión acreditada",
+    "action": "Acreditar que la recarga activó la revisión prevista en todos los trabajadores",
+    "key": "configurar"
+  },
+  "SEC-A16-01": {
+    "criterion": "lectura separada de edición",
+    "action": "Separar la concesión de consulta de los permisos de modificación",
+    "key": "acceso"
+  },
+  "SEC-A16-02": {
+    "criterion": "creación limitada",
+    "action": "Definir qué rol puede crear cada tipo de recurso y en qué ámbito",
+    "key": "acceso"
+  },
+  "SEC-A16-03": {
+    "criterion": "eliminación diferenciada",
+    "action": "Exigir decisión de permiso de borrado independiente de edición",
+    "key": "acceso"
+  },
+  "SEC-A16-04": {
+    "criterion": "exportación explícita",
+    "action": "Comprobar un permiso específico de exportación además del acceso de pantalla",
+    "key": "acceso"
+  },
+  "SEC-A16-05": {
+    "criterion": "delegación dentro de autoridad",
+    "action": "Limitar la delegación a las capacidades que el otorgante puede transferir",
+    "key": "acceso"
+  },
+  "SEC-A16-06": {
+    "criterion": "aprobación sin autovalidación",
+    "action": "Separar al iniciador del aprobador de la operación",
+    "key": "acceso"
+  },
+  "SEC-A16-07": {
+    "criterion": "rol suspendido sin acceso",
+    "action": "Invalidar capacidades del rol suspendido en sesiones y trabajos",
+    "key": "acceso"
+  },
+  "SEC-A16-08": {
+    "criterion": "permisos actualizados tras cambio",
+    "action": "Recalcular concesiones en cada consumidor tras modificar el rol",
+    "key": "acceso"
+  },
+  "SEC-A16-10": {
+    "criterion": "acciones masivas con autorización individual",
+    "action": "Aplicar a cada elemento de un lote la autorización de su operación individual",
+    "key": "acceso"
+  },
+  "SEC-T10-05": {
+    "criterion": "php.ini efectivo por entorno",
+    "action": "Contrastar la configuración php.ini que gobierna cada proceso con la referencia del entorno",
+    "key": "configurar"
+  },
+  "SEC-T10-07": {
+    "criterion": "log_errors con destino protegido",
+    "action": "Reservar el destino de log_errors a operadores autorizados y mantenerlo fuera del contenido público",
+    "key": "configurar"
+  },
+  "SEC-T10-08": {
+    "criterion": "extensiones justificadas",
+    "action": "Relacionar cada extensión de PHP con una dependencia y comprobar compatibilidad antes de retirarla",
+    "key": "configurar"
+  },
+  "SEC-T10-09": {
+    "criterion": "temporales aislados",
+    "action": "Separar directorios temporales por proceso y ámbito de confianza",
+    "key": "configurar"
+  },
+  "SEC-T10-10": {
+    "criterion": "versiones residuales gestionadas",
+    "action": "Inventariar intérpretes secundarios y migrar tareas dependientes antes de su retirada",
+    "key": "version"
+  },
+  "SEC-P03-01": {
+    "criterion": "ocupación por volumen",
+    "action": "Separar la tendencia de ocupación por volumen y finalidad",
+    "key": "capacidad"
+  },
+  "SEC-P03-03": {
+    "criterion": "capacidad de metadatos",
+    "action": "Comprobar capacidad de crear entradas además del espacio en bytes",
+    "key": "capacidad"
+  },
+  "SEC-P03-04": {
+    "criterion": "tendencia de base de datos",
+    "action": "Medir crecimiento de datos, índices y registros transaccionales por separado",
+    "key": "capacidad"
+  },
+  "SEC-P03-06": {
+    "criterion": "temporales gobernados",
+    "action": "Establecer propietario y caducidad de temporales sin retirar archivos en uso",
+    "key": "capacidad"
+  },
+  "SEC-P03-07": {
+    "criterion": "espacio de copias",
+    "action": "Incluir generaciones simultáneas y retención en el cálculo de espacio de copias",
+    "key": "capacidad"
+  },
+  "SEC-P03-08": {
+    "criterion": "umbral de alerta",
+    "action": "Fijar aviso antes de consumir el margen necesario para ampliar almacenamiento",
+    "key": "capacidad"
+  },
+  "SEC-P03-10": {
+    "criterion": "plan de capacidad",
+    "action": "Acordar previsión, responsable, plazo de ampliación y alternativa operativa",
+    "key": "capacidad"
+  },
+  "SEC-G10-02": {
+    "criterion": "destino exacto",
+    "action": "Vincular la aprobación al destino exacto de la acción",
+    "key": "automatizar"
+  },
+  "SEC-G10-03": {
+    "criterion": "contenido final aprobado",
+    "action": "Asegurar que la versión aprobada coincide con el contenido que se propone enviar",
+    "key": "automatizar"
+  },
+  "SEC-G10-05": {
+    "criterion": "alcance temporal",
+    "action": "Respetar el intervalo de validez del permiso al llegar a la ejecución",
+    "key": "automatizar"
+  },
+  "SEC-G10-06": {
+    "criterion": "sin ampliación por delegación",
+    "action": "Impedir que una delegación amplíe permisos o destinatarios",
+    "key": "automatizar"
+  },
+  "SEC-G10-07": {
+    "criterion": "revisión de consecuencias",
+    "action": "Anticipar los efectos externos y el coste de revertirlos antes de pedir autorización",
+    "key": "automatizar"
+  },
+  "SEC-G10-08": {
+    "criterion": "cancelación antes de actuar",
+    "action": "Comprobar cancelación antes de cualquier efecto que salga del agente",
+    "key": "automatizar"
+  },
+  "SEC-G10-09": {
+    "criterion": "confirmación de resultado",
+    "action": "Conciliar el resultado del proveedor antes de repetir una operación incierta",
+    "key": "automatizar"
+  },
+  "SEC-G10-10": {
+    "criterion": "historial minimizado",
+    "action": "Conservar referencias de decisión y resultado sin duplicar contenidos privados",
+    "key": "automatizar"
+  },
+  "SEC-N02-01": {
+    "criterion": "audiencia prevista declarada",
+    "action": "Asignar audiencia autorizada por servicio, origen y destino",
+    "key": "red"
+  },
+  "SEC-N02-02": {
+    "criterion": "alcance observado acreditado",
+    "action": "Exigir evidencia administrativa de la ruta completa antes de afirmar accesibilidad",
+    "key": "red"
+  },
+  "SEC-N02-04": {
+    "criterion": "orígenes administrativos delimitados",
+    "action": "Separar los orígenes de administración de la audiencia general del servicio",
+    "key": "red"
+  },
+  "SEC-N02-05": {
+    "criterion": "alcance IPv4 acreditado",
+    "action": "Acreditar alcance IPv4 por interfaz y capa con los informes de gestión",
+    "key": "red"
+  },
+  "SEC-N02-06": {
+    "criterion": "alcance IPv6 acreditado",
+    "action": "Revisar el alcance IPv6 independientemente de los informes IPv4",
+    "key": "red"
+  },
+  "SEC-N02-07": {
+    "criterion": "frontend separado del origen",
+    "action": "Acreditar que el origen conserva sus restricciones propias detrás del frontal",
+    "key": "red"
+  },
+  "SEC-N02-08": {
+    "criterion": "capas de red conciliadas",
+    "action": "Conciliar host, proveedor, balanceador y publicaciones intermedias",
+    "key": "red"
+  },
+  "SEC-N02-09": {
+    "criterion": "excepciones revisadas",
+    "action": "Revalidar finalidad, ámbito y vencimiento de cada excepción de acceso",
+    "key": "red"
+  },
+  "SEC-N02-10": {
+    "criterion": "responsable de revisión",
+    "action": "Asignar al responsable de servicio la revisión tras cambios de publicación",
+    "key": "red"
+  },
+  "SEC-L02-01": {
+    "criterion": "fallos agrupados por intervalo",
+    "action": "Agrupar fallos por ventana temporal y actor sin equipararlos a operaciones autorizadas",
+    "key": "incidente"
+  },
+  "SEC-L02-03": {
+    "criterion": "horario contrastado",
+    "action": "Normalizar horas del evento y contrastarlas con el turno y horario aprobado",
+    "key": "incidente"
+  },
+  "SEC-L02-04": {
+    "criterion": "ubicación contextualizada con VPN",
+    "action": "Reconciliar ubicación aparente con salidas de VPN y movilidad autorizada",
+    "key": "incidente"
+  },
+  "SEC-L02-05": {
+    "criterion": "dispositivo contrastado con inventario",
+    "action": "Correlacionar el identificador seudónimo del dispositivo con el equipo asignado",
+    "key": "incidente"
+  },
+  "SEC-L02-07": {
+    "criterion": "estado de cuenta al acceder verificado",
+    "action": "Reconstruir estado y permisos de la cuenta en el momento del acceso",
+    "key": "incidente"
+  },
+  "SEC-L02-08": {
+    "criterion": "sesiones simultáneas justificadas",
+    "action": "Contrastar sesiones concurrentes con equipos y automatizaciones permitidos",
+    "key": "incidente"
+  },
+  "SEC-L02-09": {
+    "criterion": "actividad de servicio esperada",
+    "action": "Conciliar actividad de identidad técnica con tareas y ventanas previstas",
+    "key": "incidente"
+  },
+  "SEC-R14-01": {
+    "criterion": "umbral acordado",
+    "action": "Determinar la tolerancia de negocio que obliga a detener la entrega",
+    "key": "publicar"
+  },
+  "SEC-R14-02": {
+    "criterion": "autoridad de decisión",
+    "action": "Identificar al responsable autorizado para ordenar el retorno",
+    "key": "publicar"
+  },
+  "SEC-R14-04": {
+    "criterion": "configuración compatible",
+    "action": "Ensayar la configuración antigua con las dependencias que permanecerán activas",
+    "key": "publicar"
+  },
+  "SEC-R14-05": {
+    "criterion": "frontend y API compatibles",
+    "action": "Contrastar las versiones de cliente y API que coexistirán durante el retorno",
+    "key": "publicar"
+  },
+  "SEC-R14-06": {
+    "criterion": "esquema admite ambos",
+    "action": "Acreditar que el esquema admite las versiones entrante y saliente",
+    "key": "publicar"
+  },
+  "SEC-R14-08": {
+    "criterion": "sesiones tratadas",
+    "action": "Determinar qué sesiones siguen siendo válidas en la versión anterior",
+    "key": "publicar"
+  },
+  "SEC-R14-09": {
+    "criterion": "indicadores de retorno",
+    "action": "Elegir indicadores de negocio y técnicos para vigilar el retorno",
+    "key": "publicar"
+  },
+  "SEC-R14-10": {
+    "criterion": "verificación posterior",
+    "action": "Repetir tras el retorno las operaciones críticas y conciliar trabajos pendientes",
+    "key": "publicar"
+  },
+  "SEC-U07-01": {
+    "criterion": "proceso coincide con inventario",
+    "action": "Conciliar el propietario del proceso con el servicio previsto en el inventario",
+    "key": "red"
+  },
+  "SEC-U07-03": {
+    "criterion": "interfaz prevista",
+    "action": "Ajustar el enlace de servicio a las interfaces requeridas",
+    "key": "red"
+  },
+  "SEC-U07-04": {
+    "criterion": "alcance local respetado",
+    "action": "Preservar el carácter local del servicio en la cadena de publicación",
+    "key": "red"
+  },
+  "SEC-U07-05": {
+    "criterion": "publicación del contenedor justificada",
+    "action": "Alinear los puertos publicados por el contenedor con los consumidores previstos",
+    "key": "red"
+  },
+  "SEC-U07-07": {
+    "criterion": "regla de firewall coherente",
+    "action": "Contrastar regla efectiva y zona de origen con la necesidad del servicio",
+    "key": "red"
+  },
+  "SEC-U07-08": {
+    "criterion": "servicios de pruebas aislados",
+    "action": "Separar las publicaciones de pruebas de las que requiere producción",
+    "key": "red"
+  },
+  "SEC-U07-09": {
+    "criterion": "exposición externa respaldada por evidencia",
+    "action": "Pedir evidencia de alcance de extremo a extremo sin deducirlo de la escucha",
+    "key": "red"
+  },
+  "SEC-U07-10": {
+    "criterion": "desviaciones con responsable",
+    "action": "Asignar cada discrepancia al titular del servicio y al responsable de su capa de red",
+    "key": "red"
+  },
+  "SEC-B01-01": {
+    "criterion": "clientes de aplicación identificados",
+    "action": "Inventariar identidades y zonas de aplicación que utilizan el motor",
+    "key": "sql"
+  },
+  "SEC-B01-02": {
+    "criterion": "administración por zona aprobada",
+    "action": "Separar administración del motor y acceso ordinario de las aplicaciones",
+    "key": "sql"
+  },
+  "SEC-B01-04": {
+    "criterion": "alcance efectivo por interfaz",
+    "action": "Acreditar el alcance real de cada interfaz del motor",
+    "key": "sql"
+  },
+  "SEC-B01-05": {
+    "criterion": "concordancia de reglas del proveedor",
+    "action": "Contrastar controles de red del proveedor con la política del servidor de datos",
+    "key": "sql"
+  },
+  "SEC-B01-06": {
+    "criterion": "acceso entre entornos restringido",
+    "action": "Eliminar la dependencia entre entornos que no figure en el diseño aprobado",
+    "key": "sql"
+  },
+  "SEC-B01-07": {
+    "criterion": "réplicas con política equivalente",
+    "action": "Exigir la misma limitación de alcance en réplicas y nodos de lectura",
+    "key": "sql"
+  },
+  "SEC-B01-08": {
+    "criterion": "herramientas administrativas aisladas",
+    "action": "Separar la audiencia de los paneles de administración de la del motor",
+    "key": "sql"
+  },
+  "SEC-B01-09": {
+    "criterion": "comunicación protegida",
+    "action": "Aplicar la política de transporte aprobada a cada clase de consumidor",
+    "key": "sql"
+  },
+  "SEC-B01-10": {
+    "criterion": "revisión tras cambio",
+    "action": "Repetir la valoración de accesibilidad tras cambios de topología o servicio",
+    "key": "sql"
+  }
+}

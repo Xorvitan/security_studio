@@ -1,0 +1,353 @@
+[
+  {
+    "name": "NIST CSF",
+    "url": "https://www.nist.gov/cyberframework",
+    "scope": "Gobierno y ciclo de gestión",
+    "codes": [
+      "U04",
+      "U23",
+      "U33",
+      "X47"
+    ],
+    "evidence": "Registro de riesgos y objetivos de recuperación"
+  },
+  {
+    "name": "CIS Controls",
+    "url": "https://www.cisecurity.org/controls",
+    "scope": "Higiene de activos y cuentas",
+    "codes": [
+      "U02",
+      "U11",
+      "U24",
+      "U27"
+    ],
+    "evidence": "Inventario y bajas conciliadas"
+  },
+  {
+    "name": "CIS Benchmarks",
+    "url": "https://www.cisecurity.org/cis-benchmarks",
+    "scope": "Configuración por plataforma y edición",
+    "codes": [
+      "U30",
+      "T01",
+      "T03",
+      "T25"
+    ],
+    "evidence": "Perfil exacto y desviaciones aprobadas"
+  },
+  {
+    "name": "ISO 27001",
+    "url": "https://www.iso.org/standard/27001",
+    "scope": "Sistema de gestión de seguridad",
+    "codes": [
+      "U01",
+      "U04",
+      "U05",
+      "U36"
+    ],
+    "evidence": "Alcance del sistema y declaración de aplicabilidad"
+  },
+  {
+    "name": "ISO 27002",
+    "url": "https://www.iso.org/standard/75652.html",
+    "scope": "Orientación sobre controles de seguridad",
+    "codes": [
+      "U12",
+      "U15",
+      "U29",
+      "U32"
+    ],
+    "evidence": "Responsables y pruebas de operación"
+  },
+  {
+    "name": "OWASP ASVS",
+    "url": "https://asvs.owasp.org/",
+    "scope": "Aplicaciones web",
+    "codes": [
+      "A01",
+      "A02",
+      "A03",
+      "A05",
+      "A16"
+    ],
+    "evidence": "Nivel y edición de requisitos acordados"
+  },
+  {
+    "name": "OWASP SAMM",
+    "url": "https://owaspsamm.org/",
+    "scope": "Madurez del desarrollo seguro",
+    "codes": [
+      "U31",
+      "U38",
+      "U39"
+    ],
+    "evidence": "Objetivos de mejora y evidencias de proceso"
+  },
+  {
+    "name": "OWASP MASVS",
+    "url": "https://mas.owasp.org/MASVS/",
+    "scope": "Aplicaciones móviles",
+    "codes": [
+      "A12",
+      "X18",
+      "X19"
+    ],
+    "evidence": "Distribución y controles locales"
+  },
+  {
+    "name": "OWASP API Security",
+    "url": "https://owasp.org/www-project-api-security/",
+    "scope": "Servicios API",
+    "codes": [
+      "A06",
+      "A07",
+      "A08",
+      "A16"
+    ],
+    "evidence": "Contrato y autorización por recurso"
+  },
+  {
+    "name": "OWASP GenAI",
+    "url": "https://genai.owasp.org/",
+    "scope": "IA generativa y agentes",
+    "codes": [
+      "I01",
+      "I02",
+      "I03",
+      "I04",
+      "I08",
+      "I09"
+    ],
+    "evidence": "Herramientas y alcance de datos"
+  },
+  {
+    "name": "NIST SSDF",
+    "url": "https://csrc.nist.gov/Projects/ssdf",
+    "scope": "Ciclo de desarrollo",
+    "codes": [
+      "U24",
+      "U31",
+      "U38",
+      "U39"
+    ],
+    "evidence": "Reglas de desarrollo y control de cambios"
+  },
+  {
+    "name": "SLSA",
+    "url": "https://slsa.dev/spec/",
+    "scope": "Procedencia de entregas",
+    "codes": [
+      "U24",
+      "U31",
+      "T35",
+      "X44"
+    ],
+    "evidence": "Procedencia verificable del artefacto"
+  },
+  {
+    "name": "RGPD",
+    "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+    "scope": "Datos personales en su ámbito material y territorial",
+    "codes": [
+      "U18",
+      "U19",
+      "U20",
+      "X23",
+      "X37"
+    ],
+    "evidence": "Finalidades y evaluación del responsable de privacidad"
+  },
+  {
+    "name": "LOPDGDD",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673",
+    "scope": "Tratamientos sujetos a legislación española",
+    "codes": [
+      "U19",
+      "U20",
+      "X23"
+    ],
+    "evidence": "Informe jurídico de ámbito y derechos"
+  },
+  {
+    "name": "ENS",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+    "scope": "Sistemas y proveedores sujetos al ENS en España",
+    "codes": [
+      "U01",
+      "U04",
+      "U32",
+      "U33"
+    ],
+    "evidence": "Categorización del sistema y medidas acordadas"
+  },
+  {
+    "name": "NIS2",
+    "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
+    "scope": "Verificar entidad, sector y transposición nacional",
+    "codes": [
+      "U04",
+      "U28",
+      "U33",
+      "X49"
+    ],
+    "evidence": "Determinación jurídica y proceso de incidentes"
+  },
+  {
+    "name": "DORA",
+    "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+    "scope": "Entidades financieras y dependencias TIC en alcance",
+    "codes": [
+      "U23",
+      "U28",
+      "U33",
+      "X47",
+      "X48"
+    ],
+    "evidence": "Registro de terceros y pruebas de resiliencia"
+  },
+  {
+    "name": "PCI DSS",
+    "url": "https://www.pcisecuritystandards.org/standards/pci-dss/",
+    "scope": "Datos de tarjeta y sistemas relacionados",
+    "codes": [
+      "U06",
+      "U18",
+      "U32",
+      "A14",
+      "X31"
+    ],
+    "evidence": "Delimitación de datos de tarjeta y proveedor"
+  },
+  {
+    "name": "NIST SP 800-53 Rev. 5",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "scope": "Seguridad física y personal",
+    "codes": [
+      "E09",
+      "E24",
+      "U11"
+    ],
+    "evidence": "matriz de puestos y actas minimizadas de alta, cambio y salida · Alta de empleado · permisos iniciales"
+  },
+  {
+    "name": "NIST SP 800-82 Rev. 3",
+    "url": "https://csrc.nist.gov/pubs/sp/800/82/r3/final",
+    "scope": "Entornos industriales",
+    "codes": [
+      "E31",
+      "E32",
+      "E33"
+    ],
+    "evidence": "inventario de ingeniería y actas de seguridad de proceso · Seguridad funcional · interdependencia con control"
+  },
+  {
+    "name": "NIST SP 800-193",
+    "url": "https://csrc.nist.gov/pubs/sp/800/193/final",
+    "scope": "Resiliencia de firmware",
+    "codes": [
+      "E39",
+      "E40",
+      "E41"
+    ],
+    "evidence": "inventario por modelo y acta de recuperación del fabricante · Cadena de arranque · estado de inicio"
+  },
+  {
+    "name": "NIST SP 800-61 Rev. 3",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+    "scope": "Respuesta y custodia",
+    "codes": [
+      "E84",
+      "E129",
+      "L09"
+    ],
+    "evidence": "línea temporal de registros minimizados y pruebas de reglas con etiquetas conocidas · Regla de correlación · secuencia sintética"
+  },
+  {
+    "name": "NIST SP 800-216",
+    "url": "https://csrc.nist.gov/pubs/sp/800/216/final",
+    "scope": "Recepción y triaje de reportes",
+    "codes": [
+      "E136",
+      "E137",
+      "E139"
+    ],
+    "evidence": "ticket minimizado, acuse, decisión del propietario y comunicación aprobada · Canal de divulgación · ruta de contacto"
+  },
+  {
+    "name": "NIST SP 800-57 parte 1",
+    "url": "https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final",
+    "scope": "Ciclo de vida de claves",
+    "codes": [
+      "E54",
+      "E56",
+      "E60"
+    ],
+    "evidence": "metadatos de custodia y actas de recuperación sin material secreto · Inventario criptográfico · identificador opaco de clave"
+  },
+  {
+    "name": "NIST SP 800-63B-4",
+    "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+    "scope": "Autenticación y recuperación",
+    "codes": [
+      "E61",
+      "E63",
+      "E66"
+    ],
+    "evidence": "matriz de acceso y pruebas sintéticas de alta, recuperación y revocación · Passkeys · registro de credencial"
+  },
+  {
+    "name": "NIST SP 800-207",
+    "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+    "scope": "Zero Trust",
+    "codes": [
+      "E62",
+      "E64",
+      "U17"
+    ],
+    "evidence": "matriz de acceso y pruebas sintéticas de alta, recuperación y revocación · Zero Trust · decisión de acceso"
+  },
+  {
+    "name": "CISA SCuBA para Microsoft 365",
+    "url": "https://github.com/cisagov/ScubaGear",
+    "scope": "Entorno corporativo de correo",
+    "codes": [
+      "T318",
+      "T319",
+      "T88"
+    ],
+    "evidence": "exportación administrativa de flujo, delegaciones y políticas de correo · Microsoft 365 · administración del tenant"
+  },
+  {
+    "name": "CISA SCuBA para Google Workspace",
+    "url": "https://github.com/cisagov/ScubaGoggles",
+    "scope": "Gestión de cuentas y aplicaciones",
+    "codes": [
+      "T90",
+      "T322",
+      "X17"
+    ],
+    "evidence": "exportación censurada de cliente y prueba de baja de Google Workspace"
+  },
+  {
+    "name": "NIST AI RMF",
+    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "scope": "Gobierno del ciclo de modelos",
+    "codes": [
+      "E121",
+      "E124",
+      "E125"
+    ],
+    "evidence": "ficha de modelo, procedencia de datos y evaluación con conjuntos ficticios · Conjuntos de entrenamiento · fuente de datos"
+  },
+  {
+    "name": "CSA Cloud Controls Matrix",
+    "url": "https://cloudsecurityalliance.org/research/cloud-controls-matrix",
+    "scope": "Responsabilidad compartida",
+    "codes": [
+      "U37",
+      "E106",
+      "E107"
+    ],
+    "evidence": "matriz proveedor cliente"
+  }
+]

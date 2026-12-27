@@ -1,0 +1,55 @@
+#Windows administrado|T03|exportación de política resultante y estado del equipo|edición y alcance confirmados;política efectiva conciliada;excepciones con vencimiento;cambios atribuidos;recuperación del acceso prevista
+82 Windows Server|roles del servidor aprobados;funciones innecesarias retiradas;cuentas gestionadas revisadas;ventana de reinicio confirmada;administración por red autorizada
+83 Microsoft Defender|protección en tiempo real acreditada;firmas en plazo;protección contra manipulación;exclusiones acotadas;canal de alertas probado
+84 Windows Firewall|perfil activo por interfaz;reglas locales y de dominio conciliadas;entrada según política;salida por aplicación autorizada;registro de decisiones disponible
+85 Group Policy|vinculación de GPO vigente;filtrado de ámbito justificado;herencia documentada;directiva resultante por equipo;replicación de políticas saludable
+81 BitLocker|volúmenes requeridos protegidos;estado de protección activo;custodia separada de recuperación;acceso de soporte auditado;recuperación aislada ensayada
+81 PowerShell|edición mantenida;administración remota autorizada;origen de módulos gobernado;registro administrativo censurado;perfiles de inicio aprobados
+82 IIS|sitios y bindings aprobados;identidad por pool;raíces públicas delimitadas;certificados vinculados vigentes;registros de aplicación protegidos
+82 SMB|dialectos aprobados;permisos de recurso conciliados con NTFS;acceso invitado bajo política;protección de transporte acordada;restricción por zona acreditada
+81 Windows Update|canal identificado;última evaluación reciente;actualización acumulativa aplicable;reinicios con plazo;excepciones de aplazamiento revisadas
+82 Windows Task Scheduler|cuenta ejecutora con propietario;acciones autorizadas;privilegios justificados;horario documentado;último resultado supervisado
+#Linux administrado|T01|perfil de host y extracto administrativo saneado|paquete de origen aprobado;versión aplicable;estado activo acreditado;estado tras reinicio documentado;administración identificada
+86 Red Hat Enterprise Linux|suscripción vigente;canal de erratas identificado;política de SELinux efectiva;actualización de kernel comprobada;perfiles de sistema aprobados
+86 AlmaLinux|rama de soporte vigente;repositorios adicionales aprobados;parches del distribuidor contrastados;política SELinux conciliada;servicios de base justificados
+87 UFW|política predeterminada registrada;origen de cada permiso delimitado;estado IPv6 conciliado;reglas de reenvío autorizadas;eventos de denegación según política
+87 nftables|familias de reglas identificadas;propietario por tabla;orden efectivo revisado;políticas por cadena conciliadas;reglas dinámicas con vigencia
+87 iptables|backend identificado;política por dirección;coherencia de reglas IPv6;convivencia con gestor declarada;traducciones de red aprobadas
+87 firewalld|zona activa por interfaz;servicios asignados justificados;reglas temporales con plazo;políticas entre zonas;configuración permanente conciliada
+86 SELinux|modo conforme al perfil;dominios de servicio previstos;etiquetas persistentes acreditadas;excepciones de política aprobadas;denegaciones revisadas
+86 AppArmor|perfiles cargados por servicio;modo de aplicación esperado;ajustes locales revisados;recarga tras cambios acreditada;denegaciones contextualizadas
+86 auditd|categorías aprobadas;rotación con espacio suficiente;destino protegido;pérdidas de eventos supervisadas;alerta de indisponibilidad
+86 journald|persistencia acorde a retención;límites de almacenamiento;acceso por grupo restringido;reenvío autorizado;huecos de registro detectados
+#Protección de Apple|T135|informe de gestión de macOS por equipo y usuario|versión del sistema soportada;perfil efectivo identificado;acceso administrativo restringido;excepciones justificadas;incidencias de gestión atendidas
+88 FileVault|volumen del sistema protegido;usuarios de desbloqueo vigentes;recuperación en custodia autorizada;traspaso de equipo controlado;prueba de recuperación vigente
+88 Gatekeeper|estado conforme a política;procedencia de aplicaciones aprobada;excepciones de apertura documentadas;distribución interna gobernada;instalaciones revisadas
+88 XProtect|actualizaciones de seguridad habilitadas;estado de actualización acreditado;alertas con responsable;respuesta ante cuarentena documentada;última revisión registrada
+88 System Integrity Protection|estado de SIP acreditado;perfil de arranque aprobado;necesidad de excepciones verificada;equipo de desarrollo delimitado;retorno a estado aprobado
+88 macOS Firewall|firewall de aplicaciones activo según política;servicios compartidos conciliados;permisos de entrada por aplicación;aplicaciones retiradas revisadas;política de conexiones entrantes documentada
+88 Packet Filter|autoridad de gestión identificada;reglas efectivas conciliadas;tráfico por interfaz justificado;concordancia con firewall de aplicaciones;reglas de terceros autorizadas
+89 Llavero de macOS|ámbito de usuario correcto;sincronización autorizada;acceso por aplicación;bloqueo según política;retiro de accesos obsoletos
+89 Time Machine|destino de copia aprobado;protección de la copia;última copia en plazo;exclusiones revisadas;recuperación de un archivo acreditada
+89 LaunchAgents|propietario por usuario;rutas de ejecución aprobadas;permisos del recurso correctos;actividad al iniciar justificada;retirada tras desinstalación
+89 LaunchDaemons|finalidad de sistema documentada;identidad de servicio limitada;permisos de definición y ejecutable;reinicios supervisados;servicios huérfanos tratados
+#Herramientas del equipo|U24 U27|inventario corporativo autorizado|responsable conocido;canal de actualización vigente;permisos mínimos;datos de diagnóstico revisados;procedimiento de retirada
+99 Homebrew|taps aprobados;fórmulas mantenidas;casks con origen conocido;servicios de usuario justificados;paquetes antiguos tratados
+86 Fail2ban|fuentes de registro activas;servicios protegidos identificados;umbrales aprobados;exclusiones justificadas;procedimiento de recuperación de bloqueo
+86 Cron|propietario por tarea;horarios justificados;entorno mínimo;destino de salida protegido;fallos notificados
+99 Visual Studio Code|confianza de espacio de trabajo;extensiones aprobadas;sincronización de ajustes gobernada;tareas con autorización;credenciales en almacén seguro
+99 Visual Studio|cargas de trabajo mantenidas;extensiones de origen aprobado;identidades por proyecto;publicación con perfil delimitado;artefactos locales protegidos
+100 Agente de programación|carpeta de trabajo delimitada;permisos por acción declarados;conectores justificados;instrucciones externas tratadas como datos;historial según política
+100 Claude Code|proyecto de confianza definido;acciones sensibles supervisadas;integraciones MCP aprobadas;memoria separada por ámbito;delegaciones cancelables
+99 Git|identidad de autor correcta;remotos autorizados;fuentes de hooks aprobadas;credenciales gestionadas;artefactos privados excluidos por política
+99 Windows Subsystem for Linux|distribuciones mantenidas;integración de ficheros delimitada;separación de credenciales;comunicaciones del entorno autorizadas;copias de desarrollo privadas
+83 Microsoft Defender for Endpoint|equipo incorporado;último contacto en plazo;alertas críticas asignadas;aislamiento sujeto a autorización;retirada del equipo registrada
+#Conectividad gestionada|U06 U07|matriz de conectividad aprobada y estado del proveedor|responsable de red;vigencia de política;administración acotada;excepciones registradas;copia recuperable de ajustes
+94 OpenWrt|interfaces por zona;gestión desde red autorizada;publicaciones manuales justificadas;red de invitados separada;firmware con soporte
+94 pfSense|reglas por interfaz documentadas;NAT con finalidad;gestores de VPN aprobados;cuentas de consola vigentes;respaldo de configuración protegido
+94 OPNsense|políticas de zona documentadas;acceso administrativo dedicado;servicios de red justificados;plugins revisados;historial de cambios conservado
+95 UniFi Network|consola gestionada por titular;asignación de redes inalámbricas;segmentos de invitados verificados;dispositivos retirados desvinculados;actualizaciones de puntos de acceso
+95 Wi-Fi|método de acceso aprobado;red de invitados segregada;credenciales con ciclo de renovación;perfiles de equipos gestionados;equipos personales delimitados
+97 IPP|impresoras con propietario;trabajos privados protegidos;almacenamiento temporal limitado;administración separada;dispositivos dados de baja depurados
+97 ONVIF|inventario de cámaras;acceso de operadores acotado;grabaciones privadas;destinos de vídeo justificados;retención por zona aprobada
+97 MQTT|identidad por dispositivo;permisos por tema;mensajes retenidos con plazo;conexiones protegidas;retirada de dispositivos propagada
+91 Azure Firewall|política asociada al ámbito previsto;colecciones por función;traducciones aprobadas;rutas efectivas conciliadas;registros enviados
+91 AWS Network Firewall|asociación con redes aprobadas;rutas conciliadas;grupos de reglas vigentes;registro de decisiones;estado por zona acreditado

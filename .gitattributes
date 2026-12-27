@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.command text eol=lf
+*.pdf binary
+FEATURE-MAP.html linguist-generated=true
+references/biblioteca.json linguist-generated=true
+references/casos.json linguist-generated=true
+references/protocolos.ndjson linguist-generated=true
+references/integridad.json linguist-generated=true
+references/specialists/*.md linguist-generated=true
+references/departments/*.md linguist-generated=true

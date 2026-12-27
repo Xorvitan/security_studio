@@ -1,0 +1,1970 @@
+{
+  "SEC-T11-01": {
+    "criterion": "pool por límite de confianza",
+    "key": "fpm",
+    "action": "Delimitar pools PHP-FPM por sitio y frontera de confianza. Separar cargas que pertenecen a administraciones diferentes",
+    "acceptance": "Inventario de sitios, pool, frontera de confianza e identidad efectiva. Acreditar aislamiento entre dos sitios sintéticos con distintas administraciones"
+  },
+  "SEC-T11-02": {
+    "criterion": "usuario dedicado",
+    "key": "fpm",
+    "action": "Asignar una identidad de ejecución de servicio por pool y conciliar propiedad de sus rutas de trabajo",
+    "acceptance": null
+  },
+  "SEC-T11-03": {
+    "criterion": "grupo adecuado",
+    "key": "fpm",
+    "action": "Ajustar el grupo del proceso al acceso que necesita cada sitio, sin compartir escritura entre pools",
+    "acceptance": null
+  },
+  "SEC-T11-04": {
+    "criterion": "socket restringido",
+    "key": "fpm",
+    "action": "Para un socket Unix conciliar propietario, grupo, modo y ACL efectivos con la identidad del servidor web. Si la escucha es TCP evaluar clientes de red aparte",
+    "acceptance": "Para socket Unix exigir informe del camino, permisos y ACL efectivos del socket y directorio. Comparar el usuario del frontal admitido con una identidad ajena en el acta de ensayo. Si el transporte es TCP justificar la inaplicabilidad del socket Unix y acreditar SEC-T11-05"
+  },
+  "SEC-T11-05": {
+    "criterion": "clientes de red delimitados",
+    "key": "fpm",
+    "action": "Para TCP limitar consumidores a los proxies autorizados, con política concordante del host y del perímetro",
+    "acceptance": "Conciliar política de clientes TCP, interfaz, acceso del frontal y alcance de red aplicable. Si se usa solo Unix justificar la exclusión y comprobar SEC-T11-04"
+  },
+  "SEC-T11-06": {
+    "criterion": "entorno heredado controlado",
+    "key": "fpm",
+    "action": "Definir qué variables puede heredar el pool y suministrar referencias privadas solo al sitio que las necesite",
+    "acceptance": null
+  },
+  "SEC-T11-07": {
+    "criterion": "límites de procesos",
+    "key": "fpm",
+    "action": "Ajustar número de procesos según memoria observada por trabajador, concurrencia prevista y margen para el resto del host",
+    "acceptance": null
+  },
+  "SEC-T11-08": {
+    "criterion": "tiempo de ejecución acotado",
+    "key": "fpm",
+    "action": "Alinear tiempos máximos de ejecución del pool con el presupuesto de la petición y la política del proxy para procesos largos",
+    "acceptance": null
+  },
+  "SEC-T11-09": {
+    "criterion": "estado del pool restringido",
+    "key": "fpm",
+    "action": "Reservar estado y diagnóstico de cada pool a operadores autorizados. Excluirlos de las respuestas públicas",
+    "acceptance": null
+  },
+  "SEC-T201-01": {
+    "criterion": "Windows Server · roles del servidor aprobados",
+    "key": "servidor",
+    "action": "Conciliar inventario de roles y servicios de rol instalados en Windows Server con la función aprobada y sus dependencias",
+    "acceptance": "Diferencia entre inventario instalado y funciones aprobadas por host y ensayo de continuidad de cada rol y servicio de rol"
+  },
+  "SEC-T201-02": {
+    "criterion": "Windows Server · funciones innecesarias retiradas",
+    "key": "servidor",
+    "action": "Programar la retirada de funciones de Windows Server sin consumidores acreditados después de comprobar el impacto en servicios compartidos",
+    "acceptance": null
+  },
+  "SEC-T201-03": {
+    "criterion": "Windows Server · cuentas gestionadas revisadas",
+    "key": "servidor",
+    "action": "Relacionar cada servicio con la cuenta gestionada vigente y sus dependencias de inicio",
+    "acceptance": null
+  },
+  "SEC-T201-04": {
+    "criterion": "Windows Server · ventana de reinicio confirmada",
+    "key": "servidor",
+    "action": "Reservar una ventana que contemple reinicios, drenaje y tiempo de restablecimiento antes de ampliar el cambio",
+    "acceptance": null
+  },
+  "SEC-T201-05": {
+    "criterion": "Windows Server · administración por red autorizada",
+    "key": "servidor",
+    "action": "Limitar la administración de la función a la red de soporte prevista y confirmar una alternativa de recuperación",
+    "acceptance": null
+  },
+  "SEC-S02-01": {
+    "criterion": "rol de servidor delimitado",
+    "key": "servidor",
+    "action": "Separar los roles del servidor, sus servicios de rol y características opcionales. Registrar consumidor y motivo por componente",
+    "acceptance": null
+  },
+  "SEC-S02-02": {
+    "criterion": "identidad de servicio administrada",
+    "key": "servidor",
+    "action": "Delimitar la identidad de cada servicio y verificar que arranca con sus permisos ordinarios",
+    "acceptance": null
+  },
+  "SEC-S02-03": {
+    "criterion": "delegación aprobada",
+    "key": "servidor",
+    "action": "Acotar delegación de administración a las funciones de servidor que corresponden al equipo",
+    "acceptance": null
+  },
+  "SEC-S02-04": {
+    "criterion": "dependencias de dominio",
+    "key": "servidor",
+    "action": "Relacionar cada función con sus dependencias de dominio, resolución de nombres e identidad de servicio",
+    "acceptance": null
+  },
+  "SEC-S02-05": {
+    "criterion": "aplicaciones auxiliares justificadas",
+    "key": "servidor",
+    "action": "Retirar complementos auxiliares sin necesidad después de ensayar la compatibilidad de las funciones instaladas",
+    "acceptance": null
+  },
+  "SEC-S02-06": {
+    "criterion": "gestión remota limitada",
+    "key": "servidor",
+    "action": "Separar la vía de gestión remota de la exposición a clientes de la aplicación",
+    "acceptance": null
+  },
+  "SEC-S02-07": {
+    "criterion": "comparticiones asignadas",
+    "key": "servidor",
+    "action": "Reconciliar cada recurso compartido con propietario, permisos efectivos y consumidor del servicio",
+    "acceptance": null
+  },
+  "SEC-S02-08": {
+    "criterion": "estado de actualización",
+    "key": "servidor",
+    "action": "Verificar el nivel de actualización de los componentes del rol además de la edición de Windows",
+    "acceptance": null
+  },
+  "SEC-S02-09": {
+    "criterion": "reinicio coordinado",
+    "key": "servidor",
+    "action": "Coordinar reinicio por nodo con capacidad disponible y estado del servicio antes de continuar",
+    "acceptance": null
+  },
+  "SEC-S02-10": {
+    "criterion": "recuperación del rol",
+    "key": "servidor",
+    "action": "Reconstruir en ensayo la configuración del rol de servidor y sus dependencias, comprobar el servicio y registrar el orden de recuperación",
+    "acceptance": "Simulacro de recuperación del rol de servidor en una instancia aislada con sus dependencias y función de negocio comprobadas"
+  },
+  "SEC-T135-01": {
+    "criterion": "macOS · FileVault gestionado",
+    "key": "plataforma",
+    "action": "Reconciliar el estado de FileVault y la custodia de recuperación por equipo con la política de gestión de macOS",
+    "acceptance": "Acta de protección del volumen de arranque y depósito de recuperación asociados al mismo identificador de Mac, sin mostrar la clave"
+  },
+  "SEC-T135-02": {
+    "criterion": "macOS · permisos de privacidad revisados",
+    "key": "plataforma",
+    "action": "Revisar las concesiones de privacidad por aplicación y retirar excepciones sin finalidad vigente",
+    "acceptance": null
+  },
+  "SEC-T135-03": {
+    "criterion": "macOS · perfiles MDM vigentes",
+    "key": "plataforma",
+    "action": "Conciliar identidad del dispositivo, perfil MDM asignado y versión de política realmente aplicada",
+    "acceptance": null
+  },
+  "SEC-T221-01": {
+    "criterion": "FileVault · volumen del sistema protegido",
+    "key": "plataforma",
+    "action": "Contrastar el estado de FileVault en el volumen de arranque con el inventario MDM y la política de protección de datos",
+    "acceptance": null
+  },
+  "SEC-T221-02": {
+    "criterion": "FileVault · usuarios de desbloqueo vigentes",
+    "key": "plataforma",
+    "action": "Revalidar quién puede desbloquear el volumen después de la baja o cambio de titular, conservando recuperación autorizada",
+    "acceptance": null
+  },
+  "SEC-T221-03": {
+    "criterion": "FileVault · recuperación en custodia autorizada",
+    "key": "plataforma",
+    "action": "Obtener del custodio el comprobante de depósito para el equipo exacto sin recuperar ni revelar la clave",
+    "acceptance": null
+  },
+  "SEC-T221-04": {
+    "criterion": "FileVault · traspaso de equipo controlado",
+    "key": "plataforma",
+    "action": "Reasignar el dispositivo solo después de confirmar desvinculación anterior y custodia de recuperación del nuevo titular",
+    "acceptance": null
+  },
+  "SEC-T221-05": {
+    "criterion": "FileVault · prueba de recuperación vigente",
+    "key": "plataforma",
+    "action": "Validar el procedimiento en un equipo de ensayo bajo control del custodio y guardar el acta sin material de recuperación",
+    "acceptance": null
+  },
+  "SEC-T222-01": {
+    "criterion": "Gatekeeper · estado conforme a política",
+    "key": "plataforma",
+    "action": "Confirmar el estado efectivo de Gatekeeper y la política de ejecución aprobada para el tipo de Mac",
+    "acceptance": null
+  },
+  "SEC-T222-02": {
+    "criterion": "Gatekeeper · procedencia de aplicaciones aprobada",
+    "key": "plataforma",
+    "action": "Relacionar cada aplicación distribuida con origen autorizado y responsable de mantenimiento",
+    "acceptance": null
+  },
+  "SEC-T222-03": {
+    "criterion": "Gatekeeper · excepciones de apertura documentadas",
+    "key": "plataforma",
+    "action": "Vincular las excepciones de apertura a aplicación, finalidad, titular y caducidad",
+    "acceptance": null
+  },
+  "SEC-T222-04": {
+    "criterion": "Gatekeeper · distribución interna gobernada",
+    "key": "plataforma",
+    "action": "Revisar el canal de distribución empresarial y su aprobación antes de ampliar a más equipos",
+    "acceptance": null
+  },
+  "SEC-T222-05": {
+    "criterion": "Gatekeeper · instalaciones revisadas",
+    "key": "plataforma",
+    "action": "Identificar diferencias entre software distribuido e instalado y acordar la retirada con el propietario",
+    "acceptance": null
+  },
+  "SEC-T223-01": {
+    "criterion": "XProtect · actualizaciones de seguridad habilitadas",
+    "key": "plataforma",
+    "action": "Acreditar que el canal de actualizaciones de protección de macOS está habilitado para los equipos gestionados",
+    "acceptance": null
+  },
+  "SEC-T223-02": {
+    "criterion": "XProtect · estado de actualización acreditado",
+    "key": "plataforma",
+    "action": "Conciliar fecha de la gestión y actualización efectiva de XProtect con el informe del dispositivo",
+    "acceptance": null
+  },
+  "SEC-T223-03": {
+    "criterion": "XProtect · alertas con responsable",
+    "key": "plataforma",
+    "action": "Asignar a cada aviso de protección un operador de guardia y tiempo de respuesta",
+    "acceptance": null
+  },
+  "SEC-T223-04": {
+    "criterion": "XProtect · respuesta ante cuarentena documentada",
+    "key": "plataforma",
+    "action": "Preservar referencias del elemento retenido y derivar la decisión de cuarentena al equipo de seguridad",
+    "acceptance": null
+  },
+  "SEC-T223-05": {
+    "criterion": "XProtect · última revisión registrada",
+    "key": "plataforma",
+    "action": "Registrar el estado comprobado, fecha y próxima revisión por grupo de dispositivos",
+    "acceptance": null
+  },
+  "SEC-T224-01": {
+    "criterion": "System Integrity Protection · estado de SIP acreditado",
+    "key": "plataforma",
+    "action": "Acreditar el estado efectivo de protección de integridad del sistema por equipo y versión",
+    "acceptance": null
+  },
+  "SEC-T224-02": {
+    "criterion": "System Integrity Protection · perfil de arranque aprobado",
+    "key": "plataforma",
+    "action": "Conciliar la política de inicio autorizada con las necesidades de diagnóstico y recuperación",
+    "acceptance": null
+  },
+  "SEC-T224-03": {
+    "criterion": "System Integrity Protection · necesidad de excepciones verificada",
+    "key": "plataforma",
+    "action": "Documentar motivo, aislamiento y caducidad de cada excepción antes de valorar su continuidad",
+    "acceptance": null
+  },
+  "SEC-T224-04": {
+    "criterion": "System Integrity Protection · equipo de desarrollo delimitado",
+    "key": "plataforma",
+    "action": "Separar equipos de prueba con políticas excepcionales de los que procesan datos reales",
+    "acceptance": null
+  },
+  "SEC-T224-05": {
+    "criterion": "System Integrity Protection · retorno a estado aprobado",
+    "key": "plataforma",
+    "action": "Solicitar evidencia de vuelta al estado admitido y de que siguen funcionando las aplicaciones necesarias",
+    "acceptance": null
+  },
+  "SEC-T03-01": {
+    "criterion": "edición soportada",
+    "key": "plataforma",
+    "action": "Conciliar edición y canal de mantenimiento de Windows con el inventario de equipos activos",
+    "acceptance": null
+  },
+  "SEC-T03-02": {
+    "criterion": "actualizaciones acumulativas aplicadas",
+    "key": "plataforma",
+    "action": "Confirmar la revisión acumulativa efectiva, incluida la activación del cambio tras el reinicio requerido",
+    "acceptance": null
+  },
+  "SEC-T03-03": {
+    "criterion": "Defender o equivalente activo",
+    "key": "plataforma",
+    "action": "Verificar protección operativa y comunicación con el gestor, valorando el control equivalente si se usa otro proveedor",
+    "acceptance": null
+  },
+  "SEC-T03-04": {
+    "criterion": "protección contra manipulación",
+    "key": "plataforma",
+    "action": "Restituir la protección de configuración mediante el plano de gestión autorizado y validar ausencia de conflictos",
+    "acceptance": null
+  },
+  "SEC-T03-05": {
+    "criterion": "firewall por perfil",
+    "key": "plataforma",
+    "action": "Conciliar las directivas de firewall de los perfiles de red con el perfil activo de cada adaptador",
+    "acceptance": null
+  },
+  "SEC-T03-06": {
+    "criterion": "administradores locales gestionados",
+    "key": "plataforma",
+    "action": "Revisar la composición efectiva del grupo de administradores locales y la gestión de acceso de emergencia",
+    "acceptance": null
+  },
+  "SEC-T03-07": {
+    "criterion": "BitLocker según política",
+    "key": "plataforma",
+    "action": "Verificar cobertura del volumen por BitLocker y custodia de recuperación autorizada antes de un cambio de arranque",
+    "acceptance": null
+  },
+  "SEC-T03-08": {
+    "criterion": "servicios remotos justificados",
+    "key": "plataforma",
+    "action": "Relacionar servicios remotos con finalidad, vía de gestión y grupo de usuarios justificado",
+    "acceptance": null
+  },
+  "SEC-T03-09": {
+    "criterion": "política de bloqueo vigente",
+    "key": "plataforma",
+    "action": "Alinear bloqueo de sesión y cuenta con la política efectiva de dominio y las vías de recuperación autorizadas",
+    "acceptance": null
+  },
+  "SEC-T03-10": {
+    "criterion": "eventos enviados",
+    "key": "plataforma",
+    "action": "Verificar el envío de eventos del equipo al colector con zona horaria, canal y retención verificables",
+    "acceptance": null
+  },
+  "SEC-T01-01": {
+    "criterion": "distribución mantenida",
+    "key": "plataforma",
+    "action": "Confirmar soporte de la distribución, repositorios y arquitectura con el mantenedor efectivo",
+    "acceptance": null
+  },
+  "SEC-T01-02": {
+    "criterion": "kernel activo corregido según proveedor",
+    "key": "plataforma",
+    "action": "Conciliar el kernel cargado con la revisión de seguridad distribuida, distinguiendo paquetes pendientes de activación",
+    "acceptance": null
+  },
+  "SEC-T01-03": {
+    "criterion": "repositorios aprobados",
+    "key": "plataforma",
+    "action": "Restringir el origen de paquetes a canales mantenidos y aprobados para la rama instalada",
+    "acceptance": null
+  },
+  "SEC-T01-04": {
+    "criterion": "usuarios locales justificados",
+    "key": "plataforma",
+    "action": "Separar cuentas interactivas de identidades de servicio y revisar titulares y bajas",
+    "acceptance": null
+  },
+  "SEC-T01-05": {
+    "criterion": "sudo limitado",
+    "key": "plataforma",
+    "action": "Limitar la elevación administrativa a tareas y responsables concretos con registro de uso",
+    "acceptance": null
+  },
+  "SEC-T01-06": {
+    "criterion": "permisos de directorios sensibles",
+    "key": "plataforma",
+    "action": "Ajustar titularidad, grupo y permisos efectivos en rutas privadas de servicios y copias",
+    "acceptance": null
+  },
+  "SEC-T01-07": {
+    "criterion": "servicios de inicio necesarios",
+    "key": "plataforma",
+    "action": "Relacionar cada unidad al arranque con su función y dependencias y retirar solo las que no sean necesarias",
+    "acceptance": null
+  },
+  "SEC-T01-08": {
+    "criterion": "SELinux o AppArmor según perfil",
+    "key": "plataforma",
+    "action": "Confirmar la política obligatoria prevista en la distribución y conciliar denegaciones con necesidades del servicio",
+    "acceptance": null
+  },
+  "SEC-T01-09": {
+    "criterion": "montajes acordes a función",
+    "key": "plataforma",
+    "action": "Ajustar rutas, ámbitos de escritura y opciones de montaje al propósito de cada volumen",
+    "acceptance": null
+  },
+  "SEC-T01-10": {
+    "criterion": "auditoría persistente",
+    "key": "plataforma",
+    "action": "Verificar conservación y envío de eventos del sistema después de un reinicio de ensayo",
+    "acceptance": null
+  },
+  "SEC-T203-01": {
+    "criterion": "Windows Firewall · perfil activo por interfaz",
+    "key": "red",
+    "action": "Conciliar cada adaptador con el perfil de red que Windows aplica realmente",
+    "acceptance": null
+  },
+  "SEC-T203-02": {
+    "criterion": "Windows Firewall · reglas locales y de dominio conciliadas",
+    "key": "red",
+    "action": "Revisar precedencia y combinación de reglas locales y de dominio por equipo con la política resultante",
+    "acceptance": null
+  },
+  "SEC-T203-03": {
+    "criterion": "Windows Firewall · entrada según política",
+    "key": "red",
+    "action": "Asociar entradas permitidas con programa, servicio, perfil y zonas de origen aprobadas",
+    "acceptance": null
+  },
+  "SEC-T203-04": {
+    "criterion": "Windows Firewall · salida por aplicación autorizada",
+    "key": "red",
+    "action": "Ajustar excepciones de salida por proceso y finalidad, considerando las dependencias de soporte",
+    "acceptance": null
+  },
+  "SEC-T203-05": {
+    "criterion": "Windows Firewall · registro de decisiones disponible",
+    "key": "red",
+    "action": "Confirmar que la política aplicada registra las decisiones relevantes y que el equipo de operaciones recibe los eventos",
+    "acceptance": null
+  },
+  "SEC-T213-01": {
+    "criterion": "UFW · política predeterminada registrada",
+    "key": "red",
+    "action": "Conciliar política de entrada, salida y reenvío de UFW con cada función del host",
+    "acceptance": null
+  },
+  "SEC-T213-02": {
+    "criterion": "UFW · origen de cada permiso delimitado",
+    "key": "red",
+    "action": "Acotar orígenes permitidos en la referencia UFW por servicio y zona",
+    "acceptance": null
+  },
+  "SEC-T213-03": {
+    "criterion": "UFW · estado IPv6 conciliado",
+    "key": "red",
+    "action": "Acreditar por separado el estado IPv6 y su correspondencia con los flujos IPv4",
+    "acceptance": null
+  },
+  "SEC-T213-04": {
+    "criterion": "UFW · reglas de reenvío autorizadas",
+    "key": "red",
+    "action": "Justificar los reenvíos entre interfaces y publicaciones gestionadas por otras herramientas",
+    "acceptance": null
+  },
+  "SEC-T213-05": {
+    "criterion": "UFW · eventos de denegación según política",
+    "key": "red",
+    "action": "Confirmar entrega de denegaciones según la política de privacidad y retención",
+    "acceptance": null
+  },
+  "SEC-T214-01": {
+    "criterion": "nftables · familias de reglas identificadas",
+    "key": "red",
+    "action": "Relacionar las familias de nftables con los flujos del equipo, incluyendo tráfico reenviado",
+    "acceptance": null
+  },
+  "SEC-T214-02": {
+    "criterion": "nftables · propietario por tabla",
+    "key": "red",
+    "action": "Asignar cada tabla al gestor que la mantiene para evitar cambios superpuestos",
+    "acceptance": null
+  },
+  "SEC-T214-03": {
+    "criterion": "nftables · orden efectivo revisado",
+    "key": "red",
+    "action": "Revisar la prioridad y orden efectivos de cadenas por punto de filtrado sobre la exportación administrativa",
+    "acceptance": null
+  },
+  "SEC-T214-04": {
+    "criterion": "nftables · políticas por cadena conciliadas",
+    "key": "red",
+    "action": "Conciliar políticas por cadena con la matriz de comunicaciones por zona",
+    "acceptance": null
+  },
+  "SEC-T214-05": {
+    "criterion": "nftables · reglas dinámicas con vigencia",
+    "key": "red",
+    "action": "Asociar reglas transitorias con el proceso que las crea, su vigencia y su retirada",
+    "acceptance": null
+  },
+  "SEC-T215-01": {
+    "criterion": "iptables · backend identificado",
+    "key": "red",
+    "action": "Identificar el backend efectivo y su coexistencia con otros gestores de filtrado",
+    "acceptance": null
+  },
+  "SEC-T215-02": {
+    "criterion": "iptables · política por dirección",
+    "key": "red",
+    "action": "Conciliar entrada, salida y tráfico reenviado con la política correspondiente",
+    "acceptance": null
+  },
+  "SEC-T215-03": {
+    "criterion": "iptables · coherencia de reglas IPv6",
+    "key": "red",
+    "action": "Acreditar la política de IPv6 independientemente de las reglas IPv4",
+    "acceptance": null
+  },
+  "SEC-T215-04": {
+    "criterion": "iptables · convivencia con gestor declarada",
+    "key": "red",
+    "action": "Coordinar la fuente persistente y las herramientas que instalan reglas temporales",
+    "acceptance": null
+  },
+  "SEC-T215-05": {
+    "criterion": "iptables · traducciones de red aprobadas",
+    "key": "red",
+    "action": "Vincular cada traducción de red con el flujo autorizado, su alcance y su propietario",
+    "acceptance": null
+  },
+  "SEC-T216-01": {
+    "criterion": "firewalld · zona activa por interfaz",
+    "key": "red",
+    "action": "Vincular zona activa con interfaz y origen tras la sincronización de red",
+    "acceptance": null
+  },
+  "SEC-T216-02": {
+    "criterion": "firewalld · servicios asignados justificados",
+    "key": "red",
+    "action": "Limitar servicios de la zona a las comunicaciones requeridas por sus consumidores",
+    "acceptance": null
+  },
+  "SEC-T216-03": {
+    "criterion": "firewalld · reglas temporales con plazo",
+    "key": "red",
+    "action": "Revisar permisos temporales y sus condiciones de retirada con el operador",
+    "acceptance": null
+  },
+  "SEC-T216-04": {
+    "criterion": "firewalld · políticas entre zonas",
+    "key": "red",
+    "action": "Conciliar comunicaciones entre zonas con la dirección permitida del tráfico",
+    "acceptance": null
+  },
+  "SEC-T216-05": {
+    "criterion": "firewalld · configuración permanente conciliada",
+    "key": "red",
+    "action": "Comparar la política permanente con el estado en ejecución y ensayar la persistencia",
+    "acceptance": null
+  },
+  "SEC-T225-02": {
+    "criterion": "macOS Firewall · servicios compartidos conciliados",
+    "key": "red",
+    "action": "Conciliar servicios de compartición habilitados con los que requiere el puesto de macOS",
+    "acceptance": null
+  },
+  "SEC-T225-03": {
+    "criterion": "macOS Firewall · permisos de entrada por aplicación",
+    "key": "red",
+    "action": "Revisar concesiones de entrada por aplicación presente y titular responsable",
+    "acceptance": null
+  },
+  "SEC-T225-04": {
+    "criterion": "macOS Firewall · aplicaciones retiradas revisadas",
+    "key": "red",
+    "action": "Revisar excepciones asociadas a aplicaciones retiradas o versiones sustituidas",
+    "acceptance": null
+  },
+  "SEC-T225-05": {
+    "criterion": "macOS Firewall · política de conexiones entrantes documentada",
+    "key": "red",
+    "action": "Vincular la política efectiva de entradas al perfil MDM de cada grupo de equipos",
+    "acceptance": null
+  },
+  "SEC-U35-01": {
+    "criterion": "inventario conciliado",
+    "key": "gobierno",
+    "action": "Conciliar la lista de activos incluidos con servicios y dependencias documentados",
+    "acceptance": null
+  },
+  "SEC-U35-02": {
+    "criterion": "tecnologías sin perfil señaladas",
+    "key": "gobierno",
+    "action": "Relacionar tecnologías no reconocidas con el expediente de alta X58, sin omitir sus controles comunes",
+    "acceptance": null
+  },
+  "SEC-U35-03": {
+    "criterion": "controles aplicables enumerados",
+    "key": "gobierno",
+    "action": "Enumerar los ID aplicables por activo, instancia y entorno antes de calcular porcentajes",
+    "acceptance": null
+  },
+  "SEC-U35-04": {
+    "criterion": "exclusiones justificadas",
+    "key": "gobierno",
+    "action": "Registrar motivo, alcance y evidencia de cada exclusión, separando las garantías esenciales",
+    "acceptance": null
+  },
+  "SEC-U35-05": {
+    "criterion": "áreas sin acceso visibles",
+    "key": "gobierno",
+    "action": "Identificar áreas sin acceso y el propietario de la evidencia que falta",
+    "acceptance": null
+  },
+  "SEC-U35-06": {
+    "criterion": "fuentes caducadas marcadas",
+    "key": "gobierno",
+    "action": "Marcar resultados vencidos o anteriores al último cambio sin descartar el hallazgo inicial",
+    "acceptance": null
+  },
+  "SEC-U35-07": {
+    "criterion": "activos sin evidencia incluidos",
+    "key": "gobierno",
+    "action": "Incluir activos sin evidencia en el denominador de alcance previsto",
+    "acceptance": null
+  },
+  "SEC-U35-08": {
+    "criterion": "duplicados consolidados",
+    "key": "gobierno",
+    "action": "Consolidar filas duplicadas por activo, entorno, instancia e ID manteniendo pruebas discrepantes para conciliación",
+    "acceptance": "Dos pruebas concordantes del mismo criterio cuentan una vez. Una contradicción sigue visible y dos entornos nunca se fusionan"
+  },
+  "SEC-U35-09": {
+    "criterion": "denominador reproducible",
+    "key": "gobierno",
+    "action": "Reconstruir el denominador a partir del inventario y los motivos de exclusión verificables",
+    "acceptance": null
+  },
+  "SEC-U35-10": {
+    "criterion": "pendientes con próxima acción",
+    "key": "gobierno",
+    "action": "Asignar siguiente prueba, fecha objetivo y responsable a cada criterio pendiente",
+    "acceptance": null
+  },
+  "SEC-U36-01": {
+    "criterion": "ID persistente",
+    "key": "gobierno",
+    "action": "Mantener referencia estable del hallazgo entre observación inicial, corrección y recaída",
+    "acceptance": null
+  },
+  "SEC-U36-02": {
+    "criterion": "estado previo conservado",
+    "key": "gobierno",
+    "action": "Conservar el dictamen anterior y su evidencia para comparar sin reescribir el historial",
+    "acceptance": null
+  },
+  "SEC-U36-03": {
+    "criterion": "causa documentada",
+    "key": "gobierno",
+    "action": "Documentar la explicación sustentada y la evidencia que permitió descartar la alternativa",
+    "acceptance": null
+  },
+  "SEC-U36-04": {
+    "criterion": "acción autorizada",
+    "key": "gobierno",
+    "action": "Verificar la referencia de aprobación y su alcance antes de dar por realizada la intervención",
+    "acceptance": null
+  },
+  "SEC-U36-05": {
+    "criterion": "responsable identificado",
+    "key": "gobierno",
+    "action": "Identificar operador y revisor distintos con referencias estables de responsabilidad",
+    "acceptance": null
+  },
+  "SEC-U36-06": {
+    "criterion": "evidencia posterior distinta",
+    "key": "gobierno",
+    "action": "Pedir evidencia vinculada al mismo criterio y a la versión posterior al cambio, separada de las actas anteriores",
+    "acceptance": null
+  },
+  "SEC-U36-07": {
+    "criterion": "criterio original satisfecho",
+    "key": "gobierno",
+    "action": "Repetir la verificación original sin rebajar alcance, nivel o prueba de aceptación",
+    "acceptance": null
+  },
+  "SEC-U36-08": {
+    "criterion": "impacto colateral revisado",
+    "key": "gobierno",
+    "action": "Evaluar el impacto colateral del cambio sobre servicios dependientes, permisos y datos antes de levantar el bloqueo",
+    "acceptance": "Comparar la función reparada y los servicios dependientes antes y después, con un caso de denegación y otro de continuidad"
+  },
+  "SEC-U36-09": {
+    "criterion": "recurrencia evaluada",
+    "key": "gobierno",
+    "action": "Comparar episodios del mismo entorno e instancia y reabrir si reaparece la desviación",
+    "acceptance": null
+  },
+  "SEC-U36-10": {
+    "criterion": "fecha de cierre trazable",
+    "key": "gobierno",
+    "action": "Vincular fecha y autoridad del cierre al acta independiente y al siguiente seguimiento",
+    "acceptance": null
+  },
+  "SEC-X60-01": {
+    "criterion": "objetivo declarado",
+    "key": "gobierno",
+    "action": "Revisar que el dictamen responde al propósito acordado de la auditoría",
+    "acceptance": null
+  },
+  "SEC-X60-02": {
+    "criterion": "tiempo disponible",
+    "key": "gobierno",
+    "action": "Registrar el corte real y las actividades diferidas por falta de tiempo",
+    "acceptance": null
+  },
+  "SEC-X60-03": {
+    "criterion": "áreas omitidas",
+    "key": "gobierno",
+    "action": "Enumerar áreas fuera de cobertura y evidencia todavía necesaria",
+    "acceptance": null
+  },
+  "SEC-X60-04": {
+    "criterion": "reglas ambiguas",
+    "key": "gobierno",
+    "action": "Dejar en revisión las obligaciones que admitan interpretaciones contradictorias",
+    "acceptance": null
+  },
+  "SEC-X60-05": {
+    "criterion": "duplicados detectados",
+    "key": "gobierno",
+    "action": "Agrupar hallazgos duplicados por causa y alcance preservando todos los controles, referencias y responsables de cierre",
+    "acceptance": "Comprobar que la consolidación conserva la causa, referencias, instancias, impacto y objeciones por área"
+  },
+  "SEC-X60-06": {
+    "criterion": "controles faltantes",
+    "key": "gobierno",
+    "action": "Proponer controles ausentes con ejemplo positivo y negativo en entorno aislado",
+    "acceptance": null
+  },
+  "SEC-X60-07": {
+    "criterion": "fuentes fallidas",
+    "key": "gobierno",
+    "action": "Identificar decisiones que perdieron respaldo por fuentes fallidas",
+    "acceptance": null
+  },
+  "SEC-X60-08": {
+    "criterion": "dudas pendientes",
+    "key": "gobierno",
+    "action": "Mantener preguntas pendientes con responsable y criterio de resolución",
+    "acceptance": null
+  },
+  "SEC-X60-09": {
+    "criterion": "lecciones separadas",
+    "key": "gobierno",
+    "action": "Separar mejoras del método de las acciones técnicas del expediente",
+    "acceptance": null
+  },
+  "SEC-X60-10": {
+    "criterion": "plan de continuidad",
+    "key": "gobierno",
+    "action": "Asignar la siguiente revisión al responsable y vincularla al estado de los casos abiertos",
+    "acceptance": null
+  },
+  "SEC-T19-01": {
+    "criterion": "rol de aplicación sin superusuario",
+    "key": "sql",
+    "action": "Separar la identidad de la aplicación PostgreSQL de los privilegios de administración global",
+    "acceptance": null
+  },
+  "SEC-T19-02": {
+    "criterion": "pg_hba acorde a redes",
+    "key": "sql",
+    "action": "Conciliar el orden efectivo de pg_hba con bases, roles, zonas y métodos admitidos por consumidor",
+    "acceptance": "Documentar la coincidencia efectiva de política por usuario, base y zona, conservando el acceso de la aplicación y la separación de administración"
+  },
+  "SEC-T19-03": {
+    "criterion": "roles propietarios separados",
+    "key": "sql",
+    "action": "Separar propiedad de objetos, migración y operación cotidiana sin alterar al titular de datos",
+    "acceptance": null
+  },
+  "SEC-T19-04": {
+    "criterion": "esquemas con privilegios mínimos",
+    "key": "sql",
+    "action": "Limitar acceso a esquemas y objetos a las funciones de aplicación acreditadas",
+    "acceptance": null
+  },
+  "SEC-T19-05": {
+    "criterion": "permisos por defecto revisados",
+    "key": "sql",
+    "action": "Revisar las concesiones a objetos nuevos por cada creador además de las concesiones existentes",
+    "acceptance": null
+  },
+  "SEC-T19-06": {
+    "criterion": "RLS donde se exige",
+    "key": "sql",
+    "action": "Acreditar que la política por fila cubre las tablas exigidas y la identidad real del servicio",
+    "acceptance": null
+  },
+  "SEC-T19-07": {
+    "criterion": "rol efectivo sujeto a aislamiento",
+    "key": "sql",
+    "action": "Verificar aislamiento con el rol efectivo del proceso y datos ficticios de dos empresas, sin extrapolar la cuenta de propietario",
+    "acceptance": null
+  },
+  "SEC-T19-08": {
+    "criterion": "replicación restringida",
+    "key": "sql",
+    "action": "Restringir el tráfico de réplica al conjunto de nodos e identidades asignados y comprobar continuidad",
+    "acceptance": null
+  },
+  "SEC-T19-09": {
+    "criterion": "registro sin datos innecesarios",
+    "key": "sql",
+    "action": "Minimizar parámetros y contenidos sensibles en registros sin perder correlación operativa",
+    "acceptance": null
+  },
+  "SEC-T19-10": {
+    "criterion": "recuperación temporal probada si aplica",
+    "key": "sql",
+    "action": "Ensayar recuperación al punto previsto en destino aislado con la cadena de respaldo íntegra y reconciliación de operaciones",
+    "acceptance": null
+  },
+  "SEC-T20-01": {
+    "criterion": "cuentas por origen autorizadas",
+    "key": "sql",
+    "action": "Conciliar cada cuenta MySQL y su origen admitido con la relación de consumidores autorizados",
+    "acceptance": null
+  },
+  "SEC-T20-02": {
+    "criterion": "cuentas anónimas tratadas",
+    "key": "sql",
+    "action": "Revisar cuentas sin titular identificable y sustituir accesos compartidos mediante una transición supervisada",
+    "acceptance": null
+  },
+  "SEC-T20-03": {
+    "criterion": "privilegios globales mínimos",
+    "key": "sql",
+    "action": "Limitar las concesiones generales y separar operación por esquema de la administración del servidor",
+    "acceptance": null
+  },
+  "SEC-T20-04": {
+    "criterion": "roles por aplicación",
+    "key": "sql",
+    "action": "Distinguir roles de cada aplicación, tareas de mantenimiento y herramientas de consulta",
+    "acceptance": null
+  },
+  "SEC-T20-05": {
+    "criterion": "conexiones cifradas según política",
+    "key": "sql",
+    "action": "Acreditar protección de transporte según la política de cada consumidor y réplica",
+    "acceptance": null
+  },
+  "SEC-T20-06": {
+    "criterion": "acceso a ficheros limitado",
+    "key": "sql",
+    "action": "Revisar el alcance de acceso del motor a ficheros y limitarlo a ubicaciones operativas aprobadas",
+    "acceptance": null
+  },
+  "SEC-T20-07": {
+    "criterion": "registro de consultas protegido",
+    "key": "sql",
+    "action": "Restringir registros de consultas y limitar su contenido y conservación",
+    "acceptance": null
+  },
+  "SEC-T20-08": {
+    "criterion": "replicación con identidad propia",
+    "key": "sql",
+    "action": "Separar la identidad de réplica del servicio de aplicación",
+    "acceptance": null
+  },
+  "SEC-T20-09": {
+    "criterion": "binlogs con retención",
+    "key": "sql",
+    "action": "Dimensionar la retención de binlogs para el punto de recuperación y la réplica con margen de capacidad",
+    "acceptance": null
+  },
+  "SEC-T20-10": {
+    "criterion": "restauración consistente",
+    "key": "sql",
+    "action": "Verificar la restauración de datos y metadatos de acceso en un entorno de ensayo independiente",
+    "acceptance": null
+  },
+  "SEC-T21-01": {
+    "criterion": "autenticación exigida",
+    "key": "sql",
+    "action": "Acreditar que los clientes se identifican antes de cualquier operación sobre la base",
+    "acceptance": null
+  },
+  "SEC-T21-02": {
+    "criterion": "roles por base",
+    "key": "sql",
+    "action": "Revisar privilegios efectivos por base, colección y finalidad del servicio",
+    "acceptance": null
+  },
+  "SEC-T21-03": {
+    "criterion": "miembros autenticados",
+    "key": "sql",
+    "action": "Comprobar el inventario de miembros admitidos y sus identidades de clúster",
+    "acceptance": null
+  },
+  "SEC-T21-04": {
+    "criterion": "red privada aprobada",
+    "key": "sql",
+    "action": "Limitar comunicaciones entre miembros y clientes a zonas previstas por el custodio",
+    "acceptance": null
+  },
+  "SEC-T21-05": {
+    "criterion": "transporte protegido",
+    "key": "sql",
+    "action": "Conciliar la protección del transporte en conexiones de clientes y entre nodos",
+    "acceptance": null
+  },
+  "SEC-T21-06": {
+    "criterion": "validadores de documentos previstos",
+    "key": "sql",
+    "action": "Validar los cambios de forma documental con un conjunto sintético anterior y posterior",
+    "acceptance": null
+  },
+  "SEC-T21-07": {
+    "criterion": "auditoría de administración",
+    "key": "sql",
+    "action": "Registrar los cambios administrativos con identidad responsable y referencia de autorización",
+    "acceptance": null
+  },
+  "SEC-T21-08": {
+    "criterion": "réplicas saludables",
+    "key": "sql",
+    "action": "Contrastar salud y retraso de réplicas con los objetivos de continuidad",
+    "acceptance": null
+  },
+  "SEC-T21-09": {
+    "criterion": "copias consistentes",
+    "key": "sql",
+    "action": "Ensayar recuperación temporal y consistencia del conjunto de datos y sus relaciones",
+    "acceptance": null
+  },
+  "SEC-T21-10": {
+    "criterion": "consolas restringidas",
+    "key": "sql",
+    "action": "Aislar la consola administrativa del tráfico de aplicaciones y acreditar su audiencia",
+    "acceptance": null
+  },
+  "SEC-T22-01": {
+    "criterion": "interfaz autorizada",
+    "key": "sql",
+    "action": "Limitar el ámbito de las interfaces de Redis a las zonas de los consumidores autorizados",
+    "acceptance": null
+  },
+  "SEC-T22-02": {
+    "criterion": "modo protegido acorde al diseño",
+    "key": "sql",
+    "action": "Conciliar el modo de protección y las políticas de red con el despliegue real",
+    "acceptance": null
+  },
+  "SEC-T22-03": {
+    "criterion": "ACL por servicio",
+    "key": "sql",
+    "action": "Separar cuentas, patrones de claves y familias de operaciones por consumidor",
+    "acceptance": null
+  },
+  "SEC-T22-04": {
+    "criterion": "operaciones administrativas limitadas",
+    "key": "sql",
+    "action": "Reservar la administración del servicio a operadores y canales de gestión acreditados",
+    "acceptance": null
+  },
+  "SEC-T22-05": {
+    "criterion": "separación de cargas",
+    "key": "sql",
+    "action": "Separar las cargas con requisitos de disponibilidad, privacidad o retención incompatibles",
+    "acceptance": null
+  },
+  "SEC-T22-06": {
+    "criterion": "TTL según datos",
+    "key": "sql",
+    "action": "Ajustar expiración de claves con el objetivo de conservación y la validez de permisos",
+    "acceptance": null
+  },
+  "SEC-T22-07": {
+    "criterion": "política de expulsión compatible",
+    "key": "sql",
+    "action": "Valorar qué cargas pueden perder entradas y ensayar el comportamiento con memoria limitada",
+    "acceptance": null
+  },
+  "SEC-T22-08": {
+    "criterion": "persistencia justificada",
+    "key": "sql",
+    "action": "Acordar qué conjuntos requieren persistencia y probar el efecto de reinicio con datos sintéticos",
+    "acceptance": null
+  },
+  "SEC-T22-09": {
+    "criterion": "réplicas protegidas",
+    "key": "sql",
+    "action": "Acreditar la protección de identidades y transporte también en la réplica",
+    "acceptance": null
+  },
+  "SEC-T22-10": {
+    "criterion": "instantáneas restringidas",
+    "key": "sql",
+    "action": "Limitar la consulta y extracción de instantáneas al servicio autorizado de respaldo",
+    "acceptance": null
+  },
+  "SEC-T98-01": {
+    "criterion": "SQL Server · cuentas de instancia justificadas",
+    "key": "sql",
+    "action": "Separar cuentas de instancia de SQL Server, identidades de servicio, aplicación y administración según su función",
+    "acceptance": null
+  },
+  "SEC-T98-02": {
+    "criterion": "SQL Server · trabajos de Agent identificados",
+    "key": "sql",
+    "action": "Inventariar trabajos de SQL Server Agent por propietario, contexto efectivo, horario, dependencias y efecto previsto",
+    "acceptance": "Relacionar cada trabajo con su propietario vigente, límites de ejecución y prueba de un resultado funcional esperado"
+  },
+  "SEC-T98-03": {
+    "criterion": "SQL Server · copias de claves custodiadas",
+    "key": "sql",
+    "action": "Confirmar que el custodio dispone de los elementos de recuperación necesarios mediante un ensayo aislado de restauración sin mostrar valores",
+    "acceptance": null
+  },
+  "SEC-N01-01": {
+    "criterion": "servicio con finalidad vigente",
+    "key": "red",
+    "action": "Vincular al servicio un titular y una finalidad de red vigente por entorno",
+    "acceptance": null
+  },
+  "SEC-N01-02": {
+    "criterion": "protocolo por consumidor",
+    "key": "red",
+    "action": "Documentar protocolo y dirección de inicio de cada comunicación por consumidor",
+    "acceptance": null
+  },
+  "SEC-N01-03": {
+    "criterion": "puerto previsto por aplicación",
+    "key": "red",
+    "action": "Comparar puertos aprobados con escuchas y publicaciones del servicio, proxy y contenedor",
+    "acceptance": null
+  },
+  "SEC-N01-04": {
+    "criterion": "interfaz prevista por función",
+    "key": "red",
+    "action": "Conciliar interfaces de escucha y rutas que requiere la función desplegada",
+    "acceptance": null
+  },
+  "SEC-N01-05": {
+    "criterion": "zonas origen permitidas",
+    "key": "red",
+    "action": "Relacionar cada origen permitido con una zona autorizada y revisar ambas familias IP",
+    "acceptance": null
+  },
+  "SEC-N01-06": {
+    "criterion": "dirección del flujo",
+    "key": "red",
+    "action": "Distinguir el flujo iniciado por cada consumidor de sus respuestas y reenvíos",
+    "acceptance": null
+  },
+  "SEC-N01-07": {
+    "criterion": "administrador responsable",
+    "key": "red",
+    "action": "Asignar propietario de la regla, responsable de servicio y canal de escalado",
+    "acceptance": null
+  },
+  "SEC-N01-08": {
+    "criterion": "excepción con caducidad",
+    "key": "red",
+    "action": "Vincular cada excepción de red con fecha límite, control equivalente y prueba de retirada",
+    "acceptance": null
+  },
+  "SEC-N01-09": {
+    "criterion": "entrada de pruebas separada",
+    "key": "red",
+    "action": "Separar publicaciones temporales de ensayo de las vías permitidas en producción",
+    "acceptance": null
+  },
+  "SEC-N01-10": {
+    "criterion": "retiro de permisos al cesar",
+    "key": "red",
+    "action": "Vincular el fin del servicio a la retirada coordinada de permisos en todas las capas",
+    "acceptance": null
+  },
+  "SEC-N03-01": {
+    "criterion": "política de proveedor",
+    "key": "red",
+    "action": "Contrastar las reglas administradas por el proveedor con las zonas admitidas por servicio",
+    "acceptance": null
+  },
+  "SEC-N03-03": {
+    "criterion": "enrutamiento autorizado",
+    "key": "red",
+    "action": "Revisar la ruta prevista entre zonas en el informe autorizado y separar la intención de la accesibilidad observada",
+    "acceptance": null
+  },
+  "SEC-N03-04": {
+    "criterion": "traducciones registradas",
+    "key": "red",
+    "action": "Relacionar cada traducción con el servicio de destino y las zonas consumidoras aprobadas",
+    "acceptance": null
+  },
+  "SEC-N03-05": {
+    "criterion": "publicaciones de contenedor",
+    "key": "red",
+    "action": "Incluir las publicaciones de contenedores y la política del motor en la valoración de filtros",
+    "acceptance": null
+  },
+  "SEC-N03-06": {
+    "criterion": "proxy y balanceador",
+    "key": "red",
+    "action": "Acreditar la separación del origen y el frontal con los permisos de ambos tramos",
+    "acceptance": null
+  },
+  "SEC-N03-07": {
+    "criterion": "segmentación interna",
+    "key": "red",
+    "action": "Delimitar comunicaciones internas entre administración, datos, aplicación y respaldo",
+    "acceptance": null
+  },
+  "SEC-N03-08": {
+    "criterion": "regla temporal vigente",
+    "key": "red",
+    "action": "Revalidar reglas de mantenimiento y retirar excepciones al finalizar su vigencia",
+    "acceptance": null
+  },
+  "SEC-N03-09": {
+    "criterion": "ausencia de contradicción por familia",
+    "key": "red",
+    "action": "Revisar concordancia de intención por familia IPv4 e IPv6 sin extrapolar un informe al otro",
+    "acceptance": null
+  },
+  "SEC-N03-10": {
+    "criterion": "referencia recuperable",
+    "key": "red",
+    "action": "Conservar una referencia aplicable a cada plano de gestión y acreditar recuperación del acceso legítimo",
+    "acceptance": null
+  },
+  "SEC-U26-01": {
+    "criterion": "canal identificado",
+    "key": "version",
+    "action": "Identificar el distribuidor y canal que realmente mantienen el componente",
+    "acceptance": null
+  },
+  "SEC-U26-02": {
+    "criterion": "versión activa diferenciada de instalada",
+    "key": "version",
+    "action": "Contrastar revisión instalada con la cargada por los procesos y trabajadores reales",
+    "acceptance": "Conservar por separado el manifiesto instalado y la edición en uso por sitio, proceso o trabajador"
+  },
+  "SEC-U26-03": {
+    "criterion": "fin de soporte registrado",
+    "key": "version",
+    "action": "Vincular fecha de fin de soporte con rama, edición, canal y fecha de consulta",
+    "acceptance": null
+  },
+  "SEC-U26-04": {
+    "criterion": "soporte extendido acreditado",
+    "key": "version",
+    "action": "Acreditar cláusulas de extensión, revisiones cubiertas y vencimiento por activo",
+    "acceptance": null
+  },
+  "SEC-U26-05": {
+    "criterion": "próxima migración planificada",
+    "key": "version",
+    "action": "Preparar la transición antes del fin de cobertura con alternativa ante incompatibilidad",
+    "acceptance": null
+  },
+  "SEC-U26-06": {
+    "criterion": "responsable de actualización",
+    "key": "version",
+    "action": "Asignar titular de actualización, sustituto y fecha de revisión del soporte",
+    "acceptance": null
+  },
+  "SEC-U26-07": {
+    "criterion": "compatibilidad evaluada",
+    "key": "version",
+    "action": "Ensayar la versión candidata con consumidores y extensiones del entorno efectivo",
+    "acceptance": null
+  },
+  "SEC-U26-08": {
+    "criterion": "instalaciones residuales justificadas",
+    "key": "version",
+    "action": "Reconciliar instalaciones antiguas con tareas y servicios antes de retirarlas",
+    "acceptance": null
+  },
+  "SEC-U26-09": {
+    "criterion": "avisos del proveedor recibidos",
+    "key": "version",
+    "action": "Vincular avisos del proveedor con el inventario real y la fecha de recepción",
+    "acceptance": null
+  },
+  "SEC-U26-10": {
+    "criterion": "alternativa para producto abandonado",
+    "key": "version",
+    "action": "Acreditar una sustitución mantenida con compatibilidad y portabilidad de datos",
+    "acceptance": null
+  },
+  "SEC-U27-01": {
+    "criterion": "actualización aprobada",
+    "key": "version",
+    "action": "Confirmar decisión y ventana específicas para la revisión propuesta",
+    "acceptance": null
+  },
+  "SEC-U27-02": {
+    "criterion": "procedencia verificada",
+    "key": "version",
+    "action": "Conciliar paquete y repositorio con el canal aprobado por la distribución",
+    "acceptance": null
+  },
+  "SEC-U27-03": {
+    "criterion": "prueba previa documentada",
+    "key": "version",
+    "action": "Registrar resultado de un ensayo representativo con la revisión concreta",
+    "acceptance": null
+  },
+  "SEC-U27-04": {
+    "criterion": "copia reciente",
+    "key": "version",
+    "action": "Confirmar generación recuperable del conjunto afectado por el parche",
+    "acceptance": null
+  },
+  "SEC-U27-05": {
+    "criterion": "espacio suficiente",
+    "key": "version",
+    "action": "Reservar margen para instalación, temporales y retorno",
+    "acceptance": null
+  },
+  "SEC-U27-06": {
+    "criterion": "ventana comunicada",
+    "key": "version",
+    "action": "Confirmar que los responsables de continuidad conocen el impacto y la parada acordada",
+    "acceptance": null
+  },
+  "SEC-U27-07": {
+    "criterion": "reversión viable",
+    "key": "version",
+    "action": "Probar compatibilidad de la versión conservada con el estado posterior al parche",
+    "acceptance": null
+  },
+  "SEC-U27-08": {
+    "criterion": "reinicio pendiente controlado",
+    "key": "version",
+    "action": "Identificar procesos, servicios o nodos todavía pendientes de relevo coordinado",
+    "acceptance": null
+  },
+  "SEC-U27-09": {
+    "criterion": "versión efectiva confirmada",
+    "key": "version",
+    "action": "Acreditar la revisión activa, incluidos trabajadores y procesos de larga duración",
+    "acceptance": null
+  },
+  "SEC-U27-10": {
+    "criterion": "salud posterior registrada",
+    "key": "version",
+    "action": "Observar funciones críticas y niveles de servicio durante la ventana posterior",
+    "acceptance": null
+  },
+  "SEC-P08-01": {
+    "criterion": "rama real",
+    "key": "version",
+    "action": "Determinar la rama en uso por cada proceso y destino",
+    "acceptance": null
+  },
+  "SEC-P08-02": {
+    "criterion": "última consulta",
+    "key": "version",
+    "action": "Fechar la consulta al fabricante o al distribuidor aplicable",
+    "acceptance": null
+  },
+  "SEC-P08-03": {
+    "criterion": "producto mantenido",
+    "key": "version",
+    "action": "Acreditar cobertura de la edición y sustitución prevista si finaliza el mantenimiento",
+    "acceptance": null
+  },
+  "SEC-P08-04": {
+    "criterion": "revisión de distribución",
+    "key": "version",
+    "action": "Incluir el sufijo de distribución y sus correcciones incorporadas en el cotejo",
+    "acceptance": null
+  },
+  "SEC-P08-05": {
+    "criterion": "avisos aplicables",
+    "key": "version",
+    "action": "Relacionar avisos con condiciones, plataforma y versión afectadas sin deducirlo de la antigüedad",
+    "acceptance": null
+  },
+  "SEC-P08-06": {
+    "criterion": "prueba de compatibilidad",
+    "key": "version",
+    "action": "Ensayar clientes, extensiones y dependencias con la candidata",
+    "acceptance": null
+  },
+  "SEC-P08-07": {
+    "criterion": "ventana reservada",
+    "key": "version",
+    "action": "Acordar ventana de aplicación por riesgo y disponibilidad de la alternativa",
+    "acceptance": null
+  },
+  "SEC-P08-08": {
+    "criterion": "reinicio acreditado",
+    "key": "version",
+    "action": "Verificar activación y continuidad del servicio tras el reinicio requerido",
+    "acceptance": null
+  },
+  "SEC-P08-09": {
+    "criterion": "versión en ejecución",
+    "key": "version",
+    "action": "Conciliar la nueva versión cargada con la revisión prevista en el expediente",
+    "acceptance": null
+  },
+  "SEC-P08-10": {
+    "criterion": "observación tras cambio",
+    "key": "version",
+    "action": "Contrastar el servicio tras actualizar con la referencia funcional anterior",
+    "acceptance": null
+  },
+  "SEC-X39-01": {
+    "criterion": "emisor identificado",
+    "key": "version",
+    "action": "Conservar la referencia primaria del emisor del boletín",
+    "acceptance": null
+  },
+  "SEC-X39-02": {
+    "criterion": "fecha original",
+    "key": "version",
+    "action": "Distinguir publicación inicial, última modificación y momento de consulta",
+    "acceptance": null
+  },
+  "SEC-X39-03": {
+    "criterion": "última modificación",
+    "key": "version",
+    "action": "Recalcular aplicabilidad si el proveedor corrigió el boletín",
+    "acceptance": null
+  },
+  "SEC-X39-04": {
+    "criterion": "producto exacto",
+    "key": "version",
+    "action": "Confirmar nombre y familia del componente antes de comparar versiones",
+    "acceptance": null
+  },
+  "SEC-X39-05": {
+    "criterion": "edición aplicable",
+    "key": "version",
+    "action": "Aplicar el aviso únicamente a ediciones y canales cubiertos",
+    "acceptance": null
+  },
+  "SEC-X39-06": {
+    "criterion": "condiciones registradas",
+    "key": "version",
+    "action": "Documentar si se cumplen los requisitos previos según el inventario autorizado",
+    "acceptance": null
+  },
+  "SEC-X39-07": {
+    "criterion": "corrección del proveedor",
+    "key": "version",
+    "action": "Confirmar qué revisión corrige el caso para el proveedor efectivo",
+    "acceptance": null
+  },
+  "SEC-X39-08": {
+    "criterion": "estado de retirada",
+    "key": "version",
+    "action": "Conservar el motivo documentado de retirada o sustitución del aviso",
+    "acceptance": null
+  },
+  "SEC-X39-09": {
+    "criterion": "fuente secundaria contrastada",
+    "key": "version",
+    "action": "Resolver diferencias entre agregadores y boletín primario de la edición",
+    "acceptance": null
+  },
+  "SEC-X39-10": {
+    "criterion": "fecha de reevaluación",
+    "key": "version",
+    "action": "Programar revisión ante nuevas ediciones del boletín o cambio de inventario",
+    "acceptance": null
+  },
+  "SEC-X40-01": {
+    "criterion": "alias conciliados",
+    "key": "version",
+    "action": "Conciliar identificadores equivalentes del mismo aviso sin duplicar la prioridad",
+    "acceptance": null
+  },
+  "SEC-X40-02": {
+    "criterion": "versión completa",
+    "key": "version",
+    "action": "Obtener cadena completa de revisión del componente activo",
+    "acceptance": null
+  },
+  "SEC-X40-03": {
+    "criterion": "distribución identificada",
+    "key": "version",
+    "action": "Diferenciar rama del fabricante y mantenimiento de la distribución",
+    "acceptance": null
+  },
+  "SEC-X40-04": {
+    "criterion": "parche incorporado revisado",
+    "key": "version",
+    "action": "Contrastar la corrección incorporada por el distribuidor sin depender solo de la versión pública",
+    "acceptance": null
+  },
+  "SEC-X40-05": {
+    "criterion": "afectación justificada",
+    "key": "version",
+    "action": "Conservar la base de la decisión sobre aplicabilidad y las condiciones no verificadas",
+    "acceptance": null
+  },
+  "SEC-X40-06": {
+    "criterion": "medida temporal diferenciada",
+    "key": "version",
+    "action": "Registrar mitigación con caducidad separada de la actualización definitiva",
+    "acceptance": null
+  },
+  "SEC-X40-07": {
+    "criterion": "fecha objetivo",
+    "key": "version",
+    "action": "Acordar vencimiento según exposición acreditada, impacto y alternativas",
+    "acceptance": null
+  },
+  "SEC-X40-08": {
+    "criterion": "implantación registrada",
+    "key": "version",
+    "action": "Registrar la implantación por destino incluyendo instancias pendientes",
+    "acceptance": null
+  },
+  "SEC-X40-09": {
+    "criterion": "versión efectiva posterior",
+    "key": "version",
+    "action": "Confirmar que el proceso utiliza el componente corregido en cada instancia",
+    "acceptance": null
+  },
+  "SEC-X40-10": {
+    "criterion": "reapertura al cambiar aviso",
+    "key": "version",
+    "action": "Reabrir la valoración cuando cambien las condiciones de aplicación o el boletín",
+    "acceptance": null
+  },
+  "SEC-G03-01": {
+    "criterion": "lectura separada",
+    "key": "entidad",
+    "action": "Validar vistas, detalle y recuentos en dos organizaciones sintéticas con pertenencia simple y doble",
+    "acceptance": null
+  },
+  "SEC-G03-02": {
+    "criterion": "actualización separada",
+    "key": "entidad",
+    "action": "Acreditar que una modificación autorizada en A preserva datos de B en operaciones individuales y masivas",
+    "acceptance": null
+  },
+  "SEC-G03-03": {
+    "criterion": "archivos segregados",
+    "key": "entidad",
+    "action": "Separar contenido, metadatos, derivados y enlaces descargables por organización",
+    "acceptance": null
+  },
+  "SEC-G03-04": {
+    "criterion": "búsquedas aisladas",
+    "key": "entidad",
+    "action": "Acotar tanto resultados como facetas, sugerencias y fragmentos antes de su entrega",
+    "acceptance": null
+  },
+  "SEC-G03-05": {
+    "criterion": "contactos delimitados",
+    "key": "entidad",
+    "action": "Confirmar la pertenencia de contactos, listas y relaciones tras cambios de organización",
+    "acceptance": null
+  },
+  "SEC-G03-06": {
+    "criterion": "informes separados",
+    "key": "entidad",
+    "action": "Aplicar ámbito a cálculos, exportación y entrega del resultado a su destinatario",
+    "acceptance": null
+  },
+  "SEC-G03-07": {
+    "criterion": "cachés por contexto",
+    "key": "entidad",
+    "action": "Vincular las entradas de caché a organización y decisión vigente y renovar al cambiar de contexto",
+    "acceptance": null
+  },
+  "SEC-G03-08": {
+    "criterion": "procesos diferidos acotados",
+    "key": "entidad",
+    "action": "Conservar titular y propósito al encolar y revalidar el permiso actual al ejecutar el trabajo",
+    "acceptance": null
+  },
+  "SEC-G03-09": {
+    "criterion": "retirada entre organizaciones",
+    "key": "entidad",
+    "action": "Propagar bajas a sesiones, recursos compartidos y consumidores que mantienen referencias anteriores",
+    "acceptance": null
+  },
+  "SEC-G03-10": {
+    "criterion": "recuperación selectiva",
+    "key": "entidad",
+    "action": "Simular recuperación de una sola organización sin modificar la otra ni reactivar accesos revocados",
+    "acceptance": null
+  },
+  "SEC-M03-01": {
+    "criterion": "listados separados",
+    "key": "entidad",
+    "action": "Filtrar por titular antes de ordenar y paginar listados de aplicación",
+    "acceptance": null
+  },
+  "SEC-M03-02": {
+    "criterion": "detalle limitado al titular",
+    "key": "entidad",
+    "action": "Aplicar autorización a cada recurso en la ruta de detalle, incluidas vistas anidadas",
+    "acceptance": null
+  },
+  "SEC-M03-03": {
+    "criterion": "conteos por entidad",
+    "key": "entidad",
+    "action": "Calcular totales a partir del mismo conjunto autorizado que el listado",
+    "acceptance": null
+  },
+  "SEC-M03-04": {
+    "criterion": "paginación conserva ámbito",
+    "key": "entidad",
+    "action": "Vincular el cursor de paginación a la organización activa y a su autorización",
+    "acceptance": null
+  },
+  "SEC-M03-05": {
+    "criterion": "filtros respetan contexto",
+    "key": "entidad",
+    "action": "Mantener el filtro de pertenencia al aplicar criterios de búsqueda del usuario",
+    "acceptance": null
+  },
+  "SEC-M03-06": {
+    "criterion": "acciones masivas aisladas",
+    "key": "entidad",
+    "action": "Aplicar la decisión de ámbito a cada recurso dentro del lote de operaciones",
+    "acceptance": null
+  },
+  "SEC-M03-07": {
+    "criterion": "errores sin metadatos ajenos",
+    "key": "entidad",
+    "action": "Reducir mensajes de error para evitar datos identificativos de otra organización",
+    "acceptance": null
+  },
+  "SEC-M03-08": {
+    "criterion": "operaciones anidadas coherentes",
+    "key": "entidad",
+    "action": "Validar la pertenencia común de todos los elementos de una relación anidada",
+    "acceptance": null
+  },
+  "SEC-M03-09": {
+    "criterion": "resultados diferidos segregados",
+    "key": "entidad",
+    "action": "Vincular el resultado diferido a su titular y al permiso vigente del solicitante",
+    "acceptance": null
+  },
+  "SEC-M03-10": {
+    "criterion": "versiones antiguas con misma política",
+    "key": "entidad",
+    "action": "Exigir el mismo aislamiento en versiones admitidas anteriores y en la ruta actual",
+    "acceptance": null
+  },
+  "SEC-M05-01": {
+    "criterion": "partición por cliente",
+    "key": "entidad",
+    "action": "Separar entradas de caché por organización efectiva y alcance de datos",
+    "acceptance": null
+  },
+  "SEC-M05-02": {
+    "criterion": "rol considerado",
+    "key": "entidad",
+    "action": "Incluir rol y alcance autorizado al reutilizar una vista de datos",
+    "acceptance": null
+  },
+  "SEC-M05-03": {
+    "criterion": "respuestas privadas excluidas de CDN",
+    "key": "entidad",
+    "action": "Reservar las respuestas privadas a almacenamiento de acceso limitado y evitar su reutilización entre usuarios",
+    "acceptance": null
+  },
+  "SEC-M05-04": {
+    "criterion": "invalidación por cambio de rol",
+    "key": "entidad",
+    "action": "Propagar la invalidación a todas las copias al cambiar un permiso",
+    "acceptance": null
+  },
+  "SEC-M05-05": {
+    "criterion": "limpieza al salir",
+    "key": "entidad",
+    "action": "Retirar el estado privado de la organización al salir o cambiar de sesión",
+    "acceptance": null
+  },
+  "SEC-M05-06": {
+    "criterion": "memoria local separada",
+    "key": "entidad",
+    "action": "Separar valores locales por identidad, organización y vigencia de la sesión",
+    "acceptance": null
+  },
+  "SEC-M05-07": {
+    "criterion": "caché de resultados segregada",
+    "key": "entidad",
+    "action": "Asociar los resultados reutilizados al conjunto autorizado y a sus filtros",
+    "acceptance": null
+  },
+  "SEC-M05-08": {
+    "criterion": "objetos globales sin datos privados",
+    "key": "entidad",
+    "action": "Mantener únicamente contenido genuinamente común en objetos compartidos por todas las organizaciones",
+    "acceptance": null
+  },
+  "SEC-M05-09": {
+    "criterion": "caducidad respeta permisos",
+    "key": "entidad",
+    "action": "Evitar que una entrada de caché sobreviva a la vigencia de la autorización que la generó",
+    "acceptance": null
+  },
+  "SEC-M05-10": {
+    "criterion": "réplicas propagan invalidación",
+    "key": "entidad",
+    "action": "Confirmar que todos los nodos descartan la vista previa tras una baja en la autorización",
+    "acceptance": null
+  },
+  "SEC-M06-01": {
+    "criterion": "índice con titular",
+    "key": "entidad",
+    "action": "Vincular cada documento indexado con su titular y fuente autorizada",
+    "acceptance": null
+  },
+  "SEC-M06-02": {
+    "criterion": "consulta autorizada",
+    "key": "entidad",
+    "action": "Aplicar permisos a la consulta y validar la entrega frente al estado de acceso vigente",
+    "acceptance": null
+  },
+  "SEC-M06-03": {
+    "criterion": "facetas segregadas",
+    "key": "entidad",
+    "action": "Calcular facetas sobre el mismo conjunto autorizado de resultados",
+    "acceptance": null
+  },
+  "SEC-M06-04": {
+    "criterion": "autocompletado privado",
+    "key": "entidad",
+    "action": "Excluir sugerencias derivadas de consultas y documentos privados ajenos",
+    "acceptance": null
+  },
+  "SEC-M06-05": {
+    "criterion": "fragmentos de texto filtrados",
+    "key": "entidad",
+    "action": "Aplicar la política de visibilidad también a fragmentos y resaltados",
+    "acceptance": null
+  },
+  "SEC-M06-06": {
+    "criterion": "historial por cuenta",
+    "key": "entidad",
+    "action": "Separar actividad de búsqueda por usuario y organización",
+    "acceptance": null
+  },
+  "SEC-M06-07": {
+    "criterion": "documentos eliminados desindexados",
+    "key": "entidad",
+    "action": "Acreditar retirada de documentos eliminados e invalidación de cachés de resultados",
+    "acceptance": null
+  },
+  "SEC-M06-08": {
+    "criterion": "reindexación conserva ámbito",
+    "key": "entidad",
+    "action": "Reaplicar titularidad y permisos al reconstruir índices y antes de publicarlos",
+    "acceptance": null
+  },
+  "SEC-M06-09": {
+    "criterion": "sinónimos privados separados",
+    "key": "entidad",
+    "action": "Separar diccionarios privados de la organización de las equivalencias de uso general",
+    "acceptance": null
+  },
+  "SEC-M06-10": {
+    "criterion": "resultados vectoriales autorizados",
+    "key": "entidad",
+    "action": "Restringir recuperación semántica y citas a elementos que el solicitante pueda consultar",
+    "acceptance": null
+  },
+  "SEC-T140-01": {
+    "criterion": "Podman · modo sin privilegios cuando procede",
+    "key": "plataforma",
+    "action": "Documentar el usuario de ejecución de Podman y justificar cargas que requieren privilegios del host",
+    "acceptance": "Verificar la identidad efectiva de cada servicio de ejemplo y sus límites tras reiniciar en ensayo"
+  },
+  "SEC-T140-02": {
+    "criterion": "Podman · montajes etiquetados",
+    "key": "acceso",
+    "action": "Relacionar cada volumen con el servicio, propósito, modo de acceso y etiqueta de seguridad requerida",
+    "acceptance": "Comprobar en una réplica que el consumidor lee su volumen y que otro servicio queda separado"
+  },
+  "SEC-T140-03": {
+    "criterion": "Podman · registro de imágenes aprobado",
+    "key": "publicar",
+    "action": "Fijar repositorio y procedencia aprobados para las imágenes y validar la política de origen",
+    "acceptance": "Comparar la referencia desplegada con el registro del artefacto aprobado"
+  },
+  "SEC-T34-01": {
+    "criterion": "cuenta raíz custodiada",
+    "key": "secreto",
+    "action": "Separar la cuenta raíz de MinIO del acceso de aplicaciones y custodiar la recuperación bajo control del propietario",
+    "acceptance": "Conciliar uso excepcional registrado con identidades propias de cada aplicación sin copiar claves"
+  },
+  "SEC-T34-02": {
+    "criterion": "política por aplicación",
+    "key": "acceso",
+    "action": "Asignar política propia a cada aplicación con operaciones y prefijos definidos por su propietario",
+    "acceptance": "Contrastar lectura admitida del prefijo de ensayo y denegación sobre un prefijo ajeno"
+  },
+  "SEC-T34-03": {
+    "criterion": "consola aislada",
+    "key": "red",
+    "action": "Separar la consola de administración del plano de datos de objetos",
+    "acceptance": "Comparar políticas efectivas de consola y API con redes y gestores aprobados"
+  },
+  "SEC-T34-04": {
+    "criterion": "TLS vigente",
+    "key": "certificado",
+    "action": "Alinear el certificado con los nombres de servicio y la cadena de confianza de los clientes autorizados",
+    "acceptance": "Validar identidad, vigencia y plan de renovación por punto de acceso"
+  },
+  "SEC-T34-05": {
+    "criterion": "acceso anónimo justificado",
+    "key": "privacidad",
+    "action": "Revisar las políticas anónimas por depósito y prefijo con el custodio de los datos",
+    "acceptance": "Exigir aprobación, caducidad y alcance de cada publicación y contraste con un objeto privado de prueba"
+  },
+  "SEC-T34-06": {
+    "criterion": "bloqueo de objetos según retención",
+    "key": "gobierno",
+    "action": "Alinear el bloqueo de objetos con la retención aprobada antes de un cambio de difícil reversión",
+    "acceptance": "Examinar fechas y modalidades en objetos ficticios, detener si se desconoce el impacto sobre el borrado"
+  },
+  "SEC-T34-07": {
+    "criterion": "salud de discos",
+    "key": "operacion",
+    "action": "Correlacionar salud de discos y capacidad de reconstrucción antes de retirar una unidad",
+    "acceptance": "Revisar telemetría por conjunto y el último ensayo de recuperación de redundancia"
+  },
+  "SEC-T34-08": {
+    "criterion": "replicación verificada",
+    "key": "copia",
+    "action": "Conciliar el estado y retraso de replicación entre los depósitos configurados",
+    "acceptance": "Validar llegada y versión de un objeto sintético y documentar el tratamiento de eliminaciones"
+  },
+  "SEC-T34-09": {
+    "criterion": "notificaciones autorizadas",
+    "key": "eventos",
+    "action": "Acotar las notificaciones de objetos a eventos, destinos y metadatos autorizados",
+    "acceptance": "Comprobar que un evento ficticio llega al destino previsto sin contenido sensible"
+  },
+  "SEC-T34-10": {
+    "criterion": "auditoría protegida",
+    "key": "eventos",
+    "action": "Separar la escritura de auditoría de la administración ordinaria del almacén de objetos",
+    "acceptance": "Contrastar continuidad, conservación y acceso a los registros de una operación ficticia"
+  },
+  "SEC-T48-01": {
+    "criterion": "host mantenido",
+    "key": "version",
+    "action": "Conciliar la edición y parches del hipervisor con hardware, herramientas de invitados y ciclo de soporte",
+    "acceptance": "Probar compatibilidad de las cargas críticas antes del cambio de host"
+  },
+  "SEC-T48-02": {
+    "criterion": "consola restringida",
+    "key": "acceso",
+    "action": "Reservar la consola del hipervisor a cuentas de administración individualizadas y aprobadas",
+    "acceptance": "Verificar permisos por clúster y registro de una operación autorizada de ensayo"
+  },
+  "SEC-T48-03": {
+    "criterion": "huéspedes inventariados",
+    "key": "gobierno",
+    "action": "Vincular máquinas activas, apagadas y plantillas a su propietario, host y clasificación",
+    "acceptance": "Conciliar inventario de gestión con el de almacenamiento sin perder máquinas detenidas"
+  },
+  "SEC-T48-04": {
+    "criterion": "red de gestión separada",
+    "key": "red",
+    "action": "Separar la gestión de hipervisores de las redes de usuarios e invitados",
+    "acceptance": "Revisar rutas, conmutadores virtuales y reglas efectivas frente a la matriz aprobada"
+  },
+  "SEC-T48-05": {
+    "criterion": "plantillas actualizadas",
+    "key": "publicar",
+    "action": "Versionar las plantillas y retirar de la oferta las variantes sin mantenimiento",
+    "acceptance": "Validar una instancia nueva sin identidad heredada ni configuraciones antiguas"
+  },
+  "SEC-T48-06": {
+    "criterion": "snapshots con caducidad",
+    "key": "capacidad",
+    "action": "Asignar responsable y fecha de consolidación a cada instantánea de máquina virtual",
+    "acceptance": "Comprobar la cadena de discos y espacio libre antes de autorizar consolidación"
+  },
+  "SEC-T48-07": {
+    "criterion": "discos privados",
+    "key": "acceso",
+    "action": "Limitar la lectura, vinculación y exportación de discos virtuales a los administradores del ámbito",
+    "acceptance": "Verificar permisos de almacenamiento y cifrado para el host de origen y destino"
+  },
+  "SEC-T48-08": {
+    "criterion": "recursos reservados",
+    "key": "capacidad",
+    "action": "Reservar capacidad para invitados prioritarios y para el fallo de un nodo",
+    "acceptance": "Comparar recursos disponibles con la demanda del ensayo de continuidad"
+  },
+  "SEC-T48-09": {
+    "criterion": "movilidad autorizada",
+    "key": "migrar",
+    "action": "Acotar los destinos de movilidad de huéspedes al clúster y ubicación aprobados",
+    "acceptance": "Acreditar que la migración de ensayo conserva políticas de red, identidad y discos"
+  },
+  "SEC-T48-10": {
+    "criterion": "backup fuera del host",
+    "key": "recuperar",
+    "action": "Mantener copias recuperables de las máquinas en un dominio de fallo distinto del host",
+    "acceptance": "Revisar un acta de restauración aislada con el host original indisponible"
+  },
+  "SEC-D13-01": {
+    "criterion": "servicio requerido identificado",
+    "key": "proveedor",
+    "action": "Vincular cada integración a una función requerida y decidir qué ocurre cuando falta el proveedor",
+    "acceptance": "Contrastar la matriz de funciones esenciales y opcionales con una interrupción simulada"
+  },
+  "SEC-D13-02": {
+    "criterion": "destino del flujo",
+    "key": "privacidad",
+    "action": "Documentar recorrido, destinatarios y ubicación de los datos por operación del proveedor",
+    "acceptance": "Conciliar campos de una solicitud ficticia y sus réplicas con el inventario autorizado"
+  },
+  "SEC-D13-03": {
+    "criterion": "autenticación de servicio",
+    "key": "acceso",
+    "action": "Asignar identidad propia del servicio con el rol mínimo acordado en el contrato de integración",
+    "acceptance": "Verificar la identidad emitida, el destinatario y las operaciones permitidas en pruebas"
+  },
+  "SEC-D13-04": {
+    "criterion": "credencial por entorno",
+    "key": "secreto",
+    "action": "Separar material de autenticación de desarrollo, ensayo y producción por referencia de custodia",
+    "acceptance": "Contrastar referencias y política de rotación por entorno sin consultar los valores secretos"
+  },
+  "SEC-D13-05": {
+    "criterion": "alcance del intercambio",
+    "key": "privacidad",
+    "action": "Reducir el intercambio a los campos y fines aprobados para cada organización",
+    "acceptance": "Comparar el esquema de salida con dos juegos de datos ficticios y comprobar que no se mezclan"
+  },
+  "SEC-D13-06": {
+    "criterion": "reintento acotado",
+    "key": "cola",
+    "action": "Acotar tiempos, reintentos y frecuencia según el contrato y el coste de repetir la operación",
+    "acceptance": "Simular indisponibilidad y comprobar límite de intentos y ausencia de efectos duplicados"
+  },
+  "SEC-D13-07": {
+    "criterion": "comportamiento al expirar",
+    "key": "sesion",
+    "action": "Definir qué operación se detiene al caducar la autorización y cómo se solicita renovación",
+    "acceptance": "Verificar con un reloj simulado que la operación vencida se detiene y la renovada funciona"
+  },
+  "SEC-D13-09": {
+    "criterion": "desconexión prevista",
+    "key": "proveedor",
+    "action": "Preparar la baja del proveedor con revocación, exportación y custodia de datos pendientes",
+    "acceptance": "Ensayar la salida con datos ficticios y conciliar trabajos, accesos y confirmaciones de borrado"
+  },
+  "SEC-D13-10": {
+    "criterion": "registro sin contenido sensible",
+    "key": "eventos",
+    "action": "Registrar resultado y correlación de cada interacción sin copiar credenciales ni cuerpos de mensajes",
+    "acceptance": "Revisar muestras sintéticas de éxito y error en todas las salidas de registro"
+  },
+  "SEC-D15-01": {
+    "criterion": "lectura de formatos previos",
+    "key": "migrar",
+    "action": "Conservar lectores compatibles para los formatos originales durante la transición",
+    "acceptance": "Comparar lecturas de registros de cada versión con valores de referencia y propietario"
+  },
+  "SEC-D15-02": {
+    "criterion": "escritura durante transición",
+    "key": "migrar",
+    "action": "Coordinar la escritura de versiones antigua y nueva mientras coexistan instancias",
+    "acceptance": "Contrastar operaciones concurrentes simuladas y confirmar ausencia de pérdida o doble aplicación"
+  },
+  "SEC-D15-05": {
+    "criterion": "orden de despliegue",
+    "key": "publicar",
+    "action": "Ordenar los cambios de esquema, lectores, escritores y retirada de la compatibilidad anterior",
+    "acceptance": "Validar cada estado intermedio y su punto de retorno en una copia de ensayo"
+  },
+  "SEC-D15-06": {
+    "criterion": "permisos de datos heredados",
+    "key": "acceso",
+    "action": "Migrar las restricciones de acceso con los datos y volver a calcular permisos heredados",
+    "acceptance": "Contrastar antes y después los casos permitidos y denegados de dos titulares ficticios"
+  },
+  "SEC-D15-07": {
+    "criterion": "históricos accesibles al titular",
+    "key": "entidad",
+    "action": "Conservar la asociación de los históricos con su propietario al evolucionar el esquema",
+    "acceptance": "Probar lectura de históricos propios y denegación de los ajenos en una réplica"
+  },
+  "SEC-D15-08": {
+    "criterion": "rotación de versiones",
+    "key": "migrar",
+    "action": "Acotar la coexistencia de versiones y fijar condiciones para retirar cada lector antiguo",
+    "acceptance": "Comprobar que los consumidores pendientes están identificados antes de retirar compatibilidad"
+  },
+  "SEC-D15-09": {
+    "criterion": "reversibilidad acreditada",
+    "key": "recuperar",
+    "action": "Definir el último estado reversible y el tratamiento de escrituras posteriores",
+    "acceptance": "Ensayar retorno con conciliación de recuentos, valores y relaciones del conjunto de ensayo"
+  },
+  "SEC-D15-10": {
+    "criterion": "datos nuevos preservados",
+    "key": "migrar",
+    "action": "Preservar las escrituras nuevas al volver a un lector anterior o al restaurar una copia",
+    "acceptance": "Contrastar datos posteriores al corte y detener si existe pérdida no aceptada"
+  },
+  "SEC-D14-01": {
+    "criterion": "categorías de error",
+    "key": "eventos",
+    "action": "Distinguir errores de validación, autorización, dependencia y operación interna",
+    "acceptance": "Revisar la clasificación de un ejemplo sintético por categoría en interfaz y telemetría"
+  },
+  "SEC-D14-02": {
+    "criterion": "mensajes por audiencia",
+    "key": "privacidad",
+    "action": "Separar mensajes públicos, diagnóstico de soporte y detalles del operador",
+    "acceptance": "Comparar tres vistas del mismo error sin contenido privado en la respuesta pública"
+  },
+  "SEC-D14-03": {
+    "criterion": "referencia opaca de soporte",
+    "key": "eventos",
+    "action": "Utilizar referencias de soporte opacas que enlacen el incidente con el registro interno",
+    "acceptance": "Comprobar que soporte localiza el caso y la referencia no incluye datos de usuario"
+  },
+  "SEC-D14-04": {
+    "criterion": "detalle interno restringido",
+    "key": "acceso",
+    "action": "Restringir el detalle del diagnóstico a roles internos con necesidad acreditada",
+    "acceptance": "Validar la matriz de acceso al detalle y su conservación en el sistema de soporte"
+  },
+  "SEC-D14-05": {
+    "criterion": "errores de terceros tratados",
+    "key": "proveedor",
+    "action": "Traducir los errores del proveedor al contrato local sin retransmitir el cuerpo externo",
+    "acceptance": "Simular indisponibilidad y respuesta inválida, comprobar mensaje útil y registro minimizado"
+  },
+  "SEC-D14-06": {
+    "criterion": "fallo parcial notificado",
+    "key": "negocio",
+    "action": "Representar por separado operaciones completadas, fallidas y pendientes de conciliación",
+    "acceptance": "Revisar la respuesta de una operación compuesta con un paso simulado fallido"
+  },
+  "SEC-D14-07": {
+    "criterion": "traza sin datos privados",
+    "key": "privacidad",
+    "action": "Minimizar eventos y trazas antes de remitirlos a servicios de diagnóstico",
+    "acceptance": "Comprobar que los marcadores ficticios sensibles no aparecen en el destino de telemetría"
+  },
+  "SEC-D14-08": {
+    "criterion": "correlación entre tareas",
+    "key": "eventos",
+    "action": "Propagar un identificador de correlación opaco al trabajo asíncrono y sus intentos",
+    "acceptance": "Reconstruir el orden de eventos del caso sintético sin cruzar organizaciones"
+  },
+  "SEC-D14-09": {
+    "criterion": "límites de repetición",
+    "key": "capacidad",
+    "action": "Establecer límites de repetición y agregación conservando recuento y primer evento",
+    "acceptance": "Validar que una ráfaga sintética acotada se agrega sin ocultar un tipo de fallo distinto"
+  },
+  "SEC-D14-10": {
+    "criterion": "alerta de indisponibilidad",
+    "key": "incidente",
+    "action": "Definir el umbral de indisponibilidad por servicio y el equipo que atenderá la alerta",
+    "acceptance": "Contrastar apertura, recepción y recuperación en la cronología de un ejercicio de mesa"
+  }
+}

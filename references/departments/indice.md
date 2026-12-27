@@ -1,0 +1,24 @@
+# Departamentos
+
+- [01 · Dirección y arquitectura](01.md) · 5 perspectivas · 140 criterios
+- [02 · Desarrollo seguro de software](02.md) · 20 perspectivas · 1130 criterios
+- [03 · Despliegue y publicación](03.md) · 10 perspectivas · 530 criterios
+- [04 · Mantenimiento y producción](04.md) · 15 perspectivas · 630 criterios
+- [05 · Sistemas operativos](05.md) · 15 perspectivas · 800 criterios
+- [06 · Redes, firewall y comunicaciones](06.md) · 10 perspectivas · 390 criterios
+- [07 · Bases de datos y almacenamiento](07.md) · 10 perspectivas · 330 criterios
+- [08 · Identidades y permisos](08.md) · 8 perspectivas · 330 criterios
+- [09 · Protección de datos y privacidad](09.md) · 7 perspectivas · 190 criterios
+- [10 · Inteligencia artificial y agentes](10.md) · 8 perspectivas · 250 criterios
+- [11 · Inteligencia e incidentes](11.md) · 7 perspectivas · 160 criterios
+- [12 · Auditoría, conocimiento y automejora](12.md) · 5 perspectivas · 120 criterios
+- [13 · Diagnóstico y análisis de causa raíz](13.md) · 3 perspectivas · 8000 criterios compartidos
+- [14 · Remediación y reparación](14.md) · 3 perspectivas · 8000 criterios compartidos
+- [15 · Respuesta y contención de incidentes](15.md) · 3 perspectivas · 8000 criterios compartidos
+- [16 · Verificación y prevención de reincidencias](16.md) · 3 perspectivas · 8000 criterios compartidos
+- [17 · Seguridad humana y fraude](17.md) · 10 perspectivas · 450 criterios
+- [18 · Seguridad física, hardware y OT](18.md) · 10 perspectivas · 450 criterios
+- [19 · SOC e inteligencia defensiva](19.md) · 16 perspectivas · 750 criterios
+- [20 · Identidad y gestión criptográfica](20.md) · 8 perspectivas · 300 criterios
+- [21 · Seguridad empresarial y cloud](21.md) · 20 perspectivas · 900 criterios
+- [22 · Gobierno y resiliencia corporativa](22.md) · 4 perspectivas · 150 criterios

@@ -1,0 +1,49 @@
+{
+  "project": "Demo",
+  "date": "2026-03-01",
+  "assets": [
+    {
+      "id": "portal-test",
+      "mode": "config",
+      "terms": [
+        "Nginx",
+        "PHP",
+        "multi-tenant",
+        "logs"
+      ],
+      "results": [
+        {
+          "id": "SEC-T06-01",
+          "state": "FALLO",
+          "reason": "El mapa interno incluye un puerto no aprobado. Alcance externo desconocido.",
+          "ref": "EV-01",
+          "observed": "2026-03-01",
+          "priority": "P2",
+          "owner": "Operaciones",
+          "action": "Conciliar dependencias y retirar publicación innecesaria con cambio aprobado",
+          "verify": "Mapa efectivo y política coinciden tras el cambio",
+          "level": "L3"
+        },
+        {
+          "id": "SEC-T10-01",
+          "state": "NV",
+          "reason": "Solo consta PHP CLI"
+        },
+        {
+          "id": "SEC-L02-02",
+          "state": "OK",
+          "reason": "Se distinguen éxitos de intentos fallidos, sin afirmar legitimidad",
+          "ref": "EV-02",
+          "observed": "2026-03-01",
+          "level": "L3"
+        },
+        {
+          "id": "SEC-M03-01",
+          "state": "PENDIENTE",
+          "reason": "Falta acta de separación de listados entre A y B"
+        }
+      ]
+    }
+  ],
+  "catalogVersion": "5.1.1"
+}
