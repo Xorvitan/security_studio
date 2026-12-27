@@ -1,0 +1,65 @@
+{
+  "project": "Entrega-ficticia",
+  "catalogVersion": "5.1.1",
+  "date": "2027-01-03",
+  "assets": [
+    {
+      "id": "portal",
+      "mode": "release-review,rollback-plan",
+      "environment": "ensayo",
+      "terms": [
+        "ASP.NET Core",
+        "React"
+      ],
+      "dependsOn": [
+        "datos"
+      ],
+      "results": [
+        {
+          "id": "SEC-R14-07",
+          "state": "FALLO",
+          "observed": "2026-12-23",
+          "ref": "EV-RET-02",
+          "environment": "ensayo",
+          "level": "L4",
+          "priority": "P1",
+          "reason": "El simulacro de retorno no acredita la conservación de las escrituras posteriores.",
+          "action": "Separar el retorno de aplicación de la recuperación de datos.",
+          "owner": "Responsable de entrega",
+          "verify": "Repetir simulacro aislado y conciliar operaciones posteriores."
+        }
+      ],
+      "instanceId": "portal-instancia-01"
+    },
+    {
+      "id": "datos",
+      "mode": "database-security",
+      "terms": [
+        "Windows Server 2022",
+        "SQL Server 2022"
+      ],
+      "environment": "ensayo",
+      "results": [
+        {
+          "id": "SEC-B01-03",
+          "state": "FALLO",
+          "level": "L3",
+          "observed": "2027-01-02",
+          "ref": "EV-RED-14",
+          "environment": "ensayo",
+          "priority": "P2",
+          "reason": "El nuevo informe ficticio vuelve a mostrar una desviación del alcance autorizado.",
+          "owner": "Operaciones",
+          "action": "Revisar el alcance con el custodio y preparar un cambio autorizado con reversión.",
+          "verify": "La nueva evidencia debe acreditar el alcance aprobado y conservar las operaciones legítimas."
+        },
+        {
+          "id": "SEC-N02-03",
+          "state": "NV",
+          "reason": "Falta información de las demás capas del entorno."
+        }
+      ],
+      "instanceId": "datos-instancia-01"
+    }
+  ]
+}

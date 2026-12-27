@@ -1,0 +1,45 @@
+{
+  "project": "Demo",
+  "date": "2026-03-08",
+  "assets": [
+    {
+      "id": "portal-test",
+      "mode": "config",
+      "terms": [
+        "Nginx",
+        "PHP",
+        "multi-tenant",
+        "logs"
+      ],
+      "results": [
+        {
+          "id": "SEC-T06-01",
+          "state": "OK",
+          "reason": "En el acta ficticia posterior coincide la política de escucha.",
+          "ref": "EV-10",
+          "observed": "2026-03-08",
+          "level": "L3"
+        },
+        {
+          "id": "SEC-T10-01",
+          "state": "NV",
+          "reason": "Solo consta PHP CLI"
+        },
+        {
+          "id": "SEC-L02-02",
+          "state": "OK",
+          "reason": "Se distinguen éxitos de intentos fallidos, sin afirmar legitimidad",
+          "ref": "EV-02",
+          "observed": "2026-03-01",
+          "level": "L3"
+        },
+        {
+          "id": "SEC-M03-01",
+          "state": "PENDIENTE",
+          "reason": "Falta acta de separación de listados entre A y B"
+        }
+      ]
+    }
+  ],
+  "catalogVersion": "5.1.1"
+}

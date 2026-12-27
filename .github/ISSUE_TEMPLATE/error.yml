@@ -1,0 +1,33 @@
+name: Comunicar un error de funcionamiento
+description: Describe un fallo reproducible de la herramienta con datos ficticios.
+title: "[Error] "
+body:
+  - type: markdown
+    attributes:
+      value: Si afecta a la seguridad o expone datos, detente y sigue SECURITY.md. Evita adjuntar registros o capturas privadas.
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Security Studio, sistema operativo y herramienta afectada
+      description: Omite el nombre del equipo, usuario, direcciones y rutas.
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos mínimos con un ejemplo sintético
+    validations:
+      required: true
+  - type: textarea
+    id: resultado
+    attributes:
+      label: Qué ocurrió y qué esperabas
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacidad
+    attributes:
+      label: Privacidad
+      options:
+        - label: He revisado el texto y los adjuntos para excluir datos personales o de terceros.
+          required: true

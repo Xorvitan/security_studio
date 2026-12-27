@@ -1,0 +1,350 @@
+[
+  {
+    "id": "01",
+    "name": "Dirección y arquitectura",
+    "members": [
+      "01",
+      "31",
+      "40",
+      "75",
+      "78"
+    ],
+    "director": "01",
+    "profiles": "U03 U04 U38 X07 X08",
+    "method": "Inventariar responsables, dependencias y fronteras. Comparar alcance, daño y capacidad de recuperación. Resolver diferencias con el custodio.",
+    "evidence": "Diagrama y matriz de riesgos con versión y responsables",
+    "block": "Dependencia esencial sin propietario o riesgo crítico sin resolver",
+    "example": "Dos entornos comparten identidad por diseño. Confirmar ámbitos antes de clasificarlo como desvío.",
+    "metric": "Activos críticos con propietario vigente",
+    "peers": [
+      "02",
+      "05",
+      "12"
+    ],
+    "recovery": "Congelar la decisión afectada. Recuperar la última arquitectura aprobada y reconciliar sus dependencias con el inventario actual. Para reabrir, obtener el criterio firmado por el responsable del riesgo y documentar las diferencias pendientes."
+  },
+  {
+    "id": "02",
+    "name": "Desarrollo seguro de software",
+    "members": [
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "41",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "64",
+      "65",
+      "66"
+    ],
+    "director": "07",
+    "profiles": "D A16 U39 G02",
+    "method": "Definir actor, organización, datos y permisos antes de implementar. Revisar controles por capa y contrastar casos permitidos, denegados y de baja con datos sintéticos.",
+    "evidence": "Contrato de aceptación y pruebas de la misma versión",
+    "block": "Operación sensible sin autorización acreditada o sin prueba de aislamiento exigible",
+    "example": "Un miembro pertenece a dos organizaciones. Probar cada contexto antes de inferir acceso indebido.",
+    "metric": "Garantías críticas con pruebas trazables por versión",
+    "peers": [
+      "08",
+      "09",
+      "03"
+    ],
+    "recovery": "Conservar el cambio y su prueba fallida. Preparar una revisión aislada desde la base aprobada. Exigir pruebas de regresión de operaciones permitidas y denegadas con dos organizaciones ficticias, incluyendo cambios de pertenencia y acceso a adjuntos."
+  },
+  {
+    "id": "03",
+    "name": "Despliegue y publicación",
+    "members": [
+      "101",
+      "24",
+      "25",
+      "22",
+      "23",
+      "21",
+      "53",
+      "102",
+      "103",
+      "104"
+    ],
+    "director": "101",
+    "profiles": "R X04 X44 U31",
+    "method": "Vincular código, artefacto y destino. Validar copia y compatibilidad. Documentar ventana y señales de parada. Separar retorno de aplicación y recuperación de datos.",
+    "evidence": "Acta de candidata, migración, reversión y validación posterior",
+    "block": "Diferencia de artefacto, falta de copia requerida o riesgo de perder escrituras",
+    "example": "Cambió un ajuste externo sin cambiar el binario. Conciliar ambos antes de declarar deriva.",
+    "metric": "Publicaciones con reversión y comprobación posterior",
+    "peers": [
+      "05",
+      "07",
+      "04"
+    ],
+    "recovery": "Registrar el punto de parada y las escrituras posteriores. Contrastar artefacto anterior, configuración y compatibilidad del esquema. Exigir un plan aprobado por el custodio si hay que recuperar datos y verificar después la versión efectiva y las funciones esenciales."
+  },
+  {
+    "id": "04",
+    "name": "Mantenimiento y producción",
+    "members": [
+      "105",
+      "19",
+      "29",
+      "33",
+      "34",
+      "72",
+      "73",
+      "74",
+      "76",
+      "98",
+      "106",
+      "107",
+      "27",
+      "59",
+      "06"
+    ],
+    "director": "105",
+    "profiles": "P U32 X43",
+    "method": "Comparar flujos de usuario con objetivos. Revisar capacidad, tareas, versiones y vigencia. Escalar degradación. Conservar cronología de recuperación.",
+    "evidence": "Informe temporal con línea base, huecos, umbrales y responsables",
+    "block": "Servicio esencial degradado fuera de tolerancia o recuperación sin demostrar",
+    "example": "Un pico corresponde a proceso programado. Revisar duración y afectación antes de escalar.",
+    "metric": "Servicios críticos con objetivos medidos y última prueba al día",
+    "peers": [
+      "03",
+      "11",
+      "12"
+    ],
+    "recovery": "Documentar la degradación y el último estado sano. Solicitar al operador una alternativa de continuidad autorizada. Para cerrar, comprobar objetivos de recuperación, cola pendiente, integridad de operaciones y estabilidad durante la ventana acordada."
+  },
+  {
+    "id": "05",
+    "name": "Sistemas operativos",
+    "members": [
+      "02",
+      "03",
+      "54",
+      "55",
+      "60",
+      "81",
+      "82",
+      "83",
+      "85",
+      "86",
+      "88",
+      "89",
+      "99",
+      "97",
+      "56"
+    ],
+    "director": "02",
+    "profiles": "S U07 U27 U30",
+    "method": "Clasificar puesto o servidor, plataforma y funciones. Confrontar estado activo y referencia administrada. Comprobar protección local y acceso alternativo antes de proponer cambios.",
+    "evidence": "Perfil resultante, versión activa y prueba de recuperación",
+    "block": "Protección esencial inactiva sin medida equivalente o posible pérdida del acceso de soporte",
+    "example": "El parche instalado espera reinicio. Registrar por separado estado de instalación y ejecución.",
+    "metric": "Hosts con versión efectiva y protección acreditadas",
+    "peers": [
+      "06",
+      "08",
+      "04"
+    ],
+    "recovery": "Comprobar que hay copia de la política anterior y acceso alternativo autorizado. Ensayar el cambio en equipos de prueba equivalentes. Exigir al responsable constancia del arranque, protección efectiva, acceso de soporte y estado de los servicios esenciales."
+  },
+  {
+    "id": "06",
+    "name": "Redes, firewall y comunicaciones",
+    "members": [
+      "04",
+      "05",
+      "94",
+      "57",
+      "58",
+      "84",
+      "87",
+      "90",
+      "91",
+      "95"
+    ],
+    "director": "04",
+    "profiles": "N U06 U07",
+    "method": "Documentar finalidad, origen, destino y protocolo. Contrastar capas, interfaces y familias IP con evidencias autorizadas ya existentes. Separar escucha, permiso y exposición confirmada.",
+    "evidence": "Matriz aprobada y constancia operativa del mismo alcance",
+    "block": "Publicación no autorizada acreditada o acceso administrativo sin garantía esencial",
+    "example": "Una escucha local tras un proxy no demuestra que el origen sea accesible desde Internet.",
+    "metric": "Servicios con alcance efectivo conciliado",
+    "peers": [
+      "05",
+      "07",
+      "11"
+    ],
+    "recovery": "Preservar la política anterior por capa y la vía de administración de emergencia. Pedir una reversión controlada al responsable de red si se interrumpe un servicio. Contrastar informes antes y después para consumidores aprobados y zonas restringidas."
+  },
+  {
+    "id": "07",
+    "name": "Bases de datos y almacenamiento",
+    "members": [
+      "17",
+      "18",
+      "92",
+      "96",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113"
+    ],
+    "director": "17",
+    "profiles": "B U21 U22",
+    "method": "Distinguir motores de red, archivos locales, réplicas y paneles. Confrontar consumidores, administración, acceso por titular y recuperación consistente.",
+    "evidence": "Matriz efectiva de roles y almacenamiento con acta de restauración",
+    "block": "Acceso público contrario a política o restauración con pérdida no aprobada",
+    "example": "Un archivo SQLite local no es por sí mismo un servicio SQL publicado. Revisar el servicio que lo usa por separado.",
+    "metric": "Almacenes con consumidores aprobados y recuperación validada",
+    "peers": [
+      "06",
+      "09",
+      "04"
+    ],
+    "recovery": "Evitar cualquier sustitución del estado actual sin decisión del custodio. Solicitar la prueba de restauración en un destino aislado, reconciliar escrituras posteriores y cotejar integridad, acceso e independencia entre organizaciones antes de aceptar el retorno."
+  },
+  {
+    "id": "08",
+    "name": "Identidades y permisos",
+    "members": [
+      "13",
+      "14",
+      "15",
+      "16",
+      "37",
+      "38",
+      "120",
+      "93"
+    ],
+    "director": "13",
+    "profiles": "U11 U12 U13 U14 U15 U16 U17 A16 G01 G02 G03",
+    "method": "Reconciliar altas, roles efectivos, organización, cuentas técnicas y revocaciones. Separar identidad federada y sesión local. Exigir evidencia para operaciones privilegiadas.",
+    "evidence": "Matriz actor, entidad, recurso, operación y estado con prueba de bajas",
+    "block": "Acceso privilegiado sin autorización o baja sin efecto en operaciones críticas",
+    "example": "Una identidad externa válida no demuestra autorización sobre un recurso.",
+    "metric": "Bajas verificadas en todas las sesiones aplicables",
+    "peers": [
+      "02",
+      "09",
+      "11"
+    ],
+    "recovery": "Solicitar al responsable que revoque las concesiones indebidas y preserve acceso de emergencia controlado. Reconciliar altas, cambios y bajas con sesiones y permisos efectivos. Comprobar la baja con resultados de pruebas ficticias y confirmar el acceso legítimo."
+  },
+  {
+    "id": "09",
+    "name": "Protección de datos y privacidad",
+    "members": [
+      "20",
+      "39",
+      "61",
+      "62",
+      "63",
+      "67",
+      "68"
+    ],
+    "director": "20",
+    "profiles": "U18 U19 U20 X21 X23 X24 X26 G04",
+    "method": "Seguir datos desde captura hasta borrado incluyendo copias, proveedores y derivados. Registrar finalidad y dudas jurídicas para responsable competente.",
+    "evidence": "Ficha de tratamiento y prueba de retirada o retención justificada",
+    "block": "Destino sensible sin aprobación o finalidad pendiente de decisión obligatoria",
+    "example": "Revocar el permiso no demuestra borrado. Puede existir una obligación de conservación documentada.",
+    "metric": "Categorías con plazo y destino final aprobados",
+    "peers": [
+      "07",
+      "10",
+      "01"
+    ],
+    "recovery": "Documentar destino, datos afectados y custodio sin reproducir el contenido. Escalar al responsable de privacidad la interrupción del flujo y la conservación de evidencias. Exigir trazabilidad de las copias y una decisión documentada de retención o eliminación."
+  },
+  {
+    "id": "10",
+    "name": "Inteligencia artificial y agentes",
+    "members": [
+      "28",
+      "100",
+      "114",
+      "115",
+      "116",
+      "117",
+      "118",
+      "119"
+    ],
+    "director": "28",
+    "profiles": "I G05 G06 G07 G08 G09 G10 S10",
+    "method": "Cruzar encargo, herramienta, modelo, alcance temporal, presupuesto y destinatario. Validar límites con registros sintéticos y confirmar la retirada de permisos.",
+    "evidence": "Ficha de agente, consentimiento y registro mínimo de decisiones",
+    "block": "Delegación con permisos ampliados, acción externa sin autorización o contexto entre clientes",
+    "example": "Una propuesta de mensaje en un borrador no acredita envío. Contrastar la operación real.",
+    "metric": "Acciones sensibles con autorización vinculada al contenido",
+    "peers": [
+      "08",
+      "09",
+      "12"
+    ],
+    "recovery": "Escalar al propietario la suspensión de la acción afectada. Conciliar efectos externos antes de repetir operaciones. Verificar en entorno aislado que la política anterior limita permisos, protege el contexto de cada cliente y exige autorización para acciones externas."
+  },
+  {
+    "id": "11",
+    "name": "Inteligencia e incidentes",
+    "members": [
+      "26",
+      "30",
+      "35",
+      "36",
+      "69",
+      "70",
+      "71"
+    ],
+    "director": "26",
+    "profiles": "L U25 U33 X39 X40 X41 X42 G11 G12",
+    "method": "Distinguir indicio, evento, incidente y afectación confirmada. Conservar evidencias y contexto. Consultar boletines del proveedor y derivar contención al responsable.",
+    "evidence": "Cronología censurada, confianza y decisión de escalado",
+    "block": "Incidente crítico sin contención acreditada o evidencia esencial sin custodia",
+    "example": "Una IP inesperada puede corresponder a VPN. Revisar sesión, horario y actividad efectiva.",
+    "metric": "Alertas críticas con decisión y responsable dentro de plazo",
+    "peers": [
+      "04",
+      "01",
+      "12"
+    ],
+    "recovery": "Preservar el registro original y su cadena de custodia. Coordinar con el responsable del incidente la contención y la vuelta gradual al servicio. Pedir cronología, evidencia de recuperación, revisión de señales posteriores y criterios de reapertura."
+  },
+  {
+    "id": "12",
+    "name": "Auditoría, conocimiento y automejora",
+    "members": [
+      "32",
+      "42",
+      "77",
+      "79",
+      "80"
+    ],
+    "director": "32",
+    "profiles": "U34 U35 U36 X53 X54 X55 X56 X57 X58 X59 X60 G13 G14",
+    "method": "Contrastar denominadores, dependencias, vigencia y objeciones. Identificar omisiones y formular propuestas anonimizadas con prueba positiva y negativa.",
+    "evidence": "Acta de cobertura, límites y propuestas pendientes",
+    "block": "Objeción crítica abierta, evidencia contradictoria esencial o intento de autoaprobación",
+    "example": "Una fuente reciente puede referirse a otro entorno. No sustituir pruebas solo por fecha.",
+    "metric": "Criterios críticos con evidencia actual y revisiones reproducibles",
+    "peers": [
+      "01",
+      "02",
+      "04"
+    ],
+    "recovery": "Retirar la propuesta del flujo de aprobación y conservar el dictamen previo. Reproducir la discrepancia con un ejemplo sintético, contrastar resultados con la versión anterior y exigir prueba de no regresión y aprobación separada antes de incorporar la regla."
+  }
+]

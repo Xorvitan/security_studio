@@ -1,0 +1,4 @@
+# Herramientas para verificar y empaquetar la distribución.
+pypdf==7.4.2
+reportlab==5.2.0
+PyYAML==6.0.3

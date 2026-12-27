@@ -1,0 +1,521 @@
+[
+  {
+    "mode": "360",
+    "terms": [
+      "logs"
+    ],
+    "required": [
+      "L02",
+      "G11"
+    ]
+  },
+  {
+    "mode": "incident",
+    "terms": [
+      "logs"
+    ],
+    "required": [
+      "G11",
+      "E84",
+      "E129",
+      "X41",
+      "X42"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "RAG"
+    ],
+    "required": [
+      "I04",
+      "G08"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "Ollama"
+    ],
+    "required": [
+      "I01",
+      "G06",
+      "G07",
+      "G05",
+      "G10",
+      "I07"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "IA"
+    ],
+    "required": [
+      "I04",
+      "G06",
+      "G07",
+      "G08",
+      "X38"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "Hyper-V"
+    ],
+    "required": [
+      "S12",
+      "T139"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "Proxmox"
+    ],
+    "required": [
+      "S12",
+      "T137"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "FHIR"
+    ],
+    "required": [
+      "X33",
+      "X34"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "Stripe"
+    ],
+    "required": [
+      "X31",
+      "X32",
+      "A15"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "Google Workspace"
+    ],
+    "required": [
+      "T47",
+      "X17",
+      "T90"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "Microsoft 365"
+    ],
+    "required": [
+      "T318",
+      "T319",
+      "T88"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "Entra ID"
+    ],
+    "required": [
+      "T88",
+      "E62",
+      "E66"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "Nginx"
+    ],
+    "required": [
+      "U27",
+      "U07",
+      "N02",
+      "X39",
+      "X40"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "PHP-FPM"
+    ],
+    "required": [
+      "T10",
+      "T11",
+      "X39",
+      "X40",
+      "U27"
+    ]
+  },
+  {
+    "mode": "web",
+    "terms": [
+      "web"
+    ],
+    "required": [
+      "A04",
+      "A17"
+    ]
+  },
+  {
+    "mode": "api",
+    "terms": [
+      "API"
+    ],
+    "required": [
+      "A07",
+      "A08"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "iOS"
+    ],
+    "required": [
+      "A12",
+      "X19"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "Android"
+    ],
+    "required": [
+      "A12",
+      "X19"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "escritorio"
+    ],
+    "required": [
+      "A13"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "exportaciones"
+    ],
+    "required": [
+      "X21",
+      "X22"
+    ]
+  },
+  {
+    "mode": "privacy",
+    "terms": [
+      "X23"
+    ],
+    "required": [
+      "X35",
+      "X36"
+    ]
+  },
+  {
+    "mode": "third-party",
+    "terms": [
+      "Shopify"
+    ],
+    "required": [
+      "X48",
+      "X49",
+      "X50"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "Cloudflare"
+    ],
+    "required": [
+      "X51"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "Windows Server"
+    ],
+    "required": [
+      "T201",
+      "S02",
+      "N04"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "SQL Server"
+    ],
+    "required": [
+      "B01",
+      "B02",
+      "B05",
+      "N02"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "multi-tenant"
+    ],
+    "required": [
+      "M01",
+      "M10",
+      "G03"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "OT"
+    ],
+    "required": [
+      "E31",
+      "E32"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "DDoS"
+    ],
+    "required": [
+      "E46",
+      "X51"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "PKI"
+    ],
+    "required": [
+      "E55"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "SIEM"
+    ],
+    "required": [
+      "E84",
+      "E85"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "AWS KMS"
+    ],
+    "required": [
+      "T303",
+      "E54"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "Microsoft Entra ID"
+    ],
+    "required": [
+      "T88"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "Passkeys"
+    ],
+    "required": [
+      "E61",
+      "E66"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "MCP"
+    ],
+    "required": [
+      "I02",
+      "G09"
+    ]
+  },
+  {
+    "mode": "learn",
+    "terms": [
+      "web"
+    ],
+    "required": [
+      "G14"
+    ]
+  },
+  {
+    "mode": "report",
+    "terms": [
+      "web"
+    ],
+    "required": [
+      "G13"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "SBOM"
+    ],
+    "required": [
+      "E99",
+      "E100"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "VEX"
+    ],
+    "required": [
+      "E102"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "PSIRT"
+    ],
+    "required": [
+      "E136"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "BYOD"
+    ],
+    "required": [
+      "X19"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "MLOps"
+    ],
+    "required": [
+      "E121",
+      "E123"
+    ]
+  },
+  {
+    "mode": "incident",
+    "terms": [
+      "ransomware"
+    ],
+    "required": [
+      "X45",
+      "X46",
+      "U33"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "macOS"
+    ],
+    "required": [
+      "T135",
+      "S07",
+      "N06"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "Linux"
+    ],
+    "required": [
+      "T01",
+      "S05",
+      "N05"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "firmware"
+    ],
+    "required": [
+      "E39",
+      "E40"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "amenaza interna"
+    ],
+    "required": [
+      "E16",
+      "E17"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "Cloud"
+    ],
+    "required": [
+      "E106",
+      "U37"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "seguridad física"
+    ],
+    "required": [
+      "E24",
+      "E25"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "Gobierno"
+    ],
+    "required": [
+      "E144",
+      "G13"
+    ]
+  },
+  {
+    "mode": "360",
+    "terms": [
+      "formación"
+    ],
+    "required": [
+      "E11",
+      "E12"
+    ]
+  }
+]

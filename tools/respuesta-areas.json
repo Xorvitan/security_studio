@@ -1,0 +1,95 @@
+[
+  {
+    "id": "13",
+    "name": "Diagnóstico y análisis de causa raíz",
+    "profiles": "U02 U30 L06 G11",
+    "method": "Anotar el primer indicio y el último estado válido. Comparar dos hipótesis con fuentes fechadas y delimitar componentes dependientes. Evitar confundir coincidencia y causalidad.",
+    "evidence": "Cronología, alcance por instancia, diferencia respecto de la referencia y descarte documentado",
+    "block": "Causa presentada como confirmada sin prueba o evidencia contradictoria sin resolver",
+    "example": "Un fallo coincide con una entrega, pero solo aparece en la réplica con distinta política. Contrastar ambas hipótesis.",
+    "metric": "Hallazgos con causa contrastada sobre fallos investigados",
+    "recovery": "Retirar la atribución errónea y reabrir el diagnóstico desde la última evidencia fiable. Verificar de nuevo activos dependientes y comunicar la incertidumbre al responsable.",
+    "peers": [
+      "01",
+      "11",
+      "14"
+    ],
+    "members": [
+      "121",
+      "122",
+      "123"
+    ],
+    "director": "121",
+    "transversal": true
+  },
+  {
+    "id": "14",
+    "name": "Remediación y reparación",
+    "profiles": "R06 R14 R15 U31",
+    "method": "Separar mitigación con vencimiento y reparación duradera. Definir responsable, versión, dependencias, ventana, copia, tolerancia y parada. Exigir autorización específica antes de intervenir.",
+    "evidence": "Plan de cambio, coste, riesgos, ensayo, alternativa y alcance de la autorización",
+    "block": "Retorno inviable, efecto irreversible sin aceptación o falta de permiso",
+    "example": "El binario anterior arranca pero el esquema ya no es compatible. Mantener la entrega detenida hasta resolver compatibilidad.",
+    "metric": "Cambios con retorno probado sobre cambios que lo requieren",
+    "recovery": "Suspender la extensión del cambio. Pedir al operador la recuperación del estado seguro compatible y conciliar escrituras antes de devolver el servicio.",
+    "peers": [
+      "03",
+      "04",
+      "13",
+      "16"
+    ],
+    "members": [
+      "124",
+      "125",
+      "126"
+    ],
+    "director": "124",
+    "transversal": true
+  },
+  {
+    "id": "15",
+    "name": "Respuesta y contención de incidentes",
+    "profiles": "L02 L07 L09 U33",
+    "method": "Escalar urgencias sin esperar a la causa definitiva. Proteger originales y registros, delimitar alcance y solicitar la mínima contención proporcional. Definir cómo recuperarse y retirar cada medida.",
+    "evidence": "Indicios, ventana temporal, custodio, autoridad de incidente, impacto y criterios de salida",
+    "block": "Riesgo activo sin responsable, pérdida de evidencia o retirada prematura de contención",
+    "example": "Fallos de autenticación sin operación acreditada permiten abrir investigación. No permiten atribuir una intrusión.",
+    "metric": "Incidentes urgentes con escalado y custodia acreditados sobre urgencias registradas",
+    "recovery": "Revisar la autorización para reabrir el servicio por fases. Comprobar señales, autorizaciones y continuidad. Ante recaída, volver a escalar y preservar el episodio nuevo.",
+    "peers": [
+      "09",
+      "11",
+      "16"
+    ],
+    "members": [
+      "127",
+      "128",
+      "129"
+    ],
+    "director": "127",
+    "transversal": true
+  },
+  {
+    "id": "16",
+    "name": "Verificación y prevención de reincidencias",
+    "profiles": "U36 U39 G14 X56",
+    "method": "Exigir evidencia posterior válida del mismo alcance. Contrastar caso permitido, caso adverso y efectos secundarios. Definir seguimiento y propuesta de aprendizaje separada.",
+    "evidence": "Acta de aceptación posterior, referencias antes y después, responsable distinto y control preventivo",
+    "block": "Evidencia reciclada, fallo repetido, cobertura insuficiente o cierre sin contraste",
+    "example": "La política cambió pero solo se aportan resultados del entorno anterior. Mantener abierto hasta recibir evidencia de la instancia afectada.",
+    "metric": "Reaperturas del mismo criterio, entorno y activo sobre cierres revisados en el periodo",
+    "recovery": "Reabrir el caso manteniendo el cierre histórico, delimitar desde cuándo dejó de funcionar la corrección y preparar prueba sintética de recaída para aprobación.",
+    "peers": [
+      "12",
+      "13",
+      "14"
+    ],
+    "members": [
+      "130",
+      "131",
+      "132"
+    ],
+    "director": "130",
+    "transversal": true
+  }
+]

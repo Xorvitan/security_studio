@@ -1,0 +1,17 @@
+{
+  "name": "security-studio",
+  "version": "5.1.1",
+  "description": "Revisión defensiva y respuesta a incidentes con evidencias autorizadas",
+  "private": true,
+  "license": "MIT",
+  "author": "XORVITAN, SL",
+  "homepage": "https://www.xorvitan.com",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node tools/build.cjs",
+    "test": "node --test tests/regression/*.test.cjs",
+    "package": "node tools/empaquetar.cjs",
+    "test:map": "node tests/mapa.cjs"
+  },
+  "devDependencies": { "playwright": "1.66.1" }
+}

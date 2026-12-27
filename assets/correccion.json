@@ -1,0 +1,92 @@
+{
+  "project": "Entrega-ficticia",
+  "catalogVersion": "5.1.1",
+  "date": "2026-12-29",
+  "assets": [
+    {
+      "id": "portal",
+      "mode": "release-review,rollback-plan",
+      "environment": "ensayo",
+      "terms": [
+        "ASP.NET Core",
+        "React"
+      ],
+      "dependsOn": [
+        "datos"
+      ],
+      "results": [
+        {
+          "id": "SEC-R14-07",
+          "state": "FALLO",
+          "observed": "2026-12-23",
+          "ref": "EV-RET-02",
+          "environment": "ensayo",
+          "level": "L4",
+          "priority": "P1",
+          "reason": "El simulacro de retorno no acredita la conservación de las escrituras posteriores.",
+          "action": "Separar el retorno de aplicación de la recuperación de datos.",
+          "owner": "Responsable de entrega",
+          "verify": "Repetir simulacro aislado y conciliar operaciones posteriores."
+        }
+      ],
+      "instanceId": "portal-instancia-01"
+    },
+    {
+      "id": "datos",
+      "mode": "database-security",
+      "terms": [
+        "Windows Server 2022",
+        "SQL Server 2022"
+      ],
+      "environment": "ensayo",
+      "results": [
+        {
+          "id": "SEC-B01-03",
+          "state": "OK",
+          "reason": "El informe simulado de la instancia ya acredita el ámbito aprobado. Se conservan las vías legítimas.",
+          "observed": "2026-12-27",
+          "ref": "EV-RED-13",
+          "environment": "ensayo",
+          "level": "L3",
+          "resolution": {
+            "previousRef": "EV-RED-12",
+            "cause": "Regla heredada en la plantilla del ensayo",
+            "causeRef": "CAUSA-01",
+            "authorized": true,
+            "authorizedOn": "2026-12-25",
+            "decisionRef": "DEC-01",
+            "changedOn": "2026-12-26",
+            "changeRef": "CAMBIO-01",
+            "operator": "Equipo de red",
+            "reviewer": "Equipo de verificación",
+            "reviewOn": "2026-12-28",
+            "positiveRef": "TEST-CONSUMIDORES",
+            "negativeRef": "TEST-ZONAS",
+            "risk": "Interrupción de copia",
+            "recovery": "Política privada anterior probada en ensayo",
+            "effectChecked": true,
+            "noRegression": true,
+            "containmentResolved": true,
+            "stop": false,
+            "prevention": "Revisar el alcance de red al modificar la plantilla",
+            "followUp": "2027-01-05",
+            "lesson": "Validar consumidores autorizados por capa",
+            "acceptedOn": "2026-12-29",
+            "acceptedBy": "Custodio de datos",
+            "acceptanceRef": "ACTA-01",
+            "operatorId": "op-001",
+            "reviewerId": "qa-002",
+            "acceptedById": "cust-003"
+          }
+        },
+        {
+          "id": "SEC-N02-03",
+          "state": "NV",
+          "reason": "Falta información de las demás capas del entorno."
+        }
+      ],
+      "changedAt": "2026-12-26",
+      "instanceId": "datos-instancia-01"
+    }
+  ]
+}

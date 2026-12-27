@@ -1,0 +1,165 @@
+#Aplicaciones web|A05 A16 U14|política efectiva de aplicación e informe de integración|entorno productivo confirmado;errores internos reservados;dependencias fijadas;identidad validada por servidor;permisos por operación;credenciales externalizadas;prueba de revocación documentada
+43 .NET|runtime efectivo identificado;modo de publicación registrado;actualización del runtime incluida en servicio
+43 ASP.NET Core|anillo Data Protection con custodia;entorno ASPNETCORE_ENVIRONMENT aprobado;orden de middleware documentado
+44 Laravel|APP_DEBUG de producción desactivado;directorio public delimitado;caché de configuración regenerada
+44 Symfony|perfil prod efectivo;profiler restringido;firewalls de seguridad asignados
+45 Django|ALLOWED_HOSTS delimitado;protección CSRF aplicada a formularios;cookies de sesión configuradas
+45 Flask|depurador interactivo desactivado;clave de sesión gestionada;ProxyFix acorde a saltos reales
+45 FastAPI|dependencias de identidad por operación;modelos de respuesta mínimos;documentación interactiva según audiencia
+46 Express|trust proxy acotado;sesiones en almacén aprobado;límites de cuerpo coherentes
+46 NestJS|guards por ámbito;pipes de validación activos;serialización de respuestas restringida
+47 Spring Boot|perfiles Spring confirmados;Actuator con política de gestión;cadenas de autorización documentadas
+#Compilación y componentes|U24 U25 U27|manifiesto de entrega y constancia de compilación|origen registrado;versión reproducible;dependencias indirectas inventariadas;acceso de publicación separado;integridad de artefacto acreditada;equivalencia con entrega comprobada;responsable de parches
+47 Java|distribución JDK reconocida;JRE activo mantenido;almacén de confianza gestionado
+48 Go|go.sum conservado;versión del compilador trazada;información de módulos del binario conciliada
+48 Rust|Cargo.lock para binario;features de entrega justificadas;build scripts revisados
+43 NuGet|orígenes mapeados a paquetes;paquetes privados delimitados;restauración bloqueada cuando procede
+45 pip|índices controlados;versiones fijadas;hashes según política
+45 Poetry|poetry.lock coherente;grupos de desarrollo excluidos;fuentes privadas delimitadas
+47 Maven|repositorios espejo autorizados;plugins fijados;BOM vigente
+47 Gradle|wrapper verificado;catálogo de versiones trazado;repositorios de plugins aprobados
+46 Yarn|gestor fijado;lock inmutable en entrega;scripts de instalación aprobados
+46 pnpm|workspace delimitado;almacén compartido aislado por confianza;compilación de dependencias autorizada
+#Interfaz|A01 A02 A16|manifiesto de publicación y pruebas de sesión|datos cliente mínimos;valores públicos revisados;dependencias de construcción inventariadas;permisos respaldados por servidor;estado limpiado al cerrar sesión;contenido externo aprobado;artefactos de depuración restringidos
+49 React|estado por usuario separado;contenido enriquecido tratado por política;hidratación sin datos ajenos
+49 Next.js|frontera servidor cliente definida;acciones de servidor autorizadas;caché por contexto
+49 Vue|plantillas de procedencia aprobada;estado de tienda reiniciado;directivas de contenido revisadas
+49 Nuxt|runtimeConfig público mínimo;payload SSR segregado;reglas de rutas privadas documentadas
+49 Angular|política de sanitización aprobada;interceptores por destino;guardas reflejan permisos efectivos
+49 Svelte|estado SSR por petición;formularios con autorización;contenido HTML enriquecido bajo política
+49 Vite|variables VITE públicas inventariadas;build de entrega diferenciado de preview;mapas de fuentes según política
+49 TypeScript|configuración strict documentada;contratos de entrada validados en ejecución;declaraciones publicadas revisadas
+49 Astro|islas sin información privada;contenido estático clasificado;renderizado dinámico con sesión separada
+49 SvelteKit|cargas de servidor acotadas;hooks de identidad aplicados;datos de acciones minimizados
+#Identidad federada|A10 U11 U13 U14|exportación censurada de cliente y prueba de baja|titular del cliente vigente;alcances mínimos;destinos de retorno aprobados;duración de sesión definida;revocación probada;cambios de rol propagados;actividad administrativa trazable
+14 SSO propio|MFA por cliente confirmado;roles de proyecto y organización exactos;sesión local conciliada con federada
+14 Zitadel|proyecto y organización documentados;políticas de login por organización;cuentas de máquina acotadas
+14 Authentik|asignaciones de aplicaciones delimitadas;flujos de alta revisados;outposts autorizados
+14 Auth0|conexiones admitidas por aplicación;acciones de login aprobadas;audiencias de API registradas
+14 Clerk|membresías por organización;dominios de producción autorizados;plantillas de claims mínimas
+14 Firebase Auth|proveedores habilitados justificados;dominios autorizados;reglas del recurso alineadas
+14 Supabase Auth|registro público acorde al diseño;política de redirección controlada;roles de datos conciliados
+14 Microsoft Entra ID|acceso condicional evaluado;consentimiento empresarial gobernado;usuarios externos revisados
+14 Okta|asignaciones por grupo;política por aplicación;ciclo de aprovisionamiento probado
+14 Google Workspace|servicios OAuth autorizados;superadministradores diferenciados;delegación de dominio restringida
+#Persistencia|U18 U20 U21 U22|política de persistencia e informe de recuperación|propietario por conjunto;lectura mínima;escritura separada;transporte según clasificación;retención por categoría;copias protegidas;restauración consistente
+50 Entity Framework Core|DbContext con ámbito apropiado;filtros de propietario acreditados;migraciones con identidad separada
+50 Npgsql|pool limpia estado de sesión;identidad de conexión por servicio;confianza TLS documentada
+50 Hibernate|caché de segundo nivel segregada;entidades con titular;sesión por unidad de trabajo
+50 Prisma|cliente dentro del ámbito correcto;modelo de permisos acompañado de pruebas;migraciones aprobadas
+50 SQLAlchemy|sesión por tarea;limpieza de transacciones;filtros de pertenencia documentados
+17 MariaDB|usuarios por origen autorizados;privilegios de rutina revisados;copias de logs gobernadas
+17 Oracle Database|roles administrativos separados;ámbito de contenedor definido;auditoría unificada según perfil
+17 SQL Server|cuentas de instancia justificadas;trabajos de Agent identificados;copias de claves custodiadas
+17 CockroachDB|certificados por nodo vigentes;ubicación de réplicas aprobada;roles SQL delimitados
+17 Cassandra|permisos por keyspace;replicación entre centros aprobada;consistencia de lectura documentada
+#Búsqueda y vectores|M06 U18 U20|inventario de índices y pruebas sintéticas por titular|colección con dueño;visibilidad acorde al origen;aislamiento de resultados;metadatos mínimos;reindexado conserva permisos;retirada propagada;exportación restringida
+17 ClickHouse|políticas de filas aplicadas;tablas distribuidas coherentes;consultas con cuotas
+17 Qdrant|colección asignada a ámbito;payload con titular;snapshots privados
+17 Chroma|separación por base y tenant;persistencia local protegida;colecciones temporales retiradas
+17 Pinecone|namespace con dueño;clave de proyecto limitada;región del índice aprobada
+17 Weaviate|política multi-tenant activa donde procede;colecciones con permisos;módulos externos aprobados
+17 pgvector|vector y fila comparten política;visibilidad SQL verificada;dimensiones con procedencia registrada
+17 Meilisearch|claves de búsqueda con ámbito;atributos recuperables mínimos;tareas de actualización auditadas
+17 OpenSearch|dominio gestionado protegido;roles por índice;paneles con audiencia limitada
+17 Apache Solr|colecciones con seguridad aprobada;administración de esquemas restringida;réplicas documentadas
+17 Typesense|claves por colección;campos devueltos mínimos;sinónimos privados segregados
+#Mensajería asíncrona|A20 U17 U32|contrato de evento y registro sintético de procesamiento|productor identificado;consumidor autorizado;contexto mínimo;entrega duplicada controlada;reintentos acotados;fallos privados;trabajo cancelado respetado
+52 RabbitMQ|permisos por vhost;bindings autorizados;política de colas fallidas
+52 Kafka|ACL por topic;grupos consumidores aprobados;retención de segmentos
+52 BullMQ|prefijo de cola aislado;resultados completados caducan;trabajos estancados supervisados
+52 Celery|serializadores autorizados;backend de resultados restringido;beat sin duplicación
+52 Amazon SQS|política por cola;tiempo de invisibilidad ajustado;redrive aprobado
+52 NATS|subjects por cuenta;consumidores JetStream delimitados;almacén de streams protegido
+52 Azure Service Bus|identidades por namespace;suscripciones con filtros aprobados;cola de errores restringida
+52 Google PubSub|suscripciones push autenticadas;temas por proyecto;retención de no confirmados
+52 Sidekiq|colas con responsables;panel limitado;argumentos sin datos privados innecesarios
+52 Redis Streams|grupos por aplicación;pendientes con responsable;recorte según retención
+#Cloud y alojamiento|U37 U06 U21|exportación administrativa del proveedor|titular de cuenta vigente;región autorizada;administración protegida;reglas de red aprobadas;copias independientes;consumo vigilado;responsable de baja
+53 AWS Lightsail|instancia y dirección vinculadas;snapshots documentados;reglas IPv4 e IPv6 conciliadas
+53 EC2|perfil de instancia mínimo;política de metadatos aprobada;volúmenes con ciclo de vida
+21 RDS|subredes de datos aprobadas;ventana de mantenimiento;recuperación a un momento probada
+21 Lambda|rol por función;eventos autorizados;tiempo y concurrencia limitados
+21 Cloud Run|identidad invocadora restringida;entrada según audiencia;revisiones de tráfico aprobadas
+21 DigitalOcean|proyectos segregados;firewall por recurso;caducidad de tokens
+21 Hetzner|red privada documentada;claves por proyecto;rescate con autorización
+21 Railway|variables por entorno;previews sin datos reales;servicios internos identificados
+21 Render|dominios vinculados vigentes;trabajos programados controlados;discos persistentes inventariados
+21 Vercel|previews protegidas;variables por rama;dominios con titular
+#Sistema y virtualización|U07 U27 U30|inventario de host y política efectiva|rama mantenida;actualizaciones acreditadas;cuentas administrativas nominativas;servicios necesarios;almacenamiento protegido;eventos centralizados;configuración recuperable
+54 Debian|rama de seguridad identificada;repositorios firmados aprobados;reinicios pendientes controlados
+54 Ubuntu|cobertura LTS acreditada;estado de actualizaciones automáticas;perfil AppArmor según función
+54 Rocky Linux|canales de actualización vigentes;SELinux conforme;paquetes externos aprobados
+54 Alpine|rama de repositorios adecuada;servicios OpenRC aprobados;imágenes base renovadas
+88 macOS|FileVault gestionado;permisos de privacidad revisados;perfiles MDM vigentes
+54 systemd|drop-ins incluidos en referencia;usuario efectivo de unidad confirmado;reinicio y dependencias probados
+55 Proxmox|roles por pool;consola de clúster aislada;destino de copias independiente
+55 VMware|roles de vCenter revisados;plantillas de huéspedes mantenidas;red de gestión diferenciada
+55 Hyper-V|administradores del host mínimos;switches virtuales segregados;checkpoints con vencimiento
+22 Podman|modo sin privilegios cuando procede;montajes etiquetados;registro de imágenes aprobado
+#Conectividad y borde|U06 U10 U30|matriz de rutas y política de borde|identidad del administrador verificada;orígenes previstos;destinos justificados;reglas temporales con caducidad;certificados gestionados;cambios trazables;configuración anterior recuperable
+57 Tailscale|ACL o grants aprobados;caducidad de nodos revisada;rutas anunciadas autorizadas
+57 OpenVPN|perfil por dispositivo;revocación de certificados probada;tráfico entre clientes según diseño
+57 ZeroTier|miembros aprobados;reglas de flujo documentadas;controladores disponibles
+58 Netlify|despliegues de prueba protegidos;redirecciones revisadas;funciones con mínimos permisos
+58 Fastly|purga de caché autorizada;backend validado;variantes por contexto
+58 HAProxy|mapa de backends vigente;estadísticas restringidas;estado de salud documentado
+58 Envoy|autoridad de configuración validada;identidad entre servicios;panel administrativo limitado
+58 AWS CloudFront|origen autenticado;objetos privados gobernados;invalidaciones auditadas
+58 Azure Front Door|dominios verificados;reglas de enrutamiento aprobadas;protección del origen
+51 Istio|identidades por carga;política de comunicación entre servicios;revisión del plano de control
+#Paneles y entrega|U16 U24 U31|inventario de proyectos y registro de despliegue|operador individual;roles por proyecto;credenciales de publicación limitadas;entornos aislados;extensiones aprobadas;acciones trazables;reversión disponible
+27 Dokploy|nodos de despliegue autorizados;variables de compilación delimitadas;destinos de respaldo
+27 Plesk|suscripciones aisladas;permisos de revendedor;panel de administración protegido
+27 cPanel|separación WHM y cliente;cuentas de dominio vigentes;copias de usuario restringidas
+27 Webmin|módulos mínimos;roles por función;sesión administrativa caduca
+27 Cockpit|identidad del host conciliada;elevaciones auditadas;sesiones remotas autorizadas
+24 Gitea|visibilidad de organizaciones;claves de despliegue por repositorio;runners segregados
+24 Bitbucket|protección de ramas;variables por entorno;acceso de aplicaciones revisado
+24 Argo CD|destinos de sincronización delimitados;proyectos con fuentes aprobadas;pruning con aprobación
+24 Ansible|inventario por entorno;variables privadas bajo custodia;roles de procedencia conocida
+24 GitHub Actions|acciones con referencia controlada;permisos por trabajo;aprobaciones de producción
+#IA y automatización|I01 I03 I08 U29|ficha de modelo o flujo y traza sintética|propietario por flujo;entradas externas como datos;credenciales por ámbito;acciones sensibles aprobadas;límites de consumo;trazas minimizadas;cancelación probada
+28 Ollama|modelos inventariados;API de inferencia restringida;ubicación de pesos controlada
+28 LiteLLM|presupuesto por clave;destino de proveedor aprobado;retirada de claves antiguas
+28 Open WebUI|alta de usuarios controlada;historial por identidad;funciones externas aprobadas
+28 Dify|espacio de trabajo aislado;datasets con titular;plugins por aplicación
+28 Flowise|flujos privados por diseño;credenciales por flujo;persistencia de conversaciones limitada
+28 LangChain|herramientas permitidas explícitas;memoria con ámbito;callbacks censurados
+28 Make|conexiones por equipo;escenarios con responsable;retención de ejecuciones
+28 Zapier|aplicaciones autorizadas;transferencias entre cuentas revisadas;historial protegido
+28 Node-RED|editor restringido;nodos de origen aprobado;credenciales del flujo protegidas
+28 Activepieces|proyectos delimitados;pieces autorizadas;ejecutores aislados
+#Conversaciones|A19 U18 U20 U29|matriz de titularidad y acta de desvinculación|titular vigente;destinatarios autorizados;historial privado;dispositivos revocables;medios con plazo;envíos atribuibles;eliminación propagada
+64 Cliente de mensajería|store por titular;transición vinculación a sincronización acreditada;cursor de archivo por cuenta
+64 WhatsApp Business|número verificado;plantillas aprobadas;preferencias de recepción respetadas
+64 Telegram|bots con alcance delimitado;grupos autorizados;permisos de administración mínimos
+64 Twilio|subcuentas con dueño;mensajería por remitente aprobado;callbacks autenticados
+64 Chatwoot|bandejas por equipo;acceso de agentes delimitado;exportaciones de conversación aprobadas
+64 Mattermost|canales privados delimitados;invitados con plazo;integraciones por equipo
+64 Rocket.Chat|salas federadas autorizadas;roles de moderación trazables;apps instaladas revisadas
+64 Slack|canales externos aprobados;alcance de aplicaciones revisado;retención por espacio
+64 Microsoft Teams|invitados revisados;grabaciones privadas;reuniones con audiencia definida
+59 Postfix|relay restringido;entrega TLS según destino;cola de correo protegida
+#Documentos y almacenamiento|U18 U20 U21 A18|matriz de compartición y recuperación|titular de contenido;permisos efectivos verificados;enlaces temporales gobernados;versiones privadas;auditoría de lectura sensible;retención por clase;restauración practicada
+56 Synology|cuentas DSM vigentes;instantáneas con protección;aplicaciones de NAS mantenidas
+56 QNAP|administración QTS restringida;servicios de sincronización delimitados;copias fuera del volumen
+56 TrueNAS|ACL de dataset aprobada;réplicas ZFS privadas;claves de recuperación custodiadas
+56 SFTP|cuenta por transferencia;directorio delimitado;claves de baja retiradas
+56 Samba|permisos de recurso y disco coherentes;invitados según política;versión SMB aprobada
+56 Google Drive|unidades compartidas con dueño;compartición externa revisada;transferencia al dar de baja
+56 OneDrive|sincronización en equipos gestionados;enlaces sujetos a caducidad;traspaso de propiedad
+56 SharePoint|permisos heredados revisados;sitios de invitados gobernados;etiquetas de sensibilidad
+56 Dropbox|equipos con administrador;carpetas compartidas revisadas;dispositivos vinculados vigentes
+56 Box|colaboradores externos con plazo;aplicaciones de contenido limitadas;clasificación de carpetas
+#Servicios gestionados|U28 U29 U32|expediente de servicio e informe de eventos|cuenta de servicio limitada;acceso por equipo;destino de datos autorizado;eventos sin secretos;retención acordada;alertas entregadas;salida del proveedor prevista
+29 Uptime Kuma|página de estado sin datos internos;monitores por propietario;canales de aviso probados
+29 Sentry|filtrado de datos personales;mapas de código restringidos;replay bajo política
+29 Loki|consultas por tenant;etiquetas sin contenido sensible;retención de streams
+29 Zabbix|agentes identificados;acciones remotas aprobadas;silencios con plazo
+29 Datadog|integraciones por cuenta;etiquetas sin PII;presupuesto de ingesta
+65 Stripe|entornos de pago separados;eventos de cobro autenticados;reembolsos conciliados
+65 PayPal|cuenta mercantil confirmada;órdenes conciliadas;disputas asignadas
+65 Redsys|terminal de pruebas separado;notificación validada por biblioteca oficial;importe conciliado
+66 FHIR|ámbito por paciente;finalidad clínica declarada;acceso de emergencia auditado
+60 Intune|inscripción de equipos gobernada;cumplimiento por perfil;baja selectiva probada

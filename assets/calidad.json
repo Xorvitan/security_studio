@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-26",
+  "contracts": [
+    {
+      "mode": "360",
+      "terms": [
+        "servicio-demo-sin-ficha"
+      ],
+      "required": [
+        "E84"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "checked": "2025-01-02",
+      "days": 30
+    }
+  ],
+  "labels": [
+    {
+      "expected": true,
+      "observed": false
+    },
+    {
+      "expected": false,
+      "observed": true
+    },
+    {
+      "expected": false,
+      "observed": null
+    },
+    {
+      "expected": true,
+      "observed": true
+    },
+    {
+      "expected": false,
+      "observed": false
+    }
+  ],
+  "decisions": [
+    {
+      "instance": "demo",
+      "version": "1",
+      "environment": "ensayo",
+      "observed": "2026-12-20",
+      "control": "SEC-G11-01",
+      "state": "OK"
+    },
+    {
+      "instance": "demo",
+      "version": "1",
+      "environment": "ensayo",
+      "observed": "2026-12-20",
+      "control": "SEC-G11-01",
+      "state": "FALLO"
+    }
+  ],
+  "lessons": [
+    {
+      "ref": "SIM-12",
+      "control": "SEC-G11-01"
+    }
+  ]
+}
