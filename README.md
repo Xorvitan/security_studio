@@ -1,4 +1,4 @@
-# Security Studio 5.1.1
+# Security Studio 5.1.2
 
 **XORVITAN, SL** · [www.xorvitan.com](https://www.xorvitan.com) · info@xorvitan.com
 

@@ -1,6 +1,6 @@
 {
   "name": "security-studio",
-  "version": "5.1.1",
+  "version": "5.1.2",
   "description": "Revisión defensiva y respuesta a incidentes con evidencias autorizadas",
   "private": true,
   "license": "MIT",

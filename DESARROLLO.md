@@ -52,7 +52,7 @@ En Windows, generar-skill.bat permite ejecutar la compilación y la verificació
 | Referencias y fechas | tools/marcos-base.json, tools/fuentes41.json, tools/fuentes5.json y tools/enlaces-publicos.txt |
 | Compilación y distribución | tools/build.cjs, tools/inventario.txt, tools/empaquetar.cjs y tools/privacidad.py |
 
-El generador reconstruye la biblioteca, los protocolos, el mapa, el índice, los ejemplos HTML, las fichas y el manifiesto de integridad. Evita editar esas salidas a mano. Si cambia un recuento contractual, revisa sus validaciones y la documentación antes de aprobarlo. El validador de estructura comprueba las rutas, las versiones, el inventario y los permisos previstos para la automatización.
+El generador reconstruye la biblioteca, los protocolos, el mapa, el índice, los ejemplos HTML, las fichas y el manifiesto de integridad. Evita editar esas salidas a mano. Las reglas de tools/enfoque.txt y tools/operaciones.txt asignan una medida a los criterios que no tienen una propia en tools/medidas.json. Gana la primera coincidencia y una prueba rechaza las que aciertan a mitad de palabra. Si cambia un recuento contractual, revisa sus validaciones y la documentación antes de aprobarlo. El validador de estructura comprueba las rutas, las versiones, el inventario y los permisos previstos para la automatización.
 
 ## Privacidad y publicación
 
@@ -68,7 +68,7 @@ Para actualizar el PDF de muestra ejecuta `python tools/ejemplo.py ../candidato.
 - Activa GitHub Actions y comprueba la primera ejecución en las tres plataformas. Configura la protección de main con una revisión humana, los controles de verificación obligatorios y restricciones al borrado o reescritura. Designa a los responsables de revisar cambios en permisos, dependencias e instrucciones de IA.
 - Restringe a los mantenedores de publicación la creación y modificación de etiquetas que empiecen por v. Activa los informes privados de vulnerabilidades y las alertas de dependencias. Estas opciones se configuran en el repositorio remoto.
 - Antes de publicar revisa que VERSION, README, CHANGELOG, package.json, package-lock.json y los expedientes de muestra coincidan con la versión. Revisa la migración de catálogos y los archivos generados. Evita cambiar el número de versión dentro de una contribución normal.
-- Al enviar una etiqueta de versión, por ejemplo v5.1.1, se comprobará que coincide con VERSION y que el commit pertenece al historial de la rama predeterminada. El flujo ejecutará la verificación en Linux, Windows y macOS. Solo después, un trabajo separado publicará en GitHub Releases el ZIP creado en Linux y su huella. Las solicitudes de cambio y las ejecuciones manuales se limitan a validar.
+- Al enviar una etiqueta de versión, por ejemplo v5.1.2, se comprobará que coincide con VERSION y que el commit pertenece al historial de la rama predeterminada. El flujo ejecutará la verificación en Linux, Windows y macOS. Solo después, un trabajo separado publicará en GitHub Releases el ZIP creado en Linux y su huella. Las solicitudes de cambio y las ejecuciones manuales se limitan a validar.
 - Verifica la descarga publicada y comunica su huella por un canal de confianza. Si se detecta un fallo, corrígelo en una nueva versión con una etiqueta distinta.
 
 ## Mantenimiento de dependencias
