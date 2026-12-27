@@ -1,3 +1,7 @@
+# 5.1.2 · Recomendaciones acordes a su criterio
+
+Se corrigen recomendaciones que trataban otro tema porque una regla acertaba dentro de otra palabra o con otro significado. Cambian 1.423 de los 8.000 criterios y 1.352 pasan a tener una medida y un contraste propios. Una prueba nueva impide que las reglas vuelvan a acertar a mitad de palabra. Se mantienen los identificadores y el texto de los criterios, por lo que los expedientes anteriores siguen siendo válidos. Revisa las acciones pendientes de los expedientes abiertos, porque su recomendación puede haber cambiado.
+
 # 5.1.1 · Edición para colaboradores
 
 La compilación funciona en una copia limpia. Se añaden guías para colaborar y comunicar incidencias, comprobaciones automáticas y verificación del paquete antes de cada entrega. El lanzador de macOS usa saltos de línea Unix. Los informes aprovechan las fuentes incluidas con ReportLab. Se mantienen los identificadores de los 8.000 criterios. Conserva los expedientes históricos y revisa sus evidencias antes de migrar una serie.
